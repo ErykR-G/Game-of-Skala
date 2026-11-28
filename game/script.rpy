@@ -975,6 +975,7 @@ label social_links:
 label start:
     label prolog:
         hide screen global_eq_key
+        hide screen keymap_social_links
         scene bg start
         show luszcz siedzi right at slightright
         show screen clock
@@ -1621,9 +1622,12 @@ label start:
                         $ ile_item += 1
                         $ woda += 1
                         show screen global_eq_key
+                        show screen keymap_social_links
+                        $ social_links["eminem"]["description"] = "Prawdziwa Sigma nie potrzebuje nikogo do pomocy!"
+                        $ social_links["eminem"]["background_color"] = "#c01e1e"
 
-                        cid "Włożyłem ją do twojego ekwipunku"
-                        cid "Wiedziałeś że wciskając E możesz otworzyć ekwipunek?"
+                        cid "Włożyłem ją do twojego ekwipunku, który znajduje się koło twojego brzusia"
+                        cid "Wiedziałeś że wciskając E możesz otworzyć ekwipunek, a B brzusio?"
 
                         jump wodaswiecona
         label akszuli:
@@ -1637,10 +1641,37 @@ label start:
 
             $ eminem_sojusznik = 1
             $ liczba_sojusznikow += 1
+            luszcz "(Poczułem poteżną falę pewności siebie płynącej od Cida...)"
 
-            luszcz "cacy"
+            play music "audio/music/mope.mp3"
+            scene bg interrogation_room with wipeup
+            show luszcz prison at slightright
+            show bartuch neutral at slightleft
+            bartuch "Byłem zdumiony waszą sprawnością w walce."
+            bartuch "Lecz ty nie wyglądasz na specjalnie silnego..."
+            bartuch "Powiedz! Kto ci pomaga!?"
 
-            cid "O właśnie"
+            scene bg rynek with Fade(1.0, 0.5, 1.0, color="#fff")
+            show luszcz neutral at slightleft
+            show eminem neutral at slightright
+
+            $ renpy.pause(0.5)
+
+            show screen keymap_social_links
+            
+            $ renpy.music.set_volume(0.25, delay=0.3)
+            show social_credits zorder 15 with dissolve
+            play sound "audio/sfx/tarot.mp3"
+            $ renpy.pause(14.0)
+            hide social_credits with dissolve
+            $ renpy.music.set_volume(1.0, delay=0.3)
+
+            luszcz "aaaa, cos łaskocze mnie w brzuszku!"
+
+            cid "To musi być więź, którą udało nam się stworzyć."
+            cid "Kliknij B jak Brzusio, by ją zobaczyć"
+
+            cid "A i jeszcze jedno..."
             cid "W ramach podziękowania mam dla ciebie Tutorialową Wodę Święconą którą udało mi się ukraść z kościoła"
 
             $ ile_item += 1

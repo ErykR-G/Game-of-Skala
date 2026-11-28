@@ -91,6 +91,28 @@ label menu_lokacji:
         label rynek2:
             window hide
             menu:
+                "{i}LVL UP{/i}":
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 1
+                    if eminem_sojusznik == 1:
+                        $ eminem_hp += 1
+                        $ eminem_sp += 1
+                    if zyd_sojusznik == 1:
+                        $ zyd_hp += 1
+                        $ zyd_sp += 1
+                    if kazuma_sojusznik == 1:
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 1
+                    if urban_sojusznik == 1:
+                        $ urban_hp += 1
+                        $ urban_sp += 1
+                    if tarczownik_sojusznik == 1:
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 1
+                    "Poziom twojej drużyny się podniósł!"
+                    "(Nie dodałem jeszcze systemu levelowania, używać z rozwagą!)"
+                    jump rynek2
+
                 "{i}{image=a} Alejka (10min){/i}":
                     if timer > 9810 and timer <= 9840:
                         luszcz "Bal rozpocznie się już za niedługo"

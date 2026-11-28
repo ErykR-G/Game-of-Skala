@@ -704,7 +704,37 @@ label tarczownik:
                     tarczownik "w ogóle wpadłem na pomysł"
                     tarczownik "moglibyśmy się tu spotkać jutro i spróbować znów jej poszukać"
 
-                    luszcz "tak dobry pomysł. Zróbmy to. Widzimy się jutro"
+                    luszcz "tak dobry pomysł. Zróbmy to."
+                    
+                    luszcz "(Udało mi się wypracować kompromis z tym nieporadnym lecz potężnym tarczownikiem...)"
+
+                    play music "audio/music/mope.mp3"
+                    scene bg interrogation_room with wipeup
+                    show luszcz prison at slightright
+                    show bartuch neutral at slightleft
+                    bartuch "Byłem zdumiony, siłą obrony waszej druzyny"
+                    bartuch "Lecz nie była ona tylko twoją zasługą prawda!?"
+ 
+                    scene bg portal with Fade(1.0, 0.5, 1.0, color="#fff")
+                    show luszcz neutral at slightleft
+                    show tarczownik neutral at slightright
+
+                    $ renpy.pause(0.5)
+
+                    $ social_links["tarczownik"]["known"] = True
+                    
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show social_credits zorder 15 with dissolve
+                    play sound "audio/sfx/tarot.mp3"
+                    $ renpy.pause(14.0)
+                    hide social_credits with dissolve
+                    $ renpy.music.set_volume(1.0, delay=0.3)
+
+                    play music "audio/music/portal.mp3"
+
+                    stop sound
+
+                    luszcz "Widzimy się jutro"
 
                     tarczownik "Widzimy, Tłuszczu"
 
@@ -990,7 +1020,16 @@ label tarczownik:
 
                     tarczownik "Good boooy"
 
-                    luszcz "Ku chwale Skale"
+                    luszcz "(Poczułem niesamowitą więż jaką stworzyłem z Naofumim)"
+                    $ social_links["tarczownik"]["rank"] = 2
+                    $ social_links["tarczownik"]["description"] = "Pies to najlepszy przyjaciel człowieka, a ja jestem jego najlepszym przyjacielem."
+                    $ social_links["tarczownik"]["show_meeting"] = False
+                    $ social_links["tarczownik"]["background_color"] = "#2326cc"
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
+
+                    luszcz "Ku chwale Skały"
 
                     $ tarczownik_wybory = 2
                     $ tarczownik_social_link = 2
@@ -1015,7 +1054,12 @@ label tarczownik:
                     play sound "audio/sfx/gun.mp3"
                     $ renpy.pause(0.1)
                     show tarczownik dead
-
+                    $ social_links["tarczownik"]["rank"] = 2
+                    $ social_links["tarczownik"]["description"] = "Nie mam do tego głowy..."
+                    $ social_links["tarczownik"]["show_meeting"] = False
+                    $ social_links["tarczownik"]["background_color"] = "#c01e1e"
+                    $ social_links["tarczownik"]["portrait"] = "images/social/tarczownik2.png"
+                    
                     luszcz "Ups"
                     luszcz "Cóż…"
 
@@ -1049,6 +1093,12 @@ label tarczownik:
                     play sound "audio/sfx/gun.mp3"
                     $ renpy.pause(0.1)
                     show tarczownik dead
+
+                    $ social_links["tarczownik"]["rank"] = 2
+                    $ social_links["tarczownik"]["description"] = "Nie mam do tego głowy..."
+                    $ social_links["tarczownik"]["show_meeting"] = False
+                    $ social_links["tarczownik"]["background_color"] = "#c01e1e"
+                    $ social_links["tarczownik"]["portrait"] = "images/social/tarczownik2.png"
 
                     luszcz "Oj…"
                     luszcz "Kurcze byłem pewien że to zadziała"

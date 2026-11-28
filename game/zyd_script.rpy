@@ -16,13 +16,19 @@ label zyd:
         show braun neutral at right
 
         braun "Szczęść boże"
+
         luszcz "Ojacie Grzegorz Braun"
+
         braun "Kłaniam się"
+
         luszcz "Od kiedy pan prowadzi monopol w Skale?"
+
         braun "Od momentu gdy odkryłem że moja żona ma korzenie żydowskie i identyfikuje się jako mężczyzna"
         braun "Postanowiłem zrobić sobie przerwę od polityki i zacząłem prowadzić ot taki skromny sklepik monopolowy"
         braun "Skała jest bardzo pięknym miastem gdyż o ile mi dobrze wiadomo żydzi znajdują się tu tylko na cmentarzu"
+
         luszcz "Fajnie fajnie"
+
         braun "I jeszcze jak"
 
         show luszcz neutral at center
@@ -70,6 +76,12 @@ label zyd:
                 zyd "dobra okej"
                 zyd "Niemiło…"
 
+                $ social_links["zyd"]["rank"] = 1
+                $ social_links["zyd"]["description"] = "JEBAĆ ŻYDÓW!"
+                $ social_links["zyd"]["known"] = True
+                $ social_links["zyd"]["show_meeting"] = False
+                $ social_links["zyd"]["background_color"] = "#c01e1e"
+
                 hide zyd
                 show luszcz neutral at left
                 show braun smile at right
@@ -79,6 +91,38 @@ label zyd:
 
                 braun "Dziękuję za pomoc w pozbyciu się tej łachudry"
                 luszcz "Nie ma problemu, nienawidzę żyduw"
+
+                luszcz "(Poczułem silną NIENAWIŚCI do żydów od Brauna...)"
+
+                play music "audio/music/mope.mp3"
+                scene bg interrogation_room with wipeup
+                show luszcz prison at slightright
+                show bartuch neutral at slightleft
+                bartuch "Byłem zdumiony, twoją siatką powiązań z Rosją."
+                bartuch "Musiałeś poznać jakiegoś ”Eurosceptyka”..."
+                bartuch "GADAJ, kto to był!?"
+
+                scene bg monopolowy with Fade(1.0, 0.5, 1.0, color="#fff")
+                show luszcz neutral at left
+                show braun neutral at right
+
+                $ renpy.pause(0.5)
+
+                $ social_links["brown"]["known"] = True
+                
+                $ renpy.music.set_volume(0.25, delay=0.3)
+                show social_credits zorder 15 with dissolve
+                play sound "audio/sfx/tarot.mp3"
+                $ renpy.pause(14.0)
+                hide social_credits with dissolve
+                $ renpy.music.set_volume(1.0, delay=0.3)
+
+                if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                    play music "audio/music/pole.mp3"
+                else:
+                    play music "audio/music/pole_noc.mp3"
+
+                stop sound
 
                 braun "Ma pan tu ode mnie mały upominek pieniężny"
                 braun "Na te gwałtowne zmiany w systemie płatniczym"
@@ -282,6 +326,42 @@ label zyd:
             zyd "Gdybyś był zainteresowany pomocą, przyjdź na cmentarz, ale nie ten dla pospólstwa, tylko prawilny"
             zyd "Dam ci namiary"
 
+            luszcz "(Poczułem silną woń alkoholu od Żyda...)"
+
+            play music "audio/music/mope.mp3"
+            scene bg interrogation_room with wipeup
+            show luszcz prison at slightright
+            show bartuch neutral at slightleft
+            bartuch "Byłem zdumiony, twoją siatką powiązań z diasporą żydowską."
+            bartuch "Musiałeś poznać jakiegoś Żyda, który Cię wprowadził w ich świat..."
+            bartuch "GADAJ, kto to był!?"
+
+            if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                scene bg alejka with Fade(1.0, 0.5, 1.0, color="#fff")
+            else:
+                scene bg alejka_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+            show luszcz neutral at slightleft
+            show zyd neutral right at slightright
+
+            $ renpy.pause(0.5)
+
+            $ social_links["zyd"]["known"] = True
+            
+            $ renpy.music.set_volume(0.25, delay=0.3)
+            show social_credits zorder 15 with dissolve
+            play sound "audio/sfx/tarot.mp3"
+            $ renpy.pause(14.0)
+            hide social_credits with dissolve
+            $ renpy.music.set_volume(1.0, delay=0.3)
+
+            if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                play music "audio/music/pole.mp3"
+            else:
+                play music "audio/music/pole_noc.mp3"
+
+            stop sound
+
             luszcz "Dobrze, jak bende miał czas to przyjdę"
 
             zyd "Toda. Lehitraot"
@@ -349,6 +429,16 @@ label zyd:
 
                 zyd "Cieszę się że znajdujesz pozytywy"
                 zyd "W takim razie widzimy się pod grobowcem! Pradziadek wreszcie wróci do domu!"
+                
+                luszcz "(Poczułem silną chęć dopełnienia obowiązku wobec narodu żydowskiego od Żyda...)"
+                $ social_links["zyd"]["rank"] = 2
+                $ social_links["zyd"]["description"] = "Obiecałem pomóc mu w przeniesieniu jego pradziadka z grobu do grobu..."
+                $ social_links["zyd"]["location"] = "Cmentarz"
+                $ social_links["zyd"]["time"] = "06:00 - 19:45"
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
+
                 zyd "Lehitraot!"
 
                 luszcz "Lechii tarot"
@@ -401,6 +491,12 @@ label zyd:
                 zyd "jasne"
                 zyd "zobaczymy"
                 zyd "Czas pokaże"
+
+                $ social_links["zyd"]["rank"] = 2
+                $ social_links["zyd"]["description"] = "Freakass"
+                $ social_links["zyd"]["known"] = True
+                $ social_links["zyd"]["show_meeting"] = False
+                $ social_links["zyd"]["background_color"] = "#c01e1e"
 
                 hide zyd 
                 show luszcz neutral at center
@@ -459,6 +555,8 @@ label zyd:
 
                         luszcz "zobaczymy"
 
+                        $ social_links["zyd"]["time"] = "06:00 - 16:00"
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             play music "audio/music/pole.mp3"
                         else:
@@ -486,6 +584,8 @@ label zyd:
                     luszcz "Przyjdem z nią innego dnia"
 
                     zyd "oke będę czekał!"
+
+                    $ social_links["zyd"]["time"] = "06:00 - 16:00"
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
@@ -516,6 +616,8 @@ label zyd:
 
                         zyd "no cóż, tak bywa"
 
+                        $ social_links["zyd"]["time"] = "06:00 - 16:00"
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             play music "audio/music/pole.mp3"
                         else:
@@ -542,6 +644,8 @@ label zyd:
                         luszcz "Przyjdem z nią innego dnia"
 
                         zyd "oke będę czekał!"
+
+                        $ social_links["zyd"]["time"] = "06:00 - 16:00"
 
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             play music "audio/music/pole.mp3"
@@ -571,6 +675,9 @@ label zyd:
 
                     zyd "Yay"
 
+                    $ social_links["zyd"]["description"] = "Obiecałem pomóc mu w przeniesieniu jego pradziadka z grobu do grobu do czego potrzebuję łopatki..."
+                    $ social_links["zyd"]["time"] = "06:00 - 16:00"
+
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
                     else:
@@ -599,6 +706,9 @@ label zyd:
                     zyd "ale jak znajdziesz to przynieś"
 
                     luszcz "okej"
+
+                    $ social_links["zyd"]["description"] = "Obiecałem pomóc mu w przeniesieniu jego pradziadka z grobu do grobu do czego potrzebuję łopatki..."
+                    $ social_links["zyd"]["time"] = "06:00 - 16:00"
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
@@ -1137,17 +1247,35 @@ label zyd:
                         zyd "Nawet mi się zrobiło żal pana Brauna…"
                         zyd "Oczywiście że do ciebie dołączę!"
 
-                        luszcz "Wybornie"
-
                         $ zyd_sojusznik = 1
                         $ liczba_sojusznikow += 1
                         $ zyd_wybory = 2
+
+                        luszcz "(Poczułem silną więź jaką stworzyłem z Żydem...)"
+                        $ social_links["zyd"]["rank"] = 3
+                        $ social_links["zyd"]["description"] = "Polak, Żyd – dwa bratanki, i do szabli, i do szklanki"
+                        $ social_links["zyd"]["show_meeting"] = False
+                        $ social_links["zyd"]["background_color"] = "#2326cc"
+                        show social_credits zorder 15 with dissolve
+                        $ renpy.pause(2.5)
+                        hide social_credits with dissolve
+
+                        luszcz "Wybornie"
                     
                     "{b}Nie trzeba{/b}":
                         luszcz "Naprawdę nie musisz mi sie odpłacać w żaden sposób"
 
                         zyd "Na pewno?"
                         zyd "cóż jeśli kiedyś będziesz potrzebował pomocy to możesz na mnie liczyć"
+                        
+                        luszcz "(Poczułem silną więź jaką stworzyłem z Żydem...)"
+                        $ social_links["zyd"]["rank"] = 3
+                        $ social_links["zyd"]["description"] = "Polak, Żyd – dwa bratanki, i do szabli, i do szklanki"
+                        $ social_links["zyd"]["show_meeting"] = False
+                        $ social_links["zyd"]["background_color"] = "#0a9120"
+                        show social_credits zorder 15 with dissolve
+                        $ renpy.pause(2.5)
+                        hide social_credits with dissolve
 
                         hide zyd
                         $ zyd_wybory = 2

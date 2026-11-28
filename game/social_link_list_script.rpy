@@ -3,6 +3,28 @@
 
 
 default social_links = {
+    "eminem": {
+
+        "name": "Cid/Shadow/Jan Kowalski",
+        "title": "Niespełniony pisarz",
+        "portrait": "images/social/eminem.png",
+        
+        "background_color": "#2326cc",
+
+        "known": True,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Po co komu ręka jak można mieć przyjaciela!",
+
+        "show_meeting": False,
+
+        "location": "Cmentarz Żydowski",
+        "time": "06:00 - 20:00"
+    },
+
     "burmistrz": {
 
         "name": "Burmistrz",
@@ -11,7 +33,7 @@ default social_links = {
         
         "background_color": "#151515",
 
-        "known": True,
+        "known": False,
 
         "rank": 1,
 
@@ -25,6 +47,28 @@ default social_links = {
         "time": "06:00 - 18:00"
     },
 
+    "tarczownik": {
+
+        "name": "Naofumi",
+        "title": "Tarczownik",
+        "portrait": "images/social/tarczownik.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "Obiecałem mu pomóc w poszukiwaniu tego jego psa czy innego szopa...",
+
+        "show_meeting": True,
+
+        "location": "Portal",
+        "time": "06:00 - 20:00"
+    },
+
     "zyd": {
 
         "name": "Żyd",
@@ -33,15 +77,37 @@ default social_links = {
         
         "background_color": "#151515",
 
-        "known": True,
+        "known": False,
 
         "rank": 1,
 
-        "max_rank": 4,
+        "max_rank": 3,
 
         "description": "Po akcji z Braunem poprosił mnie o pomoc z pewną sprawą...",
 
         "show_meeting": True,
+
+        "location": "Cmentarz Żydowski",
+        "time": "06:00 - 20:00"
+    },
+
+    "brown": {
+
+        "name": "Braun",
+        "title": "Judeorealista",
+        "portrait": "images/social/braun.png",
+        
+        "background_color": "#0a9120",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Łączy nas wspólna nienawiść do Żydów, Ukraińców, Uni Europejskiej, Imigrantów, Amerykanów i wielu innych...",
+
+        "show_meeting": False,
 
         "location": "Cmentarz Żydowski",
         "time": "06:00 - 20:00"

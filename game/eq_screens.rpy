@@ -10,8 +10,8 @@ init python:
 
 
 screen keymap_social_links():
-
-    key "b" action ToggleScreen("social_links")
+    if fight_on == 0:
+        key "b" action ToggleScreen("social_links")
 
 
 init python:

@@ -78,11 +78,39 @@ label burmistrz:
         burmistrz "Świetnie, to przyjdź na plac budowy przy ulicy Słonecznej to ci pokaże, gdzie powstanie centrum szkolenia nowych strażaków!"
         burmistrz "Do zobaczenia na placu"
 
-        $ social_links["burmistrz"]["known"] = True
-
         hide burmistrz
         show luszcz neutral at center
 
+        luszcz "(Udało mi się nawiązać kontakt z najważniejszymi osobami w mieście...)"
+
+        play music "audio/music/mope.mp3"
+        scene bg interrogation_room with wipeup
+        show luszcz prison at slightright
+        show bartuch neutral at slightleft
+        bartuch "Byłem zdumiony, siatką wpłwów u władzy jaką byłeś wstanie zbudować"
+        bartuch "Lecz wiem również, ze nie byłbyś wstanie tego dokonać samemu..."
+        bartuch "Kto ci w tym pomógł!?"
+
+        scene bg urzad_gminy2 with Fade(1.0, 0.5, 1.0, color="#fff")
+        show luszcz neutral at center
+
+        $ renpy.pause(0.5)
+
+        $ social_links["burmistrz"]["known"] = True
+        
+        $ renpy.music.set_volume(0.25, delay=0.3)
+        show social_credits zorder 15 with dissolve
+        play sound "audio/sfx/tarot.mp3"
+        $ renpy.pause(14.0)
+        hide social_credits with dissolve
+        $ renpy.music.set_volume(1.0, delay=0.3)
+
+        if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+            play music "audio/music/pole.mp3"
+        else:
+            play music "audio/music/pole_noc.mp3"
+
+        stop sound
         luszcz "Ehhh, znów się w coś wplątałem"
 
         $ burmistrz_social_link = 1
