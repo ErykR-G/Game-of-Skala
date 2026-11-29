@@ -375,6 +375,7 @@ label babcia:
         luszcz "Wow ale fajny"
 
         $ memy = 1
+        $ itemlvl += 4
         "{i}*Szalik z Memów został dodany do ekwipunku*{/i}" 
 
         luszcz "Dziękuję, rasistowska babciu"

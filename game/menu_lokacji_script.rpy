@@ -41,6 +41,16 @@ default trumen3 = 0
 default trumen4 = 0
 default trumen5 = 0
 
+default luszczlvl = 0
+default eminemlvl = 0
+default zydlvl = 0
+default kazumalvl = 0
+default urbanlvl = 0
+default tarczowniklvl = 0
+default itemlvl = 0
+default teamlvl = 0
+default poziomlvl = 100
+
 label menu_lokacji:
     label rynek:
         play sound "audio/sfx/traveling.mp3" 
@@ -91,28 +101,6 @@ label menu_lokacji:
         label rynek2:
             window hide
             menu:
-                "{i}LVL UP{/i}":
-                    $ luszcz_hp += 1
-                    $ luszcz_sp += 1
-                    if eminem_sojusznik == 1:
-                        $ eminem_hp += 1
-                        $ eminem_sp += 1
-                    if zyd_sojusznik == 1:
-                        $ zyd_hp += 1
-                        $ zyd_sp += 1
-                    if kazuma_sojusznik == 1:
-                        $ kazuma_hp += 1
-                        $ kazuma_sp += 1
-                    if urban_sojusznik == 1:
-                        $ urban_hp += 1
-                        $ urban_sp += 1
-                    if tarczownik_sojusznik == 1:
-                        $ tarczownik_hp += 1
-                        $ tarczownik_sp += 1
-                    "Poziom twojej drużyny się podniósł!"
-                    "(Nie dodałem jeszcze systemu levelowania, używać z rozwagą!)"
-                    jump rynek2
-
                 "{i}{image=a} Alejka (10min){/i}":
                     if timer > 9810 and timer <= 9840:
                         luszcz "Bal rozpocznie się już za niedługo"
@@ -3840,6 +3828,119 @@ label menu_lokacji:
         show rem neutral:
             xalign 0.95
             yalign 1.0
+        
+        if fight51_przegranko < 12:
+            $ teamlvl = teamlvl + 150 - 10*fight51_przegranko
+            if poziomlvl - teamlvl < 0:
+                $ teamlvl = teamlvl - poziomlvl
+                $ poziomlvl += 10
+                $ luszczlvl += 1
+                $ luszcz_hp += 1
+                $ luszcz_sp += 2
+                if eminem_sojusznik == 1:
+                    $ eminemlvl += 1
+                    $ eminem_hp += 1
+                    $ eminem_sp += 2
+                if zyd_sojusznik == 1:
+                    $ zydlvl += 1
+                    $ zyd_hp += 1
+                    $ zyd_sp += 2
+                if kazuma_sojusznik == 1:
+                    $ kazumalvl += 1
+                    $ kazuma_hp += 1
+                    $ kazuma_sp += 2
+                if urban_sojusznik == 1:
+                    $ urbanlvl += 1
+                    $ urban_hp += 1
+                    $ urban_sp += 2
+                if tarczownik_sojusznik == 1:
+                    $ tarczowniklvl += 1
+                    $ tarczownik_hp += 1
+                    $ tarczownik_sp += 2
+
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+                
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                        
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                queue sound "audio/sfx/lewelek.mp3"
+                "*Poziom twojej drużyny się podniósł!*"
+        $ fight51_przegranko = 0
         rem "Siostrczyko, siostrzyczko chyba przegraliśmy ten pojedynek"
         ram "Rem, Rem niestety na to wygląda"
         rem "Siostrczyko, siostrzyczko teraz musimy się oddać popędą seksualnym tego zboczeńca"
@@ -3925,6 +4026,119 @@ label menu_lokacji:
         show gnom3 neutral:
             xalign 0.75
             yalign 1.0
+        
+        if fight61_przegranko < 12:
+            $ teamlvl = teamlvl + 150 - 10*fight61_przegranko
+            if poziomlvl - teamlvl < 0:
+                $ teamlvl = teamlvl - poziomlvl
+                $ poziomlvl += 10
+                $ luszczlvl += 1
+                $ luszcz_hp += 1
+                $ luszcz_sp += 2
+                if eminem_sojusznik == 1:
+                    $ eminemlvl += 1
+                    $ eminem_hp += 1
+                    $ eminem_sp += 2
+                if zyd_sojusznik == 1:
+                    $ zydlvl += 1
+                    $ zyd_hp += 1
+                    $ zyd_sp += 2
+                if kazuma_sojusznik == 1:
+                    $ kazumalvl += 1
+                    $ kazuma_hp += 1
+                    $ kazuma_sp += 2
+                if urban_sojusznik == 1:
+                    $ urbanlvl += 1
+                    $ urban_hp += 1
+                    $ urban_sp += 2
+                if tarczownik_sojusznik == 1:
+                    $ tarczowniklvl += 1
+                    $ tarczownik_hp += 1
+                    $ tarczownik_sp += 2
+
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+                
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                        
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                queue sound "audio/sfx/lewelek.mp3"
+                "*Poziom twojej drużyny się podniósł!*"
+        $ fight61_przegranko = 0
         play sound "audio/sfx/gnomowo.mp3"
         gnom "We've been gnomed!"
 
@@ -4096,6 +4310,118 @@ label menu_lokacji:
         show luszcz neutral at left
         show zul neutral at slightright
 
+        if fight191_przegranko < 12:
+            $ teamlvl = teamlvl + 140 - 10*fight191_przegranko
+            if poziomlvl - teamlvl < 0:
+                $ teamlvl = teamlvl - poziomlvl
+                $ poziomlvl += 10
+                $ luszczlvl += 1
+                $ luszcz_hp += 1
+                $ luszcz_sp += 2
+                if eminem_sojusznik == 1:
+                    $ eminemlvl += 1
+                    $ eminem_hp += 1
+                    $ eminem_sp += 2
+                if zyd_sojusznik == 1:
+                    $ zydlvl += 1
+                    $ zyd_hp += 1
+                    $ zyd_sp += 2
+                if kazuma_sojusznik == 1:
+                    $ kazumalvl += 1
+                    $ kazuma_hp += 1
+                    $ kazuma_sp += 2
+                if urban_sojusznik == 1:
+                    $ urbanlvl += 1
+                    $ urban_hp += 1
+                    $ urban_sp += 2
+                if tarczownik_sojusznik == 1:
+                    $ tarczowniklvl += 1
+                    $ tarczownik_hp += 1
+                    $ tarczownik_sp += 2
+
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+                
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                        
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                queue sound "audio/sfx/lewelek.mp3"
+                "*Poziom twojej drużyny się podniósł!*"
+        $ fight191_przegranko = 0
         play sound "audio/sfx/rzygi.mp3"
 
         zul "Kurłeeeee"
@@ -4569,6 +4895,7 @@ label menu_lokacji:
                             "{b}Wybierz broń:{/b}"
 
                             "{b}Przepychaczka (ATK:2-4){/b}":
+                                $ itemlvl += 3
                                 $ chinczyk_przepychaczka -= 1
                                 if przepychaczka_liczba == 0 and luszcz_przepychaczka == 0 and urban_przepychaczka == 0 and zyd_przepychaczka == 0 and kazuma_przepychaczka == 0 and tarczownik_przepychaczka == 0:
                                     $ przepychaczka_liczba += 1
@@ -4586,12 +4913,14 @@ label menu_lokacji:
                                         "{b}Co chcesz zrobić?{/b}"
 
                                         "{b}Dodaj przepychaczkę{/b}" if chinczyk_przepychaczka > 0:
+                                            $ itemlvl += 3
                                             $ chinczyk_przepychaczka -= 1
                                             $ przepychaczka_liczba += 1
                                             "{i}*Przepychaczka została dodana do ekwipunku*{/i}"
                                             jump dev2
 
                                         "{b}Usuń przepychaczki{/b}":
+                                            $ itemlvl -= 3
                                             if luszcz_przepychaczka == 2:
                                                 $ luszcz_min_attack -= 2
                                                 $ luszcz_max_attack -= 2
@@ -4639,7 +4968,7 @@ label menu_lokacji:
 
                                             $ chinczyk_przepychaczka = 5
                                             $ przepychaczka_liczba = 0
-                                            "{i}*Znak drogowy został usunięty z ekwipunku*{/i}"
+                                            "{i}*Przepychaczka została usunięta z ekwipunku*{/i}"
                                             jump dev2
                                         
                                         "{b}Powrót{/b}":         
@@ -4648,6 +4977,7 @@ label menu_lokacji:
                             "{b}Znak Drogowy (ATK:1-6){/b}":
                                 if stop == 0:
                                     $ stop = 1
+                                    $ itemlvl += 4
                                     "{i}*Znak drogowy został dodany do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -4655,6 +4985,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Znak Drogowy z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if stop == 2:
                                                 $ luszcz_min_attack -= 1
                                                 $ luszcz_max_attack -= 4
@@ -4705,6 +5036,7 @@ label menu_lokacji:
                             "{b}Miecz Świetlny (ATK:3-4){/b}":
                                 if miecz_swietlny == 0:
                                     $ miecz_swietlny = 1
+                                    $ itemlvl += 4
                                     "{i}*Miecz Świetlny został dodany do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -4712,6 +5044,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Miecz Świetlny z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if miecz_swietlny == 2:
                                                 $ luszcz_min_attack -= 3
                                                 $ luszcz_max_attack -= 2
@@ -4762,6 +5095,7 @@ label menu_lokacji:
                             "{b}Ostrza Chaosu (ATK:0-3 FOR ALL){/b}":
                                 if ostrza_chaosu == 0:
                                     $ ostrza_chaosu = 1
+                                    $ itemlvl += 4
                                     "{i}*Ostrza Chaosu zostały dodane do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -4769,6 +5103,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Ostrza Chaosu z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if ostrza_chaosu == 2:
                                                 $ luszcz_min_attack -= 0
                                                 $ luszcz_max_attack -= 1
@@ -4818,6 +5153,7 @@ label menu_lokacji:
                             
                             "{b}Fajny Patyk (ATK:1-5){/b}":
                                 if patyk == 0:
+                                    $ itemlvl += 4
                                     $ patyk = 1
                                     "{i}*Fajny Patyk został dodany do ekwipunku*{/i}"
                                     jump dev2
@@ -4826,6 +5162,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Fajny Patyk z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if patyk == 2:
                                                 $ luszcz_min_attack -= 1
                                                 $ luszcz_max_attack -= 3
@@ -4875,6 +5212,7 @@ label menu_lokacji:
                             
                             "{b}Wężowa Bazooka (ATK:1-3){/b}":
                                 if bazooka == 0:
+                                    $ itemlvl += 4
                                     $ bazooka = 1
                                     "{i}*Wężowa Bazooka została dodana do ekwipunku*{/i}"
                                     jump dev2
@@ -4883,6 +5221,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Wężową Bazooke z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if bazooka == 2:
                                                 $ luszcz_min_attack -= 1
                                                 $ luszcz_max_attack -= 1
@@ -4932,6 +5271,7 @@ label menu_lokacji:
                             
                             "{b}Wydrukowany Miecz (ATK:2-5){/b}":
                                 if stop == 0:
+                                    $ itemlvl += 4
                                     $ stop = 1
                                     "{i}*Wydrukowany Miecz został dodany do ekwipunku*{/i}"
                                     jump dev2
@@ -4940,6 +5280,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Wydrukowany Miecz z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if stop == 2:
                                                 $ luszcz_min_attack -= 2
                                                 $ luszcz_max_attack -= 3
@@ -4999,6 +5340,7 @@ label menu_lokacji:
                                 $ chinczyk_klata -= 1
                                 if klata_liczba == 0 and luszcz_klata == 0 and urban_klata == 0 and zyd_klata == 0 and kazuma_klata == 0 and tarczownik_klata == 0 and eminem_klata == 0:
                                     $ klata_liczba += 1
+                                    $ itemlvl += 3
                                     if luszcz_klata == 0 and urban_klata == 0 and zyd_klata == 0 and kazuma_klata == 0 and tarczownik_klata == 0 and eminem_klata == 0:
                                         $ luszcz_klata = 1
                                         $ urban_klata = 1
@@ -5013,12 +5355,14 @@ label menu_lokacji:
                                         "{b}Co chcesz zrobić?{/b}"
 
                                         "{b}Dodaj Diamentową Klate{/b}" if chinczyk_klata > 0:
+                                            $ itemlvl += 3
                                             $ chinczyk_klata -= 1
                                             $ klata_liczba += 1
                                             "{i}*Diamentowa Klata została dodana do ekwipunku*{/i}"
                                             jump dev2
 
                                         "{b}Usuń Diamentowe Klaty{/b}":
+                                            $ itemlvl -= 3
                                             if luszcz_klata == 2:
                                                 $ luszcz_klata = 1
                                                 $ luszcz_nic = 2
@@ -5066,6 +5410,7 @@ label menu_lokacji:
                             "{b}Pierścień z Władców Pierścieni{/b}":
                                 if ring == 0:
                                     $ ring = 1
+                                    $ itemlvl += 4
                                     "{i}*Pierścień z Władców Pierścieni został dodany do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -5073,6 +5418,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Pierścień z Władców Pierścieni z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if ring == 2:
                                                 $ ring = 1
                                                 $ luszcz_nic = 2
@@ -5107,6 +5453,7 @@ label menu_lokacji:
                             "{b}VR Headset{/b}":
                                 if vr == 0:
                                     $ vr = 1
+                                    $ itemlvl += 4
                                     "{i}*VR Headset został dodany do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -5114,6 +5461,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć VR Headset z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if vr == 2:
                                                 $ vr = 1
                                                 $ luszcz_nic = 2
@@ -5148,6 +5496,7 @@ label menu_lokacji:
                             "{b}Szalik z Memów{/b}":
                                 if memy == 0:
                                     $ memy = 1
+                                    $ itemlvl += 4
                                     "{i}*Szalik z Memów został dodany do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -5155,6 +5504,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Szalik z Memów z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if memy == 2:
                                                 $ memy = 1
                                                 $ luszcz_nic = 2
@@ -5189,6 +5539,7 @@ label menu_lokacji:
                             "{b}Kawałek ziemi, po której stąpał Jan Paweł 2{/b}":
                                 if ziemia == 0:
                                     $ ziemia = 1
+                                    $ itemlvl += 4
                                     "{i}*Kawałek ziemi, po której stąpał Jan Paweł 2 został dodany do ekwipunku*{/i}"
                                     jump dev2
                                 else:
@@ -5196,6 +5547,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Kawałek ziemi, po której stąpał Jan Paweł 2 z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if ziemia == 2:
                                                 $ ziemia = 1
                                                 $ luszcz_nic = 2
@@ -5229,6 +5581,7 @@ label menu_lokacji:
                             
                             "{b}Długie Nogi{/b}":
                                 if nogi == 0:
+                                    $ itemlvl += 4
                                     $ nogi = 1
                                     "{i}*Długie Nogi zostały dodane do ekwipunku*{/i}"
                                     jump dev2
@@ -5237,6 +5590,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Długie Nogi z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if nogi == 2:
                                                 $ nogi = 1
                                                 $ luszcz_nic = 2
@@ -5276,6 +5630,7 @@ label menu_lokacji:
                             
                             "{b}Złoty Człowiek{/b}":
                                 if zloty == 0:
+                                    $ itemlvl += 4
                                     $ zloty = 1
                                     "{i}*Złoty Człowiek został dodany do ekwipunku*{/i}"
                                     jump dev2
@@ -5284,6 +5639,7 @@ label menu_lokacji:
                                         "{b}Czy chcesz usunąć Złotego Człowieka z ekwipunku{/b}"
 
                                         "{b}Tak{/b}":
+                                            $ itemlvl -= 4
                                             if zloty == 2:
                                                 $ zloty = 1
                                                 $ luszcz_nic = 2

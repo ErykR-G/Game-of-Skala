@@ -84,6 +84,33 @@ label fight181_stats:
                 
 label fight181:
     label wybor_fight181:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ fanatyk_hp = 60
+            $ fanatyk_min_attack = 3
+            $ fanatyk_max_attack = 7
+                    
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ fanatyk_hp = 70
+                $ fanatyk_min_attack = 4
+                $ fanatyk_max_attack = 8
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ fanatyk_hp = 80
+                    $ fanatyk_min_attack = 5
+                    $ fanatyk_max_attack = 9
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ fanatyk_hp = 90
+                        $ fanatyk_min_attack = 6
+                        $ fanatyk_max_attack = 10
+
+                    else:
+                        $ fanatyk_hp = 100
+                        $ fanatyk_min_attack = 7
+                        $ fanatyk_max_attack = 11
         play music "audio/music/fanatyk_fight.mp3"
         scene bg jezioro_fight
         $ ile_wrogow = 1
@@ -29288,7 +29315,6 @@ label fight181:
                 jump fight181
 
             "{b}Pomiń Walkę{/b}" if fight181_przegranko >= 3:
-                $ fight181_przegranko = 0
                 if fight181_przegranko == 3:
                     $ timer += 50
                 if fight181_przegranko == 4:
@@ -29309,6 +29335,7 @@ label fight181:
                     $ timer += 10
                 if fight181_przegranko == 12:
                     $ timer += 5
+                $ fight181_przegranko = 12
                 jump wygranko_fight181
 
     label wygranko_fight181:
@@ -29340,7 +29367,6 @@ label fight181:
         hide haczyki61
         hide haczyki62
         hide haczyki63
-        $ fight181_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

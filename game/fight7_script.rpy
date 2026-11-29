@@ -82,6 +82,64 @@ label fight71_stats:
 
 label fight71:
     label wybor_fight71:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ kartaginczyk1_hp = 15
+            $ kartaginczyk1_min_attack = 1
+            $ kartaginczyk1_max_attack = 3
+            $ kartaginczyk2_hp = 15
+            $ kartaginczyk2_min_attack = 1
+            $ kartaginczyk2_max_attack = 3
+            $ tanya_hp = 50
+            $ tanya_min_attack = 10
+            $ tanya_max_attack = 16
+
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ kartaginczyk1_hp = 20
+                $ kartaginczyk1_min_attack = 1
+                $ kartaginczyk1_max_attack = 4
+                $ kartaginczyk2_hp = 20
+                $ kartaginczyk2_min_attack = 1
+                $ kartaginczyk2_max_attack = 4
+                $ tanya_hp = 60
+                $ tanya_min_attack = 14
+                $ tanya_max_attack = 20
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ kartaginczyk1_hp = 25
+                    $ kartaginczyk1_min_attack = 2
+                    $ kartaginczyk1_max_attack = 4
+                    $ kartaginczyk2_hp = 25
+                    $ kartaginczyk2_min_attack = 2
+                    $ kartaginczyk2_max_attack = 4
+                    $ tanya_hp = 70
+                    $ tanya_min_attack = 18
+                    $ tanya_max_attack = 26
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ kartaginczyk1_hp = 30
+                        $ kartaginczyk1_min_attack = 2
+                        $ kartaginczyk1_max_attack = 5
+                        $ kartaginczyk2_hp = 30
+                        $ kartaginczyk2_min_attack = 2
+                        $ kartaginczyk2_max_attack = 5
+                        $ tanya_hp = 80
+                        $ tanya_min_attack = 22
+                        $ tanya_max_attack = 30
+
+                    else:
+                        $ kartaginczyk1_hp = 35
+                        $ kartaginczyk1_min_attack = 3
+                        $ kartaginczyk1_max_attack = 6
+                        $ kartaginczyk2_hp = 35
+                        $ kartaginczyk2_min_attack = 3
+                        $ kartaginczyk2_max_attack = 6
+                        $ tanya_hp = 90
+                        $ tanya_min_attack = 26
+                        $ tanya_max_attack = 34
+
         play music "audio/music/tanya_fight.mp3"
         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
             scene bg polnoc
@@ -23792,7 +23850,6 @@ label fight71:
                 jump fight71
 
             "{b}Pomiń Walkę{/b}" if fight71_przegranko >= 3:
-                $ fight71_przegranko = 0
                 if fight71_przegranko == 3:
                     $ timer += 50
                 if fight71_przegranko == 4:
@@ -23813,10 +23870,10 @@ label fight71:
                     $ timer += 10
                 if fight71_przegranko == 12:
                     $ timer += 5
+                $ fight71_przegranko = 12
                 jump wygranko_fight71
 
     label wygranko_fight71:
-        $ fight71_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

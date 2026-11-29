@@ -149,6 +149,120 @@ label duda:
             play music "audio/music/stomatolog2.mp3"
             show luszcz neutral at left
             show duda neutral at slightright
+
+            if fight201_przegranko < 12:
+                $ teamlvl = teamlvl + 150 - 10*fight201_przegranko
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                    
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                            
+                            if poziomlvl - teamlvl < 0:
+                                $ teamlvl = teamlvl - poziomlvl
+                                $ poziomlvl += 10
+                                $ luszczlvl += 1
+                                $ luszcz_hp += 1
+                                $ luszcz_sp += 2
+                                if eminem_sojusznik == 1:
+                                    $ eminemlvl += 1
+                                    $ eminem_hp += 1
+                                    $ eminem_sp += 2
+                                if zyd_sojusznik == 1:
+                                    $ zydlvl += 1
+                                    $ zyd_hp += 1
+                                    $ zyd_sp += 2
+                                if kazuma_sojusznik == 1:
+                                    $ kazumalvl += 1
+                                    $ kazuma_hp += 1
+                                    $ kazuma_sp += 2
+                                if urban_sojusznik == 1:
+                                    $ urbanlvl += 1
+                                    $ urban_hp += 1
+                                    $ urban_sp += 2
+                                if tarczownik_sojusznik == 1:
+                                    $ tarczowniklvl += 1
+                                    $ tarczownik_hp += 1
+                                    $ tarczownik_sp += 2
+                    queue sound "audio/sfx/lewelek.mp3"
+                    "*Poziom twojej drużyny się podniósł!*"
+
+            $ fight201_przegranko = 0
             luszcz "no to nam się udało"
 
             duda "tylko na jakiś czas, chuj się odradza"
@@ -197,6 +311,7 @@ label duda:
                         duda "proszę oto on"
 
                         $ miecz_swietlny = 1
+                        $ itemlvl += 4
 
                         "{i}*Miecz Świetlny został dodany do ekwipunku*{/i}"
 
@@ -332,6 +447,7 @@ label duda:
                     rydz_ryzyk "niechaj od tego okresu czasu dnia dzisiejszego służy on tobie tak jak służył nam"
 
                     $ miecz_swietlny = 1
+                    $ itemlvl += 4
 
                     "{i}*Miecz Świetlny został dodany do ekwipunku*{/i}"
 

@@ -77,6 +77,34 @@ label fight191_stats:
 
 label fight191:
     label wybor_fight191:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ zul_hp = 30
+            $ zul_min_attack = 1
+            $ zul_max_attack = 5
+                        
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ zul_hp = 35
+                $ zul_min_attack = 2
+                $ zul_max_attack = 6
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ zul_hp = 40
+                    $ zul_min_attack = 3
+                    $ zul_max_attack = 7
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ zul_hp = 45
+                        $ zul_min_attack = 4
+                        $ zul_max_attack = 8
+
+                    else:
+                        $ zul_hp = 50
+                        $ zul_min_attack = 5
+                        $ zul_max_attack = 9
+
         play music "audio/music/zul_fight.mp3"
         scene bg zul
         $ ile_wrogow = 1
@@ -23603,7 +23631,6 @@ label fight191:
                 jump fight191
 
             "{b}Pomiń Walkę{/b}" if fight191_przegranko >= 3:
-                $ fight191_przegranko = 0
                 if fight191_przegranko == 3:
                     $ timer += 50
                 if fight191_przegranko == 4:
@@ -23624,10 +23651,10 @@ label fight191:
                     $ timer += 10
                 if fight191_przegranko == 12:
                     $ timer += 5
+                $ fight191_przegranko = 12
                 jump wygranko_fight191
 
     label wygranko_fight191:
-        $ fight191_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

@@ -11,7 +11,7 @@ default social_links = {
         
         "background_color": "#2326cc",
 
-        "known": True,
+        "known": False,
 
         "rank": 1,
 
@@ -67,6 +67,28 @@ default social_links = {
 
         "location": "Portal",
         "time": "06:00 - 20:00"
+    },
+
+    "urban": {
+
+        "name": "Jerzy Urban",
+        "title": "Komóh",
+        "portrait": "images/social/urban.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "Obiecał mi pomóc w walce z natankiem, i by tego dokonać muszę pomóc mu zebrać kolegów...",
+
+        "show_meeting": True,
+
+        "location": "Jezioro",
+        "time": "09:00 - 18:00"
     },
 
     "zyd": {
@@ -141,8 +163,8 @@ init python:
 # ============================================================
 
 screen social_links():
-
     modal True
+    key "b" action Hide("social_links")
 
     zorder 200
 
@@ -360,24 +382,3 @@ screen social_links():
         size 18
 
         color "#777777"
-
-
-    # ========================================================
-    # KLAWISZ B
-    # ========================================================
-
-    key "b" action Hide("social_links")
-
-
-# ============================================================
-# OTWIERANIE SOCIAL LINKÓW
-# ============================================================
-
-screen social_links_key():
-
-    key "b" action Show("social_links")
-
-
-init python:
-
-    config.overlay_screens.append("social_links_key")

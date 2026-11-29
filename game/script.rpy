@@ -974,8 +974,9 @@ label social_links:
 
 label start:
     label prolog:
-        hide screen global_eq_key
-        hide screen keymap_social_links
+        $ ekin = 0
+        show screen global_eq_key
+        show screen social_links_key
         scene bg start
         show luszcz siedzi right at slightright
         show screen clock
@@ -1574,6 +1575,119 @@ label start:
             show emina spi at right
         
         play music "audio/music/alejka3.mp3"
+        if fight01_przegranko < 12:
+            $ teamlvl = teamlvl + 110 - 5*fight01_przegranko
+            if poziomlvl - teamlvl < 0:
+                $ teamlvl = teamlvl - poziomlvl
+                $ poziomlvl += 10
+                $ luszczlvl += 1
+                $ luszcz_hp += 1
+                $ luszcz_sp += 2
+                if eminem_sojusznik == 1:
+                    $ eminemlvl += 1
+                    $ eminem_hp += 1
+                    $ eminem_sp += 2
+                if zyd_sojusznik == 1:
+                    $ zydlvl += 1
+                    $ zyd_hp += 1
+                    $ zyd_sp += 2
+                if kazuma_sojusznik == 1:
+                    $ kazumalvl += 1
+                    $ kazuma_hp += 1
+                    $ kazuma_sp += 2
+                if urban_sojusznik == 1:
+                    $ urbanlvl += 1
+                    $ urban_hp += 1
+                    $ urban_sp += 2
+                if tarczownik_sojusznik == 1:
+                    $ tarczowniklvl += 1
+                    $ tarczownik_hp += 1
+                    $ tarczownik_sp += 2
+
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+                
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                        
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                queue sound "audio/sfx/lewelek.mp3"
+                "*Poziom twojej drużyny się podniósł!*"
+
+        $ fight01_przegranko = 0
         ""
         
         cid "..."
@@ -1621,8 +1735,8 @@ label start:
 
                         $ ile_item += 1
                         $ woda += 1
-                        show screen global_eq_key
-                        show screen keymap_social_links
+                        $ ekin = 1
+                        $ social_links["eminem"]["known"] = True
                         $ social_links["eminem"]["description"] = "Prawdziwa Sigma nie potrzebuje nikogo do pomocy!"
                         $ social_links["eminem"]["background_color"] = "#c01e1e"
 
@@ -1657,7 +1771,8 @@ label start:
 
             $ renpy.pause(0.5)
 
-            show screen keymap_social_links
+            $ ekin = 1
+            $ social_links["eminem"]["known"] = True
             
             $ renpy.music.set_volume(0.25, delay=0.3)
             show social_credits zorder 15 with dissolve
@@ -1665,6 +1780,9 @@ label start:
             $ renpy.pause(14.0)
             hide social_credits with dissolve
             $ renpy.music.set_volume(1.0, delay=0.3)
+
+            play music "audio/music/pole.mp3"
+            stop sound
 
             luszcz "aaaa, cos łaskocze mnie w brzuszku!"
 
@@ -1676,7 +1794,7 @@ label start:
 
             $ ile_item += 1
             $ woda += 1
-            show screen global_eq_key
+            
 
             cid "Włożyłem ją do twojego ekwipunku"
             cid "Wiedziałeś że wciskając E możesz otworzyć ekwipunek?"

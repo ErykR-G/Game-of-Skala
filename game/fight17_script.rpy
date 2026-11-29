@@ -145,6 +145,64 @@ label fight171:
             scene bg granica8_noc 
         show auto zorder 1
 
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ delta_hp = 25
+            $ delta_min_attack = 0
+            $ delta_max_attack = 3
+            $ epsilon_hp = 25
+            $ epsilon_min_attack = 1
+            $ epsilon_max_attack = 4
+            $ gamma_hp = 40
+            $ gamma_min_attack = 3
+            $ gamma_max_attack = 9
+                    
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ delta_hp = 30
+                $ delta_min_attack = 1
+                $ delta_max_attack = 4
+                $ epsilon_hp = 30
+                $ epsilon_min_attack = 2
+                $ epsilon_max_attack = 5
+                $ gamma_hp = 45
+                $ gamma_min_attack = 4
+                $ gamma_max_attack = 10
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ delta_hp = 35
+                    $ delta_min_attack = 2
+                    $ delta_max_attack = 4
+                    $ epsilon_hp = 35
+                    $ epsilon_min_attack = 3
+                    $ epsilon_max_attack = 5
+                    $ gamma_hp = 50
+                    $ gamma_min_attack = 5
+                    $ gamma_max_attack = 11
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ delta_hp = 40
+                        $ delta_min_attack = 2
+                        $ delta_max_attack = 5
+                        $ epsilon_hp = 40
+                        $ epsilon_min_attack = 3
+                        $ epsilon_max_attack = 6
+                        $ gamma_hp = 55
+                        $ gamma_min_attack = 6
+                        $ gamma_max_attack = 12
+
+                    else:
+                        $ delta_hp = 45
+                        $ delta_min_attack = 3
+                        $ delta_max_attack = 5
+                        $ epsilon_hp = 45
+                        $ epsilon_min_attack = 4
+                        $ epsilon_max_attack = 6
+                        $ gamma_hp = 60
+                        $ gamma_min_attack = 7
+                        $ gamma_max_attack = 13
+
         $ ile_wrogow = 3
         show delta fight zorder 10 at wrog1
         show screen delta_stats
@@ -22822,7 +22880,6 @@ label fight171:
 
             "{b}Pomiń Walkę{/b}" if fight171_przegranko >= 3:
                 $ gacie_ukradniete = 0
-                $ fight171_przegranko = 0
                 if fight171_przegranko == 3:
                     $ timer += 50
                 if fight171_przegranko == 4:
@@ -22843,10 +22900,10 @@ label fight171:
                     $ timer += 10
                 if fight171_przegranko == 12:
                     $ timer += 5
+                $ fight171_przegranko = 12
                 jump wygranko_fight171
 
     label wygranko_fight171:
-        $ fight171_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

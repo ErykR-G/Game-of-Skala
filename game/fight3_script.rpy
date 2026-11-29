@@ -75,6 +75,49 @@ label fight31_stats:
 
 label fight31:
     label wybor_fight31:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ yippee1_hp = 50
+            $ yippee1_min_attack = 4
+            $ yippee1_max_attack = 7
+            $ yippee2_hp = 50
+            $ yippee2_min_attack = 4
+            $ yippee2_max_attack = 7
+                
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ yippee1_hp = 55
+                $ yippee1_min_attack = 5
+                $ yippee1_max_attack = 7
+                $ yippee2_hp = 55
+                $ yippee2_min_attack = 5
+                $ yippee2_max_attack = 7
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ yippee1_hp = 65
+                    $ yippee1_min_attack = 6
+                    $ yippee1_max_attack = 8
+                    $ yippee2_hp = 55
+                    $ yippee2_min_attack = 6
+                    $ yippee2_max_attack = 8
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ yippee1_hp = 75
+                        $ yippee1_min_attack = 7
+                        $ yippee1_max_attack = 9
+                        $ yippee2_hp = 75
+                        $ yippee2_min_attack = 7
+                        $ yippee2_max_attack = 9
+
+                    else:
+                        $ yippee1_hp = 85
+                        $ yippee1_min_attack = 8
+                        $ yippee1_max_attack = 11
+                        $ yippee2_hp = 85
+                        $ yippee2_min_attack = 8
+                        $ yippee2_max_attack = 11
+
         play music "audio/music/yippee_fight.mp3"
         scene bg lethal12
         $ ile_wrogow = 2
@@ -22733,7 +22776,6 @@ label fight31:
                 jump fight31
 
             "{b}Pomiń Walkę{/b}" if fight31_przegranko >= 3:
-                $ fight31_przegranko = 0
                 if fight31_przegranko == 3:
                     $ timer += 50
                 if fight31_przegranko == 4:
@@ -22754,10 +22796,10 @@ label fight31:
                     $ timer += 10
                 if fight31_przegranko == 12:
                     $ timer += 5
+                $ fight31_przegranko = 12
                 jump wygranko_fight31
 
     label wygranko_fight31:
-        $ fight31_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

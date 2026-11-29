@@ -23030,7 +23030,6 @@ label fight01:
                 jump fight01
 
             "{b}Pomiń Walkę{/b}" if fight01_przegranko >= 3:
-                $ fight01_przegranko = 0
                 if fight01_przegranko == 3:
                     $ timer += 50
                 if fight01_przegranko == 4:
@@ -23051,10 +23050,10 @@ label fight01:
                     $ timer += 10
                 if fight01_przegranko == 12:
                     $ timer += 5
+                $ fight01_przegranko = 12
                 jump wygranko_fight01
 
     label wygranko_fight01:
-        $ fight01_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

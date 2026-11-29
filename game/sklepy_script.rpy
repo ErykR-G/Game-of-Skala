@@ -347,6 +347,7 @@ label sklepy:
                     $ chinczyk_przepychaczka -= 1
                     $ money -= 4
                     play sound "audio/sfx/kupno.mp3"
+                    $ itemlvl += 3
                     "{i}*Przepychaczka x 1 została dodana do ekwipunku*{/i}"
                     jump chinczyk2
                 
@@ -362,6 +363,7 @@ label sklepy:
                     $ chinczyk_klata -= 1
                     $ money -= 4
                     play sound "audio/sfx/kupno.mp3"
+                    $ itemlvl += 3
                     "{i}*Diamentowa Klata x 1 została dodana do ekwipunku*{/i}"
                     jump chinczyk2
 

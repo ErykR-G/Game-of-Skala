@@ -75,6 +75,64 @@ label fight61_stats:
 
 label fight61:
     label wybor_fight61:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ gnom1_hp = 15
+            $ gnom1_min_attack = 1
+            $ gnom1_max_attack = 3
+            $ gnom3_hp = 15
+            $ gnom3_min_attack = 1
+            $ gnom3_max_attack = 3
+            $ gnom2_hp = 15
+            $ gnom2_min_attack = 1
+            $ gnom2_max_attack = 3
+                
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ gnom1_hp = 20
+                $ gnom1_min_attack = 1
+                $ gnom1_max_attack = 3
+                $ gnom3_hp = 20
+                $ gnom3_min_attack = 1
+                $ gnom3_max_attack = 3
+                $ gnom2_hp = 20
+                $ gnom2_min_attack = 1
+                $ gnom2_max_attack = 3
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ gnom1_hp = 25
+                    $ gnom1_min_attack = 2
+                    $ gnom1_max_attack = 4
+                    $ gnom3_hp = 25
+                    $ gnom3_min_attack = 2
+                    $ gnom3_max_attack = 4
+                    $ gnom2_hp = 25
+                    $ gnom2_min_attack = 2
+                    $ gnom2_max_attack = 4
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ gnom1_hp = 30
+                        $ gnom1_min_attack = 3
+                        $ gnom1_max_attack = 5
+                        $ gnom3_hp = 30
+                        $ gnom3_min_attack = 3
+                        $ gnom3_max_attack = 5
+                        $ gnom2_hp = 30
+                        $ gnom2_min_attack = 3
+                        $ gnom2_max_attack = 5
+
+                    else:
+                        $ gnom1_hp = 35
+                        $ gnom1_min_attack = 4
+                        $ gnom1_max_attack = 6
+                        $ gnom3_hp = 35
+                        $ gnom3_min_attack = 4
+                        $ gnom3_max_attack = 6
+                        $ gnom2_hp = 35
+                        $ gnom2_min_attack = 4
+                        $ gnom2_max_attack = 6
+
         play music "audio/music/gnoms_fight.mp3"
         scene bg gnoms
         $ ile_wrogow = 3
@@ -25244,7 +25302,6 @@ label fight61:
                 jump fight61
 
             "{b}Pomiń Walkę{/b}" if fight61_przegranko >= 3:
-                $ fight61_przegranko = 0
                 if fight61_przegranko == 3:
                     $ timer += 50
                 if fight61_przegranko == 4:
@@ -25265,10 +25322,10 @@ label fight61:
                     $ timer += 10
                 if fight61_przegranko == 12:
                     $ timer += 5
+                $ fight61_przegranko = 12
                 jump wygranko_fight61
 
     label wygranko_fight61:
-        $ fight61_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

@@ -81,6 +81,62 @@ label fight121_stats:
     default tarczownik_horn = 0
 
 label fight121:
+    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        $ krystian_hp = 30
+        $ krystian_min_attack = 3
+        $ krystian_max_attack = 7
+        $ nawrocki_hp = 20
+        $ nawrocki_min_attack = 1
+        $ nawrocki_max_attack = 3
+        $ tusk_hp = 20
+        $ tusk_min_attack = 1
+        $ tusk_max_attack = 3
+    else:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            $ krystian_hp = 35
+            $ krystian_min_attack = 3
+            $ krystian_max_attack = 7
+            $ nawrocki_hp = 25
+            $ nawrocki_min_attack = 2
+            $ nawrocki_max_attack = 4
+            $ tusk_hp = 25
+            $ tusk_min_attack = 2
+            $ tusk_max_attack = 4
+
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                $ krystian_hp = 40
+                $ krystian_min_attack = 4
+                $ krystian_max_attack = 8
+                $ nawrocki_hp = 30
+                $ nawrocki_min_attack = 3
+                $ nawrocki_max_attack = 5
+                $ tusk_hp = 30
+                $ tusk_min_attack = 3
+                $ tusk_max_attack = 5
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    $ krystian_hp = 45
+                    $ krystian_min_attack = 5
+                    $ krystian_max_attack = 9
+                    $ nawrocki_hp = 35
+                    $ nawrocki_min_attack = 4
+                    $ nawrocki_max_attack = 6
+                    $ tusk_hp = 35
+                    $ tusk_min_attack = 4
+                    $ tusk_max_attack = 6
+
+                else:
+                    $ krystian_hp = 50
+                    $ krystian_min_attack = 6
+                    $ krystian_max_attack = 10
+                    $ nawrocki_hp = 40
+                    $ nawrocki_min_attack = 5
+                    $ nawrocki_max_attack = 7
+                    $ tusk_hp = 40
+                    $ tusk_min_attack = 5
+                    $ tusk_max_attack = 7
     play music "audio/music/krystian_fight.mp3"
     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
         scene bg krystian_fight
@@ -23666,7 +23722,6 @@ label fight121:
                 jump fight121
 
             "{b}Pomiń Walkę{/b}" if fight121_przegranko >= 3:
-                $ fight121_przegranko = 0
                 if fight121_przegranko == 3:
                     $ timer += 50
                 if fight121_przegranko == 4:
@@ -23687,10 +23742,10 @@ label fight121:
                     $ timer += 10
                 if fight121_przegranko == 12:
                     $ timer += 5
+                $ fight121_przegranko = 12
                 jump wygranko_fight121
 
     label wygranko_fight121:
-        $ fight121_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

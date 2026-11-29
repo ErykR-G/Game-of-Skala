@@ -78,6 +78,62 @@ label fight131_stats:
 
 label fight131:
     label wybor_fight131:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ zombie3_hp = 20
+            $ zombie3_min_attack = 1
+            $ zombie3_max_attack = 4
+            $ all_star_zombie2_hp = 35
+            $ all_star_zombie2_min_attack = 2
+            $ all_star_zombie2_max_attack = 5
+            $ newspaper_zombie1_hp = 60
+            $ newspaper_zombie1_min_attack = 1
+            $ newspaper_zombie1_max_attack = 6
+            
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ zombie3_hp = 25
+                $ zombie3_min_attack = 1
+                $ zombie3_max_attack = 4
+                $ all_star_zombie2_hp = 40
+                $ all_star_zombie2_min_attack = 2
+                $ all_star_zombie2_max_attack = 5
+                $ newspaper_zombie1_hp = 70
+                $ newspaper_zombie1_min_attack = 1
+                $ newspaper_zombie1_max_attack = 6
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ zombie3_hp = 30
+                    $ zombie3_min_attack = 2
+                    $ zombie3_max_attack = 5
+                    $ all_star_zombie2_hp = 45
+                    $ all_star_zombie2_min_attack = 3
+                    $ all_star_zombie2_max_attack = 6
+                    $ newspaper_zombie1_hp = 75
+                    $ newspaper_zombie1_min_attack = 2
+                    $ newspaper_zombie1_max_attack = 7
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ zombie3_hp = 35
+                        $ zombie3_min_attack = 3
+                        $ zombie3_max_attack = 6
+                        $ all_star_zombie2_hp = 50
+                        $ all_star_zombie2_min_attack = 4
+                        $ all_star_zombie2_max_attack = 7
+                        $ newspaper_zombie1_hp = 80
+                        $ newspaper_zombie1_min_attack = 3
+                        $ newspaper_zombie1_max_attack = 8
+
+                    else:
+                        $ zombie3_hp = 40
+                        $ zombie3_min_attack = 4
+                        $ zombie3_max_attack = 7
+                        $ all_star_zombie2_hp = 55
+                        $ all_star_zombie2_min_attack = 5
+                        $ all_star_zombie2_max_attack = 8
+                        $ newspaper_zombie1_hp = 85
+                        $ newspaper_zombie1_min_attack = 4
+                        $ newspaper_zombie1_max_attack = 9
         play music "audio/music/toxic3.mp3"
         scene bg toxic_pea
         $ ile_wrogow = 3
@@ -24852,7 +24908,6 @@ label fight131:
                 jump fight131
 
             "{b}Pomiń Walkę{/b}" if fight131_przegranko >= 3:
-                $ fight131_przegranko = 0
                 if fight131_przegranko == 3:
                     $ timer += 50
                 if fight131_przegranko == 4:
@@ -24873,10 +24928,10 @@ label fight131:
                     $ timer += 10
                 if fight131_przegranko == 12:
                     $ timer += 5
+                $ fight131_przegranko = 12
                 jump wygranko_fight131
 
     label wygranko_fight131:
-        $ fight131_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

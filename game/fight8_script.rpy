@@ -78,6 +78,59 @@ label fight81_stats:
 
 label fight81:
     label wybor_fight81:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ obama_hp = 28
+            $ obama_min_attack = 2
+            $ obama_max_attack = 3
+            $ prymon_hp = 39
+            $ prymon_min_attack = 2
+            $ prymon_max_attack = 4
+            $ kononowicz_hp = 28
+            $ kononowicz_min_attack = 2
+            $ kononowicz_max_attack  = 3
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ obama_hp = 33
+                $ obama_min_attack = 2
+                $ obama_max_attack = 4
+                $ prymon_hp = 44
+                $ prymon_min_attack = 2
+                $ prymon_max_attack = 5
+                $ kononowicz_hp = 33
+                $ kononowicz_min_attack = 2
+                $ kononowicz_max_attack  = 4
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ obama_hp = 38
+                    $ obama_min_attack = 3
+                    $ obama_max_attack = 5
+                    $ prymon_hp = 49
+                    $ prymon_min_attack = 3
+                    $ prymon_max_attack = 6
+                    $ kononowicz_hp = 38
+                    $ kononowicz_min_attack = 3
+                    $ kononowicz_max_attack  = 5
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ obama_hp = 44
+                        $ obama_min_attack = 4
+                        $ obama_max_attack = 6
+                        $ prymon_hp = 55
+                        $ prymon_min_attack = 4
+                        $ prymon_max_attack = 7
+                        $ kononowicz_hp = 44
+                        $ kononowicz_min_attack = 4
+                        $ kononowicz_max_attack  = 6
+                    else:
+                        $ obama_hp = 49
+                        $ obama_min_attack = 5
+                        $ obama_max_attack = 7
+                        $ prymon_hp = 60
+                        $ prymon_min_attack = 5
+                        $ prymon_max_attack = 8
+                        $ kononowicz_hp = 49
+                        $ kononowicz_min_attack = 5
+                        $ kononowicz_max_attack  = 7
         play music "audio/music/cult_fight.mp3"
         scene bg dziady2
         $ ile_wrogow = 3
@@ -23443,7 +23496,6 @@ label fight81:
                 jump fight81
 
             "{b}Pomiń Walkę{/b}" if fight81_przegranko >= 3:
-                $ fight81_przegranko = 0
                 if fight81_przegranko == 3:
                     $ timer += 50
                 if fight81_przegranko == 4:
@@ -23464,10 +23516,10 @@ label fight81:
                     $ timer += 10
                 if fight81_przegranko == 12:
                     $ timer += 5
+                $ fight81_przegranko = 12
                 jump wygranko_fight81
 
     label wygranko_fight81:
-        $ fight81_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

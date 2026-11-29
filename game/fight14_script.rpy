@@ -87,6 +87,62 @@ label fight141_stats:
 
 label fight141:
     label wybor_fight141:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ all_star_zombie3_hp = 35
+            $ all_star_zombie3_min_attack = 2
+            $ all_star_zombie3_max_attack = 5
+            $ newspaper_zombie2_hp = 60
+            $ newspaper_zombie2_min_attack = 1
+            $ newspaper_zombie2_max_attack = 6
+            $ engineer1_hp = 45
+            $ engineer1_min_attack = 3 
+            $ engineer1_max_attack = 4
+            
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ all_star_zombie3_hp = 40
+                $ all_star_zombie3_min_attack = 2
+                $ all_star_zombie3_max_attack = 5
+                $ newspaper_zombie2_hp = 70
+                $ newspaper_zombie2_min_attack = 1
+                $ newspaper_zombie2_max_attack = 6
+                $ engineer1_hp = 50
+                $ engineer1_min_attack = 3 
+                $ engineer1_max_attack = 5
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ all_star_zombie3_hp = 45
+                    $ all_star_zombie3_min_attack = 3
+                    $ all_star_zombie3_max_attack = 6
+                    $ newspaper_zombie2_hp = 75
+                    $ newspaper_zombie2_min_attack = 2
+                    $ newspaper_zombie2_max_attack = 7
+                    $ engineer1_hp = 55
+                    $ engineer1_min_attack = 4 
+                    $ engineer1_max_attack = 6
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ all_star_zombie3_hp = 50
+                        $ all_star_zombie3_min_attack = 4
+                        $ all_star_zombie3_max_attack = 7
+                        $ newspaper_zombie2_hp = 80
+                        $ newspaper_zombie2_min_attack = 3
+                        $ newspaper_zombie2_max_attack = 8
+                        $ engineer1_hp = 60
+                        $ engineer1_min_attack = 5 
+                        $ engineer1_max_attack = 7
+
+                    else:
+                        $ all_star_zombie3_hp = 55
+                        $ all_star_zombie3_min_attack = 5
+                        $ all_star_zombie3_max_attack = 8
+                        $ newspaper_zombie2_hp = 85
+                        $ newspaper_zombie2_min_attack = 4
+                        $ newspaper_zombie2_max_attack = 9
+                        $ engineer1_hp = 65
+                        $ engineer1_min_attack = 6 
+                        $ engineer1_max_attack = 8
         play music "audio/music/toxic3.mp3"
         scene bg toxic_pea
         $ ile_wrogow = 3
@@ -22781,8 +22837,29 @@ label fight141:
             $ engineer1_turret = 1 
             $ engineer1_tuba = 5
             play sound "audio/sfx/mam_turreta.mp3"
-            $ engineer1_max_attack_now = 4
-            $ engineer1_min_attack_now = 1
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+                $ engineer1_max_attack_now = 3
+                $ engineer1_min_attack_now = 0
+                        
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                    $ engineer1_min_attack_now = 1
+                    $ engineer1_max_attack_now = 4
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                        $ engineer1_min_attack_now = 2
+                        $ engineer1_max_attack_now = 4
+
+                    else:
+                        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                            $ engineer1_min_attack_now = 3
+                            $ engineer1_max_attack_now = 5
+
+                        else:
+                            $ engineer1_min_attack_now = 4
+                            $ engineer1_max_attack_now = 6
+
             $ engineer1_max_attack_now_true = engineer1_max_attack_now
             $ engineer1_min_attack_now_true = engineer1_min_attack_now
             show engineer1 fight3
@@ -25578,7 +25655,6 @@ label fight141:
                 jump fight141
 
             "{b}Pomiń Walkę{/b}" if fight141_przegranko >= 3:
-                $ fight141_przegranko = 0
                 if fight141_przegranko == 3:
                     $ timer += 50
                 if fight141_przegranko == 4:
@@ -25599,10 +25675,10 @@ label fight141:
                     $ timer += 10
                 if fight141_przegranko == 12:
                     $ timer += 5
+                $ fight141_przegranko = 12
                 jump wygranko_fight141
 
     label wygranko_fight141:
-        $ fight141_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

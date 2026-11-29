@@ -275,6 +275,7 @@ label jezioro:
                 luszcz "Myślę że noszenie ich podczas walki to dobry pomysł"
 
                 $ vr = 1
+                $ itemlvl += 4
                 hide vr2
                 hide v
                 play sound "audio/sfx/beta.mp3"
@@ -747,6 +748,119 @@ label jezioro:
         else:
             scene bg jezioro4
 
+        if fight181_przegranko < 12:
+            $ teamlvl = teamlvl + 120 - 10*fight181_przegranko
+            if poziomlvl - teamlvl < 0:
+                $ teamlvl = teamlvl - poziomlvl
+                $ poziomlvl += 10
+                $ luszczlvl += 1
+                $ luszcz_hp += 1
+                $ luszcz_sp += 2
+                if eminem_sojusznik == 1:
+                    $ eminemlvl += 1
+                    $ eminem_hp += 1
+                    $ eminem_sp += 2
+                if zyd_sojusznik == 1:
+                    $ zydlvl += 1
+                    $ zyd_hp += 1
+                    $ zyd_sp += 2
+                if kazuma_sojusznik == 1:
+                    $ kazumalvl += 1
+                    $ kazuma_hp += 1
+                    $ kazuma_sp += 2
+                if urban_sojusznik == 1:
+                    $ urbanlvl += 1
+                    $ urban_hp += 1
+                    $ urban_sp += 2
+                if tarczownik_sojusznik == 1:
+                    $ tarczowniklvl += 1
+                    $ tarczownik_hp += 1
+                    $ tarczownik_sp += 2
+
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+                
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                        
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                queue sound "audio/sfx/lewelek.mp3"
+                "*Poziom twojej drużyny się podniósł!*"
+
+        $ fight181_przegranko = 0
         $ money += 2
         "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
 

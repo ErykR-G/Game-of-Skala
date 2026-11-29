@@ -75,6 +75,49 @@ label fight161_stats:
 
 label fight161:
     label wybor_fight161:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ policja1_hp = 35
+            $ policja1_min_attack = 5
+            $ policja1_max_attack = 8
+            $ policja2_hp = 35
+            $ policja2_min_attack = 5
+            $ policja2_max_attack = 8
+                    
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ policja1_hp = 40
+                $ policja1_min_attack = 6
+                $ policja1_max_attack = 9
+                $ policja2_hp = 40
+                $ policja2_min_attack = 6
+                $ policja2_max_attack = 9
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ policja1_hp = 45
+                    $ policja1_min_attack = 7
+                    $ policja1_max_attack = 10
+                    $ policja2_hp = 45
+                    $ policja2_min_attack = 7
+                    $ policja2_max_attack = 10
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ policja1_hp = 50
+                        $ policja1_min_attack = 8
+                        $ policja1_max_attack = 11
+                        $ policja2_hp = 50
+                        $ policja2_min_attack = 8
+                        $ policja2_max_attack = 11
+
+                    else:
+                        $ policja1_hp = 55
+                        $ policja1_min_attack = 9
+                        $ policja1_max_attack = 12
+                        $ policja2_hp = 55
+                        $ policja2_min_attack = 9
+                        $ policja2_max_attack = 12
+
         play music "audio/music/policja_fight.mp3"
         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
             scene bg jezioro_fight
@@ -22980,7 +23023,6 @@ label fight161:
 
             "{b}Pomiń Walkę{/b}" if fight161_przegranko >= 3:
                 $ gacie_ukradniete = 0
-                $ fight161_przegranko = 0
                 if fight161_przegranko == 3:
                     $ timer += 50
                 if fight161_przegranko == 4:
@@ -23001,10 +23043,10 @@ label fight161:
                     $ timer += 10
                 if fight161_przegranko == 12:
                     $ timer += 5
+                $ fight161_przegranko = 12
                 jump wygranko_fight161
 
     label wygranko_fight161:
-        $ fight161_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

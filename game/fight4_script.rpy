@@ -85,6 +85,19 @@ label fight41_stats:
 
 label fight41:
     label wybor_fight41:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ czarny_hp = 90 
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ czarny_hp = 100
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ czarny_hp = 110
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ czarny_hp = 120
+                    else:
+                        $ czarny_hp = 130
         play music "audio/music/czarny_fight.mp3"
         scene bg lethal17
         $ ile_wrogow = 1
@@ -22720,7 +22733,6 @@ label fight41:
                 jump fight41
 
             "{b}Pomiń Walkę{/b}" if fight41_przegranko >= 3:
-                $ fight41_przegranko = 0
                 if fight41_przegranko == 3:
                     $ timer += 50
                 if fight41_przegranko == 4:
@@ -22741,10 +22753,10 @@ label fight41:
                     $ timer += 10
                 if fight41_przegranko == 12:
                     $ timer += 5
+                $ fight41_przegranko = 12
                 jump wygranko_fight41
 
     label wygranko_fight41:
-        $ fight41_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

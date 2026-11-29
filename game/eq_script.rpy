@@ -1,3 +1,4 @@
+
 label bronie: 
     default gitara = 2
     default fuck = 3

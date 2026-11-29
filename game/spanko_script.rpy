@@ -1047,6 +1047,7 @@ label drukarka3d2:
     show luszcz neutral at center
   
     $ miecz3d = 1
+    $ itemlvl += 4
     "{i}*Wydrukowany Miecz został dodany do ekwipunku*{/i}"
     luszcz "Hel je"
     

@@ -342,6 +342,7 @@ label allozaur:
                                 luszcz "Ale wziąć trochę ziemi nie zaszkodzi."
 
                                 $ ziemia = 1
+                                $ itemlvl += 4
 
                                 "{i}*Kawałek ziemi po której stąpał jp2 został dodany do ekwipunku*{/i}" 
 

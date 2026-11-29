@@ -85,6 +85,34 @@ label fight21_stats:
 
 label fight21:
     label wybor_fight21:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ braun_hp = 60
+            $ braun_min_attack = 4
+            $ braun_max_attack = 8
+
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ braun_hp = 70
+                $ braun_min_attack = 5
+                $ braun_max_attack = 9
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 65:
+                    $ braun_hp = 80
+                    $ braun_min_attack = 6
+                    $ braun_max_attack = 11
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ braun_hp = 90
+                        $ braun_min_attack = 7
+                        $ braun_max_attack = 13
+
+                    else:
+                        $ braun_hp = 100
+                        $ braun_min_attack = 8
+                        $ braun_max_attack = 15
+
         play music "audio/music/braun_fight.mp3"
         scene bg monopolowy
         $ ile_wrogow = 1
@@ -21042,7 +21070,7 @@ label fight21:
 
             braun "Co bóg złączył niech człwowiek nie rozdziela!"
 
-            $ braun_hp_now = 35
+            $ braun_hp_now = braun_hp // 2 
             $ braun_max_attack_now += 1
             $ braun_max_attack_now_true += 1
             $ braun_min_attack_now += 1
@@ -23370,7 +23398,6 @@ label fight21:
                 jump fight21
 
             "{b}Pomiń Walkę{/b}" if fight21_przegranko >= 3:
-                $ fight21_przegranko = 0
                 if fight21_przegranko == 3:
                     $ timer += 50
                 if fight21_przegranko == 4:
@@ -23391,10 +23418,10 @@ label fight21:
                     $ timer += 10
                 if fight21_przegranko == 12:
                     $ timer += 5
+                $ fight21_przegranko = 12
                 jump wygranko_fight21
 
     label wygranko_fight21:
-        $ fight21_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

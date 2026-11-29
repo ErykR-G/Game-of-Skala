@@ -721,6 +721,7 @@ label gotka:
             
             $ luszcz_hp += 15
             $ nogi = 2
+            $ itemlvl += 4
 
             gotka "O, wreszcie się obudziłeś"
 

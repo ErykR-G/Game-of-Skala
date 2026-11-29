@@ -75,6 +75,49 @@ label fight51_stats:
 
 label fight51:
     label wybor_fight51:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ ram_hp = 30
+            $ ram_min_attack = 2
+            $ ram_max_attack = 5
+            $ rem_hp = 30
+            $ rem_min_attack = 2
+            $ rem_max_attack = 5
+                
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ ram_hp = 35
+                $ ram_min_attack = 2
+                $ ram_max_attack = 5
+                $ rem_hp = 35
+                $ rem_min_attack = 2
+                $ rem_max_attack = 5
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ ram_hp = 45
+                    $ ram_min_attack = 3
+                    $ ram_max_attack = 6
+                    $ rem_hp = 45
+                    $ rem_min_attack = 3
+                    $ rem_max_attack = 6
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ ram_hp = 55
+                        $ ram_min_attack = 4
+                        $ ram_max_attack = 7
+                        $ rem_hp = 55
+                        $ rem_min_attack = 4
+                        $ rem_max_attack = 7
+
+                    else:
+                        $ ram_hp = 65
+                        $ ram_min_attack = 5
+                        $ ram_max_attack = 8
+                        $ rem_hp = 65
+                        $ rem_min_attack = 5
+                        $ rem_max_attack = 8
+
         play music "audio/music/raem_fight.mp3"
         scene bg raem
         $ ile_wrogow = 2
@@ -23284,7 +23327,6 @@ label fight51:
                 jump fight51
 
             "{b}Pomiń Walkę{/b}" if fight51_przegranko >= 3:
-                $ fight51_przegranko = 0
                 if fight51_przegranko == 3:
                     $ timer += 50
                 if fight51_przegranko == 4:
@@ -23305,10 +23347,10 @@ label fight51:
                     $ timer += 10
                 if fight51_przegranko == 12:
                     $ timer += 5
+                $ fight51_przegranko = 12
                 jump wygranko_fight51
 
     label wygranko_fight51:
-        $ fight51_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

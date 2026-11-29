@@ -78,6 +78,33 @@ label fight201_stats:
 
 label fight201:
     label wybor_fight201:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ cien_hp = 40
+            $ cien_min_attack = 3
+            $ cien_max_attack = 6
+                    
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ cien_hp = 45
+                $ cien_min_attack = 4
+                $ cien_max_attack = 7
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ cien_hp = 50
+                    $ cien_min_attack = 5
+                    $ cien_max_attack = 8
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ cien_hp = 55
+                        $ cien_min_attack = 6
+                        $ cien_max_attack = 9
+
+                    else:
+                        $ cien_hp = 60
+                        $ cien_min_attack = 7
+                        $ cien_max_attack = 10
         play music "audio/music/duda_fight.mp3"
         scene bg stomatolog2
         $ ile_wrogow = 1
@@ -23663,7 +23690,6 @@ label fight201:
                 jump fight201
 
             "{b}Pomiń Walkę{/b}" if fight201_przegranko >= 3:
-                $ fight201_przegranko = 0
                 if fight201_przegranko == 3:
                     $ timer += 50
                 if fight201_przegranko == 4:
@@ -23684,10 +23710,10 @@ label fight201:
                     $ timer += 10
                 if fight201_przegranko == 12:
                     $ timer += 5
+                $ fight201_przegranko = 12
                 jump wygranko_fight201
 
     label wygranko_fight201:
-        $ fight201_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

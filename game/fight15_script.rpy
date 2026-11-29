@@ -102,6 +102,48 @@ label fight151_stats:
 
 label fight151:
     label wybor_fight151:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ gargantuar1_hp = 70
+            $ gargantuar1_min_attack = 6
+            $ gargantuar1_max_attack = 16
+            $ gargantuar2_hp = 70
+            $ gargantuar2_min_attack = 6
+            $ gargantuar2_max_attack = 16
+                    
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ gargantuar1_hp = 80
+                $ gargantuar1_min_attack = 10
+                $ gargantuar1_max_attack = 20
+                $ gargantuar2_hp = 80
+                $ gargantuar2_min_attack = 10
+                $ gargantuar2_max_attack = 20
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ gargantuar1_hp = 90
+                    $ gargantuar1_min_attack = 14
+                    $ gargantuar1_max_attack = 24
+                    $ gargantuar2_hp = 90
+                    $ gargantuar2_min_attack = 14
+                    $ gargantuar2_max_attack = 24
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ gargantuar1_hp = 100
+                        $ gargantuar1_min_attack = 18
+                        $ gargantuar1_max_attack = 28
+                        $ gargantuar2_hp = 100
+                        $ gargantuar2_min_attack = 18
+                        $ gargantuar2_max_attack = 28
+
+                    else:
+                        $ gargantuar1_hp = 110
+                        $ gargantuar1_min_attack = 22
+                        $ gargantuar1_max_attack = 32
+                        $ gargantuar2_hp = 110
+                        $ gargantuar2_min_attack = 22
+                        $ gargantuar2_max_attack = 32
         play music "audio/music/toxic4.mp3"
         scene bg toxic_pea
         $ ile_wrogow = 2
@@ -25850,7 +25892,6 @@ label fight151:
                 jump fight151
 
             "{b}Pomiń Walkę{/b}" if fight151_przegranko >= 3:
-                $ fight151_przegranko = 0
                 if fight151_przegranko == 3:
                     $ timer += 50
                 if fight151_przegranko == 4:
@@ -25871,10 +25912,10 @@ label fight151:
                     $ timer += 10
                 if fight151_przegranko == 12:
                     $ timer += 5
+                $ fight151_przegranko = 12
                 jump wygranko_fight151
 
     label wygranko_fight151:
-        $ fight151_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

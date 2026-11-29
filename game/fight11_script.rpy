@@ -85,6 +85,63 @@ label fight111_stats:
 
 label fight111:
     label wybor_fight111:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ girek_hp = 50
+            $ girek_min_attack = 2
+            $ girek_max_attack = 4
+            $ jaruzel_hp = 30
+            $ jaruzel_min_attack = 3
+            $ jaruzel_max_attack = 5
+            $ urban_zly_hp = 40
+            $ urban_zly_min_attack = 0
+            $ urban_zly_max_attack = 4
+                    
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ girek_hp = 60
+                $ girek_min_attack = 2
+                $ girek_max_attack = 5
+                $ jaruzel_hp = 40
+                $ jaruzel_min_attack = 3
+                $ jaruzel_max_attack = 6
+                $ urban_zly_hp = 50
+                $ urban_zly_min_attack = 0
+                $ urban_zly_max_attack = 4
+
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ girek_hp = 70
+                    $ girek_min_attack = 3
+                    $ girek_max_attack = 6
+                    $ jaruzel_hp = 50
+                    $ jaruzel_min_attack = 4
+                    $ jaruzel_max_attack = 7
+                    $ urban_zly_hp = 60
+                    $ urban_zly_min_attack = 0
+                    $ urban_zly_max_attack = 4
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ girek_hp = 80
+                        $ girek_min_attack = 4
+                        $ girek_max_attack = 7
+                        $ jaruzel_hp = 60
+                        $ jaruzel_min_attack = 5
+                        $ jaruzel_max_attack = 8
+                        $ urban_zly_hp = 70
+                        $ urban_zly_min_attack = 0
+                        $ urban_zly_max_attack = 4
+
+                    else:
+                        $ girek_hp = 90
+                        $ girek_min_attack = 5
+                        $ girek_max_attack = 8
+                        $ jaruzel_hp = 70
+                        $ jaruzel_min_attack = 6
+                        $ jaruzel_max_attack = 9
+                        $ urban_zly_hp = 80
+                        $ urban_zly_min_attack = 0
+                        $ urban_zly_max_attack = 4
         play music "audio/music/komuchy_fight.mp3"
         scene bg bunkier2
         show girek fight zorder 10 at wrog1
@@ -25088,7 +25145,6 @@ label fight111:
                 jump fight111
 
             "{b}Pomiń Walkę{/b}" if fight111_przegranko >= 3:
-                $ fight111_przegranko = 0
                 if fight111_przegranko == 3:
                     $ timer += 50
                 if fight111_przegranko == 4:
@@ -25109,10 +25165,10 @@ label fight111:
                     $ timer += 10
                 if fight111_przegranko == 12:
                     $ timer += 5
+                $ fight111_przegranko = 12
                 jump wygranko_fight111
 
     label wygranko_fight111:
-        $ fight111_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

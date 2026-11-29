@@ -76,6 +76,31 @@ label fight91_stats:
 
 label fight91:
     label wybor_fight91:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ czarodziej_hp = 110
+            $ czarodziej_min_attack = 3 
+            $ czarodziej_max_attack = 3
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ czarodziej_hp = 120
+                $ czarodziej_min_attack = 3 
+                $ czarodziej_max_attack = 3
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ czarodziej_hp = 130
+                    $ czarodziej_min_attack = 4 
+                    $ czarodziej_max_attack = 4
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ czarodziej_hp = 140
+                        $ czarodziej_min_attack = 4
+                        $ czarodziej_max_attack = 4
+
+                    else:
+                        $ czarodziej_hp = 150
+                        $ czarodziej_min_attack = 5 
+                        $ czarodziej_max_attack = 5
         play music "audio/music/fight.mp3"
         scene bg dom_kultury
         $ ile_wrogow = 1
@@ -23269,7 +23294,6 @@ label fight91:
                 jump fight91
 
             "{b}Pomiń Walkę{/b}" if fight91_przegranko >= 3:
-                $ fight91_przegranko = 0
                 if fight91_przegranko == 3:
                     $ timer += 50
                 if fight91_przegranko == 4:
@@ -23290,10 +23314,10 @@ label fight91:
                     $ timer += 10
                 if fight91_przegranko == 12:
                     $ timer += 5
+                $ fight91_przegranko = 12
                 jump wygranko_fight91
 
     label wygranko_fight91:
-        $ fight91_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

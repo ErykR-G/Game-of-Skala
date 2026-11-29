@@ -75,6 +75,61 @@ label fight101_stats:
 
 label fight101:
     label wybor_fight101:
+        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            $ zombie1_hp = 20
+            $ zombie1_min_attack = 1
+            $ zombie1_max_attack = 4
+            $ zombie2_hp = 20
+            $ zombie2_min_attack = 1
+            $ zombie2_max_attack = 4
+            $ all_star_zombie1_hp = 35
+            $ all_star_zombie1_min_attack = 2
+            $ all_star_zombie1_max_attack = 5
+        else:
+            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                $ zombie1_hp = 25
+                $ zombie1_min_attack = 1
+                $ zombie1_max_attack = 4
+                $ zombie2_hp = 25
+                $ zombie2_min_attack = 1
+                $ zombie2_max_attack = 4
+                $ all_star_zombie1_hp = 40
+                $ all_star_zombie1_min_attack = 2
+                $ all_star_zombie1_max_attack = 5
+            else:
+                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    $ zombie1_hp = 30
+                    $ zombie1_min_attack = 2
+                    $ zombie1_max_attack = 5
+                    $ zombie2_hp = 30
+                    $ zombie2_min_attack = 2
+                    $ zombie2_max_attack = 5
+                    $ all_star_zombie1_hp = 45
+                    $ all_star_zombie1_min_attack = 3
+                    $ all_star_zombie1_max_attack = 6
+
+                else:
+                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        $ zombie1_hp = 35
+                        $ zombie1_min_attack = 3
+                        $ zombie1_max_attack = 6
+                        $ zombie2_hp = 35
+                        $ zombie2_min_attack = 3
+                        $ zombie2_max_attack = 6
+                        $ all_star_zombie1_hp = 50
+                        $ all_star_zombie1_min_attack = 4
+                        $ all_star_zombie1_max_attack = 7
+
+                    else:
+                        $ zombie1_hp = 40
+                        $ zombie1_min_attack = 4
+                        $ zombie1_max_attack = 7
+                        $ zombie2_hp = 40
+                        $ zombie2_min_attack = 4
+                        $ zombie2_max_attack = 7
+                        $ all_star_zombie1_hp = 55
+                        $ all_star_zombie1_min_attack = 5
+                        $ all_star_zombie1_max_attack = 8
         play music "audio/music/toxic3.mp3"
         scene bg toxic_pea
         $ ile_wrogow = 3
@@ -23438,7 +23493,6 @@ label fight101:
                 jump fight101
 
             "{b}Pomiń Walkę{/b}" if fight101_przegranko >= 3:
-                $ fight101_przegranko = 0
                 if fight101_przegranko == 3:
                     $ timer += 50
                 if fight101_przegranko == 4:
@@ -23459,10 +23513,10 @@ label fight101:
                     $ timer += 10
                 if fight101_przegranko == 12:
                     $ timer += 5
+                $ fight101_przegranko = 12
                 jump wygranko_fight101
 
     label wygranko_fight101:
-        $ fight101_przegranko = 0
         scene bg black with fade
         play sound "audio/sfx/wygranko.mp3" 
         stop music

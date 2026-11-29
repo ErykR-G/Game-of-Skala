@@ -56,6 +56,119 @@ label toxic_pea:
             show luszcz neutral at slightleft
             show toxic_pea neutral at slightright
 
+            if fight101_przegranko < 12:
+                $ teamlvl = teamlvl + 170 - 10*fight101_przegranko
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                    
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                            
+                            if poziomlvl - teamlvl < 0:
+                                $ teamlvl = teamlvl - poziomlvl
+                                $ poziomlvl += 10
+                                $ luszczlvl += 1
+                                $ luszcz_hp += 1
+                                $ luszcz_sp += 2
+                                if eminem_sojusznik == 1:
+                                    $ eminemlvl += 1
+                                    $ eminem_hp += 1
+                                    $ eminem_sp += 2
+                                if zyd_sojusznik == 1:
+                                    $ zydlvl += 1
+                                    $ zyd_hp += 1
+                                    $ zyd_sp += 2
+                                if kazuma_sojusznik == 1:
+                                    $ kazumalvl += 1
+                                    $ kazuma_hp += 1
+                                    $ kazuma_sp += 2
+                                if urban_sojusznik == 1:
+                                    $ urbanlvl += 1
+                                    $ urban_hp += 1
+                                    $ urban_sp += 2
+                                if tarczownik_sojusznik == 1:
+                                    $ tarczowniklvl += 1
+                                    $ tarczownik_hp += 1
+                                    $ tarczownik_sp += 2
+                    queue sound "audio/sfx/lewelek.mp3"
+                    "*Poziom twojej drużyny się podniósł!*"
+
+            $ fight101_przegranko = 0
             luszcz2 "Ufff…"
 
             toxic "Dobra robota, Maciej_Rel"
@@ -194,6 +307,119 @@ label toxic_pea:
             show luszcz neutral at slightleft
             show toxic_pea neutral at slightright
 
+            if fight131_przegranko < 12:
+                $ teamlvl = teamlvl + 180 - 10*fight131_przegranko
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                    
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                            
+                            if poziomlvl - teamlvl < 0:
+                                $ teamlvl = teamlvl - poziomlvl
+                                $ poziomlvl += 10
+                                $ luszczlvl += 1
+                                $ luszcz_hp += 1
+                                $ luszcz_sp += 2
+                                if eminem_sojusznik == 1:
+                                    $ eminemlvl += 1
+                                    $ eminem_hp += 1
+                                    $ eminem_sp += 2
+                                if zyd_sojusznik == 1:
+                                    $ zydlvl += 1
+                                    $ zyd_hp += 1
+                                    $ zyd_sp += 2
+                                if kazuma_sojusznik == 1:
+                                    $ kazumalvl += 1
+                                    $ kazuma_hp += 1
+                                    $ kazuma_sp += 2
+                                if urban_sojusznik == 1:
+                                    $ urbanlvl += 1
+                                    $ urban_hp += 1
+                                    $ urban_sp += 2
+                                if tarczownik_sojusznik == 1:
+                                    $ tarczowniklvl += 1
+                                    $ tarczownik_hp += 1
+                                    $ tarczownik_sp += 2
+                    queue sound "audio/sfx/lewelek.mp3"
+                    "*Poziom twojej drużyny się podniósł!*"
+
+            $ fight131_przegranko = 0
             luszcz2 "Ah… to było.. Niebezpieczne"
             luszcz2 "Ale jakrze ekscytujące!"
 
@@ -376,6 +602,119 @@ label toxic_pea:
             show luszcz neutral at slightleft
             show toxic_pea neutral at slightright
 
+            if fight141_przegranko < 12:
+                $ teamlvl = teamlvl + 190 - 10*fight141_przegranko
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                    
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                            
+                            if poziomlvl - teamlvl < 0:
+                                $ teamlvl = teamlvl - poziomlvl
+                                $ poziomlvl += 10
+                                $ luszczlvl += 1
+                                $ luszcz_hp += 1
+                                $ luszcz_sp += 2
+                                if eminem_sojusznik == 1:
+                                    $ eminemlvl += 1
+                                    $ eminem_hp += 1
+                                    $ eminem_sp += 2
+                                if zyd_sojusznik == 1:
+                                    $ zydlvl += 1
+                                    $ zyd_hp += 1
+                                    $ zyd_sp += 2
+                                if kazuma_sojusznik == 1:
+                                    $ kazumalvl += 1
+                                    $ kazuma_hp += 1
+                                    $ kazuma_sp += 2
+                                if urban_sojusznik == 1:
+                                    $ urbanlvl += 1
+                                    $ urban_hp += 1
+                                    $ urban_sp += 2
+                                if tarczownik_sojusznik == 1:
+                                    $ tarczowniklvl += 1
+                                    $ tarczownik_hp += 1
+                                    $ tarczownik_sp += 2
+                    queue sound "audio/sfx/lewelek.mp3"
+                    "*Poziom twojej drużyny się podniósł!*"
+
+            $ fight141_przegranko = 0
             toxic "Dobra robota, kociaku"
 
             show luszcz neutral right
@@ -520,6 +859,119 @@ label toxic_pea:
             show luszcz neutral at slightleft
             show toxic_pea neutral at slightright
 
+            if fight151_przegranko < 12:
+                $ teamlvl = teamlvl + 200 - 10*fight151_przegranko
+                if poziomlvl - teamlvl < 0:
+                    $ teamlvl = teamlvl - poziomlvl
+                    $ poziomlvl += 10
+                    $ luszczlvl += 1
+                    $ luszcz_hp += 1
+                    $ luszcz_sp += 2
+                    if eminem_sojusznik == 1:
+                        $ eminemlvl += 1
+                        $ eminem_hp += 1
+                        $ eminem_sp += 2
+                    if zyd_sojusznik == 1:
+                        $ zydlvl += 1
+                        $ zyd_hp += 1
+                        $ zyd_sp += 2
+                    if kazuma_sojusznik == 1:
+                        $ kazumalvl += 1
+                        $ kazuma_hp += 1
+                        $ kazuma_sp += 2
+                    if urban_sojusznik == 1:
+                        $ urbanlvl += 1
+                        $ urban_hp += 1
+                        $ urban_sp += 2
+                    if tarczownik_sojusznik == 1:
+                        $ tarczowniklvl += 1
+                        $ tarczownik_hp += 1
+                        $ tarczownik_sp += 2
+
+                    if poziomlvl - teamlvl < 0:
+                        $ teamlvl = teamlvl - poziomlvl
+                        $ poziomlvl += 10
+                        $ luszczlvl += 1
+                        $ luszcz_hp += 1
+                        $ luszcz_sp += 2
+                        if eminem_sojusznik == 1:
+                            $ eminemlvl += 1
+                            $ eminem_hp += 1
+                            $ eminem_sp += 2
+                        if zyd_sojusznik == 1:
+                            $ zydlvl += 1
+                            $ zyd_hp += 1
+                            $ zyd_sp += 2
+                        if kazuma_sojusznik == 1:
+                            $ kazumalvl += 1
+                            $ kazuma_hp += 1
+                            $ kazuma_sp += 2
+                        if urban_sojusznik == 1:
+                            $ urbanlvl += 1
+                            $ urban_hp += 1
+                            $ urban_sp += 2
+                        if tarczownik_sojusznik == 1:
+                            $ tarczowniklvl += 1
+                            $ tarczownik_hp += 1
+                            $ tarczownik_sp += 2
+                    
+                        if poziomlvl - teamlvl < 0:
+                            $ teamlvl = teamlvl - poziomlvl
+                            $ poziomlvl += 10
+                            $ luszczlvl += 1
+                            $ luszcz_hp += 1
+                            $ luszcz_sp += 2
+                            if eminem_sojusznik == 1:
+                                $ eminemlvl += 1
+                                $ eminem_hp += 1
+                                $ eminem_sp += 2
+                            if zyd_sojusznik == 1:
+                                $ zydlvl += 1
+                                $ zyd_hp += 1
+                                $ zyd_sp += 2
+                            if kazuma_sojusznik == 1:
+                                $ kazumalvl += 1
+                                $ kazuma_hp += 1
+                                $ kazuma_sp += 2
+                            if urban_sojusznik == 1:
+                                $ urbanlvl += 1
+                                $ urban_hp += 1
+                                $ urban_sp += 2
+                            if tarczownik_sojusznik == 1:
+                                $ tarczowniklvl += 1
+                                $ tarczownik_hp += 1
+                                $ tarczownik_sp += 2
+                            
+                            if poziomlvl - teamlvl < 0:
+                                $ teamlvl = teamlvl - poziomlvl
+                                $ poziomlvl += 10
+                                $ luszczlvl += 1
+                                $ luszcz_hp += 1
+                                $ luszcz_sp += 2
+                                if eminem_sojusznik == 1:
+                                    $ eminemlvl += 1
+                                    $ eminem_hp += 1
+                                    $ eminem_sp += 2
+                                if zyd_sojusznik == 1:
+                                    $ zydlvl += 1
+                                    $ zyd_hp += 1
+                                    $ zyd_sp += 2
+                                if kazuma_sojusznik == 1:
+                                    $ kazumalvl += 1
+                                    $ kazuma_hp += 1
+                                    $ kazuma_sp += 2
+                                if urban_sojusznik == 1:
+                                    $ urbanlvl += 1
+                                    $ urban_hp += 1
+                                    $ urban_sp += 2
+                                if tarczownik_sojusznik == 1:
+                                    $ tarczowniklvl += 1
+                                    $ tarczownik_hp += 1
+                                    $ tarczownik_sp += 2
+                    queue sound "audio/sfx/lewelek.mp3"
+                    "*Poziom twojej drużyny się podniósł!*"
+
+            $ fight151_przegranko = 0
             luszcz2 "Ah…. Całe szczęście…"
 
             toxic "Maciej_Rel, świetna robota z tym ulańcem!"

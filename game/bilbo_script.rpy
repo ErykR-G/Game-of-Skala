@@ -795,6 +795,7 @@ label bilbo:
                 $ renpy.pause(0.15)
 
                 $ ring = 1
+                $ itemlvl += 4
                 "{i}*Pierścień z Władców Pierścieni został dodany do ekwipunku*{/i}"
 
                 luszcz "Dziękuję bardzo"
@@ -1587,6 +1588,7 @@ label bilbo:
             salmonella "Za to że pokonałeś Smouga (pomijając zasługi samochodu) chciałabym ci podarować najgorszy fajny patyk z mojej kolekcji fajnych patyków. Zasłużyłeś na niego."
 
             $ patyk = 1
+            $ itemlvl += 4
             "{i}*Fajny Patyk został dodany do ekwipunku*{/i}" 
 
             luszcz "Ale supi fajny patyk"
