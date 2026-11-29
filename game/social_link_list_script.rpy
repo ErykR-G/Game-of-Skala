@@ -179,6 +179,28 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
+    "trump": {
+
+        "name": "Donald Trump",
+        "title": "Mr. President",
+        "portrait": "images/social/trump.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "Obiecałem, że pomogę mu w budowie muru do czego potrzebuję łopatki...",
+
+        "show_meeting": True,
+
+        "location": "Granica",
+        "time": "06:00 - 20:00"
+    },
+
 }
 
 init python:
