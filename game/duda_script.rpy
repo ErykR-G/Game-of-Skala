@@ -110,6 +110,9 @@ label duda:
 
                 $ duda_social_link = 10
                 $ duda_wybory = 0
+                $ social_links["duda"]["description"] = "Adios żartownisiu"
+                $ social_links["duda"]["known"] = True
+                $ social_links["duda"]["background_color"] = "#770808"
 
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
@@ -287,6 +290,10 @@ label duda:
                     duda "myślałem, że mogę ci ufać"
                     duda "akysz akysz"
 
+                    $ social_links["duda"]["description"] = "Trzask prask i serce oszalało."
+                    $ social_links["duda"]["known"] = True
+                    $ social_links["duda"]["background_color"] = "#c01e1e"
+
                     luszcz "a weź pal gume chłopie"
                     luszcz "do nie widzenia"
 
@@ -303,6 +310,36 @@ label duda:
                     luszcz "oczywiście, że kocham prezydenta dude i morawieckiego!"
 
                     duda "no i to się nazywa prawdziwy polak patriota"
+
+                    luszcz "(Poczułem dumę bijącą od dudy...)"
+
+                    play music "audio/music/mope.mp3"
+                    scene bg interrogation_room with wipeup
+                    show luszcz prison at slightright
+                    show bartuch neutral at slightleft
+                    bartuch "Byłem zdumiony twoimi wpływami na prowincji..."
+                    bartuch "Musiałeś poznać jakiegoś PiSowca..."
+                    bartuch "Kto to był!?"
+
+                    scene bg stomatolog2 with Fade(1.0, 0.5, 1.0, color="#fff")
+                    show luszcz neutral at left
+                    show duda neutral at slightright
+
+                    $ renpy.pause(0.5)
+
+                    $ social_links["duda"]["known"] = True
+                    
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show social_credits zorder 15 with dissolve
+                    play sound "audio/sfx/tarot.mp3"
+                    $ renpy.pause(14.0)
+                    hide social_credits with dissolve
+                    $ renpy.music.set_volume(1.0, delay=0.3)
+
+                    play music "audio/music/stomatolog2.mp3"
+
+                    stop sound
+
                     if timer >= 10080:
                         duda "wiesz co? za pomoc jestem ci w stanie wręczyć drogocenny miecz, który miałem przekazać tutejszemu księdzu za to, aby nadal nas chwlił mówiąc, że to bóg tak mówi"
 

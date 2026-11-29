@@ -47,6 +47,28 @@ default social_links = {
         "time": "06:00 - 18:00"
     },
 
+    "nemeczek": {
+
+        "name": "Nemeczek",
+        "title": "Dówódca sił Republiki",
+        "portrait": "images/social/nemeczek.png",
+        
+        "background_color": "#770808",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Pewnie umarł na jakąś chorobę na którą w XXI wieku można się zastrzepić, ale jego matka jest antyszczepionkowcem.",
+
+        "show_meeting": False,
+
+        "location": "Plac Budowy",
+        "time": "06:00 - 18:00"
+    },
+
     "tarczownik": {
 
         "name": "Naofumi",
@@ -128,6 +150,28 @@ default social_links = {
         "max_rank": 1,
 
         "description": "Łączy nas wspólna nienawiść do Żydów, Ukraińców, Uni Europejskiej, Imigrantów, Amerykanów i wielu innych...",
+
+        "show_meeting": False,
+
+        "location": "Cmentarz Żydowski",
+        "time": "06:00 - 20:00"
+    },
+
+    "duda": {
+
+        "name": "Duda",
+        "title": "Judeorealista",
+        "portrait": "images/social/duda.png",
+        
+        "background_color": "#0a9120",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Pan Duda, Pan Duda i wszystko znów się uda!",
 
         "show_meeting": False,
 

@@ -1,6 +1,8 @@
 default monopoleks = 0
 default napojko = 0
 default tasma_romans = 0
+default sexp = 0
+default sexz = 0
 
 label silver_sextape:
     label silver_sextape1:
@@ -349,13 +351,16 @@ label silver_sextape:
 
         menu:
             "{b}Powoli wjedź na rondo{/b}":
+                $ sexp = 1
                 tasma "Oh Macieju! Cóż za wjazd!"
             
             "{b}Postaw maruchę na północnej krawędzi{/b}":
+                $ sexp = 2
                 tasma "awghh… Macieju…"
                 tasma "Tak od razu…"
             
             "{b}Posmyraj białe linie na drodze{/b}":
+                $ sexp = 3
                 tasma "Oh..! Oh, Macieju!"
         
         "{i}*Łuszczu powoli robi kółka po rondzie*{/i}"
@@ -370,12 +375,15 @@ label silver_sextape:
 
         menu:
             "{b}Zrób skok nad środkiem ronda{/b}":
+                $ sexz = 1
                 tasma "Ah! Dziękuję! Skacz! Skacz! Skacz!"
             
             "{b}Gwałtownie zmień kierunek jazdy{/b}":
+                $ sexz = 2
                 tasma "AHh0- Dziękuję! dziękuję! Co za zawrot!"
             
             "{b}Walnij drifta (ostrożnie!){/b}":
+                $ sexz = 3
                 tasma "Mmh… AHhhhahAHhhh To takie dobrwe!!"
         
         luszcz "(to chyba dobry moment…)"
@@ -470,7 +478,13 @@ label silver_sextape:
 
             tasma "Dobrze. Złotko, przywitaj się z tausiem!"
 
-            sex "{{tekst przywitaniowy}"
+            if sexp == 1:
+                sex "Oh Macieju! Cóż za wjazd!"
+            else:
+                if sexp == 2:
+                    sex "awghh… Macieju…"
+                else:
+                    sex "Oh..! Oh, Macieju!"
 
             tasma "Pamięta cię :)"
 
@@ -491,7 +505,13 @@ label silver_sextape:
 
             tasma "Piciu? Już ci daję"
 
-            sex "{{tekst dziękujący}"
+            if sexz == 1:
+                sex "Ah! Dziękuję! Skacz! Skacz! Skacz!"
+            else:
+                if sexz == 2:
+                    sex "AHh0- Dziękuję! dziękuję! Co za zawrot!"
+                else:
+                    sex "Mmh… AHhhhahAHhhh To takie dobrwe!!"
 
             tasma "Nie ma za co."
             tasma "I dziś rano jej zeszła pierwsza tasiemka!"
@@ -565,7 +585,13 @@ label silver_sextape:
 
             tasma "Cudownie! Złotko, przywitaj się z ojcem!"
 
-            sex "{{tekst przywitaniowy}"
+            if sexp == 1:
+                sex "Oh Macieju! Cóż za wjazd!"
+            else:
+                if sexp == 2:
+                    sex "awghh… Macieju…"
+                else:
+                    sex "Oh..! Oh, Macieju!"
 
             tasma "Pamięta cię :)"
 
@@ -583,7 +609,13 @@ label silver_sextape:
 
             tasma "Piciu? Już ci daję"
 
-            sex "{{tekst dziękujący}"
+            if sexz == 1:
+                sex "Ah! Dziękuję! Skacz! Skacz! Skacz!"
+            else:
+                if sexz == 2:
+                    sex "AHh0- Dziękuję! dziękuję! Co za zawrot!"
+                else:
+                    sex "Mmh… AHhhhahAHhhh To takie dobrwe!!"
 
             tasma "Nie ma za co."
             tasma "I dziś rano jej zeszła pierwsza tasiemka!"

@@ -236,6 +236,11 @@ label burmistrz:
                 hide nemeczek
                 hide burmistrz 
                 show luszcz neutral at center
+                $ social_links["burmistrz"]["rank"] = 2
+                $ social_links["burmistrz"]["description"] = "Delulu."
+                $ social_links["burmistrz"]["show_meeting"] = False
+                $ social_links["burmistrz"]["background_color"] = "#c01e1e"
+                $ social_links["nemeczek"]["known"] = True
 
                 luszcz "..."
                 luszcz "wariaty"
@@ -412,7 +417,9 @@ label burmistrz:
 
                     show nemeczek dead at right
                     play sound "audio/sfx/jumpscare.mp3"
-                    
+
+                    $ social_links["nemeczek"]["description"] = "Japididi debil."
+                    $ social_links["nemeczek"]["known"] = True
 
                     luszcz "O ja pierdole"  
                     luszcz "On się zajebał"
@@ -443,6 +450,15 @@ label burmistrz:
                     burmistrz "To eeee zajmiesz się tą strażą pożarną?"
 
                     luszcz "Zajme… zajme…"
+
+                    luszcz "(Poczułem jak wnętrzności podchodzą mi do gardła...)"
+                    $ social_links["burmistrz"]["rank"] = 2
+                    $ social_links["burmistrz"]["description"] = "Straż pożarna."
+                    $ social_links["burmistrz"]["show_meeting"] = False
+                    $ social_links["burmistrz"]["background_color"] = "#0a9120"
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
 
                     burmistrz "…"
 
@@ -506,6 +522,9 @@ label burmistrz:
                             "{i}Zaczeliście dźgać, dżgać, dźgać bez opamiętania{/i}"
                             "{i}Nie zważając na nic dokonywaliście tej okrutnej zbrodni, aby uratować republikę przed szaleńcem{/i}"
                             "{i}I dopiero po 23 dźgnięciach stwierdziliścię, że to wystarczy{/i}"
+
+                            $ social_links["nemeczek"]["description"] = "Dla Republiki zrobię wszystko nawet się skurwię"
+                            $ social_links["nemeczek"]["known"] = True
 
                             burmistrz "Nie chciałem tego uczynić, ale zostałem zmuszony"
                             burmistrz "Dla Republiki zrobię wszystko nawet się skurwię"
@@ -804,10 +823,24 @@ label burmistrz:
                 show luszcz neutral at center
 
                 luszcz "whooh udało mi się zwiać"
-                luszcz "jebany nemeczek nie przysłał posiłków"
-                luszcz "ale burmistrz nie lepszy, nawet nie przyszedł mi pomóc, gdy nie przekonał Nemeczka"
+                if burmistrzkill == 0:
+                    luszcz "jebany nemeczek nie przysłał posiłków"
+                    luszcz "ale burmistrz nie lepszy, nawet nie przyszedł mi pomóc, gdy nie przekonał Nemeczka"
+                else:
+                    luszcz "jebany burmistrz nie przysłał posiłków"
                 luszcz "Ehhh, teraz to ja chcę tylko o tym zapomnieć jak najszybciej"
                 luszcz "Oby zły dotyk jednak nie bolał całe życie,,,"
+
+                if burmistrzkill == 0:
+                    $ social_links["nemeczek"]["description"] = "HÓJ."
+                    $ social_links["nemeczek"]["known"] = True
+                    $ social_links["nemeczek"]["background_color"] = "#c01e1e"
+                    $ social_links["nemeczek"]["portrait"] = "images/social/nemeczek2.png"
+
+                $ social_links["burmistrz"]["description"] = "HÓJ."
+                $ social_links["burmistrz"]["rank"] = 2
+                $ social_links["burmistrz"]["background_color"] = "#c01e1e"
+                $ social_links["burmistrz"]["show_meeting"] = False
 
                 $ burmistrz_wybory = 0
                 $ nemeczek_wybory = 0
@@ -953,6 +986,10 @@ label burmistrz:
                 if burmistrzkill == 1:
                     all "Tak jest panie generale"
                 else:
+                    $ social_links["nemeczek"]["description"] = "HÓJ MU W DUPE."
+                    $ social_links["nemeczek"]["known"] = True
+                    $ social_links["nemeczek"]["background_color"] = "#c01e1e"
+                    $ social_links["nemeczek"]["portrait"] = "images/social/nemeczek2.png"
                     all "Tak jest panie pułkowniku"
 
                 play sound "audio/sfx/fighting.mp3"
@@ -972,6 +1009,15 @@ label burmistrz:
                 burmistrz "whooh, ale to był dzień"
                 burmistrz "już dawno tak dobrze sie nie czulem"
                 burmistrz "trzeba będzie to kiedyś powtórzyć"
+
+                luszcz "(Poczułem pełne zaufanie wobec moich decyzji, jakim obdarzył mnie Burmistrz...)"
+                $ social_links["burmistrz"]["rank"] = 2
+                $ social_links["burmistrz"]["description"] = "All Hail Republic!"
+                $ social_links["burmistrz"]["show_meeting"] = False
+                $ social_links["burmistrz"]["background_color"] = "#0a9120"
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
 
                 luszcz "no kiedyś będzie trzeba…"
 
