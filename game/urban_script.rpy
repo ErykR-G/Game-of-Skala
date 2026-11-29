@@ -984,7 +984,7 @@ label urban:
                         $ social_links["urban"]["rank"] = 2
                         $ social_links["urban"]["description"] = "Jak to babcia mówiła ”dobry komóh to martwy komóh”."
                         $ social_links["urban"]["show_meeting"] = False
-                        $ social_links["urban"]["background_color"] = "#c01e1e"
+                        $ social_links["urban"]["background_color"] = "#770808"
                         
                         if fight111_przegranko < 12:
                             $ teamlvl = teamlvl + 250 - 15*fight111_przegranko

@@ -77,6 +77,7 @@ label zyd:
                 zyd "Niemiło…"
 
                 $ social_links["zyd"]["rank"] = 1
+                $ social_links["zyd"]["max_rank"] = 1
                 $ social_links["zyd"]["description"] = "JEBAĆ ŻYDÓW!"
                 $ social_links["zyd"]["known"] = True
                 $ social_links["zyd"]["show_meeting"] = False
@@ -370,6 +371,10 @@ label zyd:
             braun "Jestem w stanię uszanować dobre bicie"
             braun "Zwracam panu honor. Jest pan tu mile widziany"
 
+            $ social_links["brown"]["description"] = "Nic nie uczy tak jak dobry wpierdol"
+            $ social_links["brown"]["known"] = True
+            $ social_links["brown"]["background_color"] = "#151515"
+
             luszcz "Zlałbym panu dupsko przy każdej możliwej okazji"
 
             braun "Ale pana żyda nie chcę nigdy więcej widzieć na oczy"
@@ -606,6 +611,7 @@ label zyd:
                 zyd "Czas pokaże"
 
                 $ social_links["zyd"]["rank"] = 2
+                $ social_links["zyd"]["max_rank"] = 2
                 $ social_links["zyd"]["description"] = "Freakass"
                 $ social_links["zyd"]["known"] = True
                 $ social_links["zyd"]["show_meeting"] = False

@@ -1171,7 +1171,7 @@ label tarczownik:
                     $ social_links["tarczownik"]["rank"] = 2
                     $ social_links["tarczownik"]["description"] = "Nie mam do tego głowy..."
                     $ social_links["tarczownik"]["show_meeting"] = False
-                    $ social_links["tarczownik"]["background_color"] = "#c01e1e"
+                    $ social_links["tarczownik"]["background_color"] = "#770808"
                     $ social_links["tarczownik"]["portrait"] = "images/social/tarczownik2.png"
                     
                     luszcz "Ups"
@@ -1211,7 +1211,7 @@ label tarczownik:
                     $ social_links["tarczownik"]["rank"] = 2
                     $ social_links["tarczownik"]["description"] = "Nie mam do tego głowy..."
                     $ social_links["tarczownik"]["show_meeting"] = False
-                    $ social_links["tarczownik"]["background_color"] = "#c01e1e"
+                    $ social_links["tarczownik"]["background_color"] = "#770808"
                     $ social_links["tarczownik"]["portrait"] = "images/social/tarczownik2.png"
 
                     luszcz "Oj…"
