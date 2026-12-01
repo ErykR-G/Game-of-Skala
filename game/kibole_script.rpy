@@ -87,6 +87,43 @@ label kibole:
                     krystian "To ja tu decyduję czy musi czy nie."
                     krystian "Do Widzenia, niezmiernie dziękuję."
 
+                    luszcz "(Poczułem wdzięczność wylewająca się od Krystiana...)"
+
+                    play music "audio/music/mope.mp3"
+                    scene bg interrogation_room with wipeup
+                    show luszcz prison at slightright
+                    show bartuch neutral at slightleft
+                    bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
+                    bartuch "Ktoś musiał cię wprowadzić w to środowisko..."
+                    bartuch "Kto to był!?"
+
+                    scene bg czerwony with Fade(1.0, 0.5, 1.0, color="#fff")
+                    show piotrek neutral at right
+                    show luszcz neutral at left
+                    show krystian neutral at center
+
+                    $ renpy.pause(0.5)
+
+                    $ social_links["krystian"]["known"] = True
+                    $ social_links["krystian"]["description"] = "Kocham Wisłę!"
+                    $ social_links["krystian"]["background_color"] = "#0a9120"
+                    $ social_links["piotrek"]["known"] = True
+                    $ social_links["piotrek"]["description"] = "Sorry ziomuś..."
+                    
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show social_credits zorder 15 with dissolve
+                    play sound "audio/sfx/tarot.mp3"
+                    $ renpy.pause(14.0)
+                    hide social_credits with dissolve
+                    $ renpy.music.set_volume(1.0, delay=0.3)
+
+                    if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                        play music "audio/music/pole.mp3"
+                    else:
+                        play music "audio/music/pole_noc.mp3"
+
+                    stop sound
+
                     luszcz "Do widzenia"
 
                     hide krystian
@@ -111,6 +148,41 @@ label kibole:
                     piotrek "Jak ja się martwiłem…"
                     piotrek "30 do 29, wygrałem zakład!"
                     piotrek "Cracovia zawsze wygrywa!"
+
+                    luszcz "(Poczułem dumę wylewająca się od Piotrka...)"
+
+                    play music "audio/music/mope.mp3"
+                    scene bg interrogation_room with wipeup
+                    show luszcz prison at slightright
+                    show bartuch neutral at slightleft
+                    bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
+                    bartuch "Ktoś musiał cię wprowadzić w to środowisko..."
+                    bartuch "Kto to był!?"
+
+                    scene bg czerwony with Fade(1.0, 0.5, 1.0, color="#fff")
+                    show piotrek neutral at right
+                    show luszcz neutral at left
+                    show krystian neutral at center
+
+                    $ renpy.pause(0.5)
+
+                    $ social_links["piotrek"]["known"] = True
+                    $ social_links["piotrek"]["description"] = "Kocham Cracovie!"
+                    $ social_links["piotrek"]["background_color"] = "#0a9120"
+                    
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show social_credits zorder 15 with dissolve
+                    play sound "audio/sfx/tarot.mp3"
+                    $ renpy.pause(14.0)
+                    hide social_credits with dissolve
+                    $ renpy.music.set_volume(1.0, delay=0.3)
+
+                    if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                        play music "audio/music/pole.mp3"
+                    else:
+                        play music "audio/music/pole_noc.mp3"
+
+                    stop sound
 
                     krystian "Pierdole…"
                     krystian "Z tą całą ekspansją to oczywiście, że wszystko wygrywa!"
@@ -225,6 +297,9 @@ label kibole:
                         else:
                             scene bg krystian_fight_noc with fade
                         show luszcz neutral at center
+
+                        $ social_links["krystian"]["known"] = True
+                        $ social_links["krystian"]["description"] = "Nienawidzę piłki nożnej."
 
                         if fight121_przegranko < 12:
                             $ teamlvl = teamlvl + 160 - 10*fight121_przegranko
@@ -372,6 +447,9 @@ label kibole:
                     show luszcz neutral at center
                     hide krystian 
 
+                    $ social_links["krystian"]["known"] = True
+                    $ social_links["piotrek"]["known"] = True
+
                     luszcz "Chryste, ale dodge."
 
                     $ krystian_wybory = 0
@@ -435,6 +513,48 @@ label kibole:
 
                             krystian "W sumie racja, potrzebujemy świadka."
 
+                            luszcz "(Poczułem nić porozumienia kiełkującą między mną a Krystianem i Piotrkiem...)"
+
+                            play music "audio/music/mope.mp3"
+                            scene bg interrogation_room with wipeup
+                            show luszcz prison at slightright
+                            show bartuch neutral at slightleft
+                            bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
+                            bartuch "Ktoś musiał cię wprowadzić w to środowisko..."
+                            bartuch "Kto to był!?"
+
+                            scene bg czerwony with Fade(1.0, 0.5, 1.0, color="#fff")
+                            show piotrek neutral at right
+                            show luszcz neutral at left
+                            show krystian neutral at center
+
+                            $ renpy.pause(0.5)
+
+                            $ social_links["piotrek"]["known"] = True
+                            $ social_links["piotrek"]["max_rank"] = 2
+                            $ social_links["piotrek"]["description"] = "Poprosił mnie, bym był światkiem jego pojedynku piłkarskiego z Krystianem..."
+                            $ social_links["piotrek"]["background_color"] = "#151515"
+                            $ social_links["piotrek"]["show_meeting"] = True
+                            $ social_links["krystian"]["known"] = True
+                            $ social_links["krystian"]["max_rank"] = 2
+                            $ social_links["krystian"]["description"] = "Poprosił mnie, bym był światkiem jego pojedynku piłkarskiego z Piotrkiem..."
+                            $ social_links["krystian"]["background_color"] = "#151515"
+                            $ social_links["krystian"]["show_meeting"] = True
+                            
+                            $ renpy.music.set_volume(0.25, delay=0.3)
+                            show social_credits zorder 15 with dissolve
+                            play sound "audio/sfx/tarot.mp3"
+                            $ renpy.pause(14.0)
+                            hide social_credits with dissolve
+                            $ renpy.music.set_volume(1.0, delay=0.3)
+
+                            if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                                play music "audio/music/pole.mp3"
+                            else:
+                                play music "audio/music/pole_noc.mp3"
+
+                            stop sound
+
                             luszcz "Może przyjdę, może nie."
                             luszcz "Czas pokaże."
                             luszcz "Żegnam was"
@@ -471,6 +591,48 @@ label kibole:
                             krystian "To co, widzimy się na boisku?"
 
                             piotrek "No tak, potrzebujemy świadka."
+
+                            luszcz "(Poczułem nić porozumienia kiełkującą między mną a Krystianem i Piotrkiem...)"
+
+                            play music "audio/music/mope.mp3"
+                            scene bg interrogation_room with wipeup
+                            show luszcz prison at slightright
+                            show bartuch neutral at slightleft
+                            bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
+                            bartuch "Ktoś musiał cię wprowadzić w to środowisko..."
+                            bartuch "Kto to był!?"
+
+                            scene bg czerwony with Fade(1.0, 0.5, 1.0, color="#fff")
+                            show piotrek neutral at right
+                            show luszcz neutral at left
+                            show krystian neutral at center
+
+                            $ renpy.pause(0.5)
+
+                            $ social_links["piotrek"]["known"] = True
+                            $ social_links["piotrek"]["max_rank"] = 2
+                            $ social_links["piotrek"]["description"] = "Poprosił mnie, bym był światkiem jego pojedynku piłkarskiego z Krystianem..."
+                            $ social_links["piotrek"]["background_color"] = "#151515"
+                            $ social_links["piotrek"]["show_meeting"] = True
+                            $ social_links["krystian"]["known"] = True
+                            $ social_links["krystian"]["max_rank"] = 2
+                            $ social_links["krystian"]["description"] = "Poprosił mnie, bym był światkiem jego pojedynku piłkarskiego z Piotrkiem..."
+                            $ social_links["krystian"]["background_color"] = "#151515"
+                            $ social_links["krystian"]["show_meeting"] = True
+                            
+                            $ renpy.music.set_volume(0.25, delay=0.3)
+                            show social_credits zorder 15 with dissolve
+                            play sound "audio/sfx/tarot.mp3"
+                            $ renpy.pause(14.0)
+                            hide social_credits with dissolve
+                            $ renpy.music.set_volume(1.0, delay=0.3)
+
+                            if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                                play music "audio/music/pole.mp3"
+                            else:
+                                play music "audio/music/pole_noc.mp3"
+
+                            stop sound
 
                             luszcz "Może przyjdę, może nie."
                             luszcz "Czas pokaże."
@@ -559,6 +721,19 @@ label kibole:
         krystian "Piotr, przelizałbym się z tobą gdybym był gejem"
 
         piotrek "Miałem powiedzieć dokładnie to samo!"
+
+        luszcz "(Poczułem silną gejozę od Krystiana i Piotrka...)"
+        $ social_links["krystian"]["rank"] = 2
+        $ social_links["piotrek"]["rank"] = 2
+        $ social_links["piotrek"]["background_color"] = "#0a9120"
+        $ social_links["krystian"]["background_color"] = "#0a9120"
+        $ social_links["piotrek"]["show_meeting"] = False
+        $ social_links["krystian"]["show_meeting"] = False
+        $ social_links["piotrek"]["description"] = "Łączy nas piłka!"
+        $ social_links["krystian"]["description"] = "Łączy nas piłka!"
+        show social_credits zorder 15 with dissolve
+        $ renpy.pause(2.5)
+        hide social_credits with dissolve
 
         krystian "To co, gramy jeszcze meczyk? For fun?"
 

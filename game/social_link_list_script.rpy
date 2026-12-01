@@ -135,6 +135,72 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
+    "toxic": {
+
+        "name": "Toxic Pea",
+        "title": "Groszkostrzelec",
+        "portrait": "images/social/toxic.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 6,
+
+        "description": "Zaprosił mnie na wspólne zabijanie zombiaków do swojego ogródka...",
+
+        "show_meeting": True,
+
+        "location": "Dom Toxic Pea",
+        "time": "20:00 - 24:00"
+    },
+
+    "krystian": {
+
+        "name": "Krystian",
+        "title": "Kibol",
+        "portrait": "images/social/krystian.png",
+        
+        "background_color": "#c01e1e",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Piernik!",
+
+        "show_meeting": False,
+
+        "location": "Szkoła",
+        "time": "08:00 - 15:00"
+    },
+
+    "piotrek": {
+
+        "name": "Piotrek",
+        "title": "Kibol",
+        "portrait": "images/social/piotrek.png",
+        
+        "background_color": "#c01e1e",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Piernik!",
+
+        "show_meeting": False,
+
+        "location": "Szkoła",
+        "time": "08:00 - 15:00"
+    },
+
     "brown": {
 
         "name": "Braun",

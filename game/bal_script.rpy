@@ -1591,7 +1591,7 @@ label bal:
 
         scene bg bal5 with fade
         show shinobu neutral right at center
-        shinobu "emmhmm proszę wszystkich o łaskawe zamknięcie mordy!"
+        shinobu "emmhmm proszę wszystkich o łaskawe zamknięcie japy!"
 
         nikt "!"
 

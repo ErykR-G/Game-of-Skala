@@ -203,6 +203,15 @@ label toxic_pea:
             luszcz2 "Ohhhh Toxic, jedyne co mogę powiedzieć, to że było za mało radia"
 
             toxic "To jak, kolejna rundka następnej nocy?"
+
+            luszcz "(Poczułem silną więź ciała i duszy między mną, a Toxic Pea...)"
+            $ social_links["toxic"]["rank"] = 2
+            $ social_links["toxic"]["description"] = "Obiecałem przyjść do niego znowu, by pozabijać zombiaki..."
+            $ social_links["toxic"]["background_color"] = "#f037d7"
+            show social_credits zorder 15 with dissolve
+            $ renpy.pause(2.5)
+            hide social_credits with dissolve
+
             toxic "Ale pamiętaj, na nagrodę trzeba zapracować. Walczysz z nami albo wypad."
 
             menu:
@@ -470,6 +479,12 @@ label toxic_pea:
             toxic "Wiesz co, szczerze, jedyna polityka która mnie obchodzi to ta tutaj, na polu bitwy."
             toxic "Ale możesz mieć swoją opinię i w sumie nie zależy mi żeby ją zmieniać."
             toxic "Ruchamy sie jutro?"
+
+            luszcz "(Poczułem jak więź łącząca mnie i Toxic Pea zacieśnia się...)"
+            $ social_links["toxic"]["rank"] = 3
+            show social_credits zorder 15 with dissolve
+            $ renpy.pause(2.5)
+            hide social_credits with dissolve
 
             menu:
                 "{b}Tak{/b}":
@@ -760,6 +775,13 @@ label toxic_pea:
             toxic "oże, to było cudowne!"
             toxic "I gdy prawie zemdlałeś z tą pełną mordą? Musiałem cyknąć pare zdjęć."
             toxic "Zawsze chciałem tego spróbować, dzięki dziunia."
+
+            luszcz "(Poczułem ogrom wdzięczności wobec mnie od Toxic Pea...)"
+            $ social_links["toxic"]["rank"] = 4
+            show social_credits zorder 15 with dissolve
+            $ renpy.pause(2.5)
+            hide social_credits with dissolve
+
             toxic "Ten sam czas, to samo miejsce, żegnam!"
 
             hide toxic_pea 
@@ -1023,6 +1045,12 @@ label toxic_pea:
             toxic "Znaczy, jakby spoko, to też jest trochę hot. Ale lubiłem twoją niezręczność."
             toxic "Spróbuj coś z tym zrobić do jutra, co?"
 
+            luszcz "(Poczułem szczerą troskę o mnie od Toxic Pea...)"
+            $ social_links["toxic"]["rank"] = 5
+            show social_credits zorder 15 with dissolve
+            $ renpy.pause(2.5)
+            hide social_credits with dissolve
+
             hide toxic_pea
             show luszcz neutral at center
             
@@ -1157,6 +1185,11 @@ label toxic_pea:
         "{i}*siioooooooorb*{/i}"
 
         luszcz "Jest szansa rze będę tęsknić za tym smakiem."
+
+        $ social_links["toxic"]["rank"] = 6
+        $ social_links["toxic"]["description"] = "Red flag."
+        $ social_links["toxic"]["show_meeting"] = False
+        $ social_links["toxic"]["background_color"] = "#c01e1e"
 
         $ toxic_pea_social_link = 6
         $ toxic_pea_wybory = 2

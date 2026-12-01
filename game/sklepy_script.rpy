@@ -211,6 +211,12 @@ label sklepy:
                     toxic "Aż wszystko zwiędnie"
                     toxic "Szkoda strzępić…"
 
+                    $ social_links["toxic"]["max_rank"] = 1
+                    $ social_links["toxic"]["description"] = "Warzywa ważna rzecz!"
+                    $ social_links["toxic"]["show_meeting"] = False
+                    $ social_links["toxic"]["background_color"] = "#c01e1e"
+                    $ social_links["toxic"]["known"] = True
+
                     $ toxic_pea_social_link = 10
                     $ toxic_pea_wybory = 0
                     hide toxic_pea
@@ -259,6 +265,35 @@ label sklepy:
 
                     toxic "Erm.. yeah, ja czasem też"
                     toxic "Uroczy jesteś, chciałbyś może pozbijać trochę zombiaków z mojego trawnika w nocy?"
+
+                    luszcz "(Poczułem jedność podniebień z Toxic Pea...)"
+
+                    play music "audio/music/mope.mp3"
+                    scene bg interrogation_room with wipeup
+                    show luszcz prison at slightright
+                    show bartuch neutral at slightleft
+                    bartuch "Nie jesz warzyw!?"
+                    bartuch "Kto cię do tego zmusił!?!?"
+                    luszcz "Huj ci w dupe, sam doszedłem do supremacji mięsa nas warzywami!"
+
+                    scene bg kebab with Fade(1.0, 0.5, 1.0, color="#fff")
+                    show toxic_pea neutral at right
+                    show luszcz neutral at left
+
+                    $ renpy.pause(0.5)
+
+                    $ social_links["toxic"]["known"] = True
+                    
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show social_credits zorder 15 with dissolve
+                    play sound "audio/sfx/tarot.mp3"
+                    $ renpy.pause(14.0)
+                    hide social_credits with dissolve
+                    $ renpy.music.set_volume(1.0, delay=0.3)
+
+                    play music "audio/music/kebab.mp3"
+
+                    stop sound
 
                     luszcz "Oh..! Um…. pewnie!"
 
