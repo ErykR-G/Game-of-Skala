@@ -157,6 +157,30 @@ default social_links = {
         "time": "20:00 - 24:00"
     },
 
+    "tasma": {
+
+        "name": "Tasma",
+        "title": "Prezerwatywka",
+        "portrait": "images/social/tasma.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 3,
+
+        "description": "Zaprosiła mnie na rozmowę...",
+
+        "show_meeting": True,
+
+        "location": "Klub Seniora GROTA",
+        "time": "16:00 - 22:00"
+    },
+
+
+
     "krystian": {
 
         "name": "Krystian",

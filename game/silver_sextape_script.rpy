@@ -64,6 +64,38 @@ label silver_sextape:
         tasma "Ale… trochę wstyd o tym rozmawiać tak na otwartym powietrzu, utrzymajmy trochę kultury."
         tasma "Byłby pan w stanie zobaczyć się ze mną w barze seniora?"
 
+        luszcz "(Poczułem zawstydzenie od Taśmy...)"
+
+        play music "audio/music/mope.mp3"
+        scene bg interrogation_room with wipeup
+        show luszcz prison at slightright
+        show bartuch neutral at slightleft
+        bartuch "..."
+        bartuch "....."
+        bartuch "......."
+
+        scene bg alejka with Fade(1.0, 0.5, 1.0, color="#fff")
+        show luszcz neutral at center 
+        show tasma neutral at right
+
+        $ renpy.pause(0.5)
+
+        $ social_links["tasma"]["known"] = True
+        
+        $ renpy.music.set_volume(0.25, delay=0.3)
+        show social_credits zorder 15 with dissolve
+        play sound "audio/sfx/tarot.mp3"
+        $ renpy.pause(14.0)
+        hide social_credits with dissolve
+        $ renpy.music.set_volume(1.0, delay=0.3)
+
+        if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+            play music "audio/music/pole.mp3"
+        else:
+            play music "audio/music/pole_noc.mp3"
+
+        stop sound
+
         luszcz "Myślę że tak."
 
         tasma "Okej, to jesteśmy umówieni."
@@ -118,11 +150,11 @@ label silver_sextape:
         luszcz "(hmm... nie powinienem za siebie zapłacić?)"
         $ config.menu_include_disabled = True
         menu:
-            "{b}Zapłać za obu (1 💰){/b}" if money >= 1:
+            "{b}Zapłać za obu (2 💰){/b}" if money >= 2:
                 $ config.menu_include_disabled = False
                 luszcz "Dobra, postawie portfele po jej stronie."
 
-                $ money -= 1
+                $ money -= 2
 
                 show tasma neutral at right
 
@@ -258,6 +290,15 @@ label silver_sextape:
                 tasma "a nie miałam tego na myśli w taki sposób… ale…"
                 tasma "Jeśli tak mówisz…"
 
+                luszcz "(Poczułem silne zauroczenie od Taśmy...)"
+                $ social_links["tasma"]["rank"] = 2
+                $ social_links["tasma"]["description"] = "Zaprosiła mnie, aby wykonać rytuał godowy..."
+                $ social_links["tasma"]["location"] = "Dom Taśmy"
+                $ social_links["tasma"]["time"] = "20:00 - 24:00"
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
+
                 show tasma neutral
             
             "{b}Jestem w stanie to zrobić.{/b}":
@@ -266,6 +307,15 @@ label silver_sextape:
                 tasma "Dziękuję ci."
                 tasma "Nawet nie wiesz ile to dla mnie znaczy."
                 tasma "O-oczywiście, zapłacę ci za to. I nie ponosisz żadnej odpowiedzialności za dziecko."
+
+                luszcz "(Poczułem silną wdzięczność od Taśmy...)"
+                $ social_links["tasma"]["rank"] = 2
+                $ social_links["tasma"]["description"] = "Zaprosiła mnie, aby wykonać rytuał godowy..."
+                $ social_links["tasma"]["location"] = "Dom Taśmy"
+                $ social_links["tasma"]["time"] = "20:00 - 24:00"
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
             
             "{b} Może jednak lepiej nie{/b}":
                 luszcz "Może jednak lepiej nie."
@@ -273,6 +323,12 @@ label silver_sextape:
                 tasma "A było tak blisko…"
                 tasma "Dobrze, respektuję twoją decyzję."
                 tasma "Idę powoli umierać oglądając anime i zapijając smutki."
+
+                $ social_links["tasma"]["rank"] = 2
+                $ social_links["tasma"]["max_rank"] = 2
+                $ social_links["tasma"]["description"] = "Nienawidzę segzu!"
+                $ social_links["tasma"]["show_meeting"] = False
+                $ social_links["tasma"]["background_color"] = "#c01e1e"
 
                 luszcz "Serwus."
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
@@ -442,6 +498,15 @@ label silver_sextape:
         tasma "Spójrz! Nagrała się!"
         tasma "Czy nie jest piękna?"
 
+        luszcz "(Poczułem silną matczyną miłosć od Taśmy...)"
+        $ social_links["tasma"]["rank"] = 3
+        $ social_links["tasma"]["description"] = "Dobry segz nie jest zły."
+        $ social_links["tasma"]["show_meeting"] = False
+        $ social_links["tasma"]["background_color"] = "#0a9120"
+        show social_credits zorder 15 with dissolve
+        $ renpy.pause(2.5)
+        hide social_credits with dissolve
+
         luszcz "tak oczywiście"
         luszcz "przepiękna"
 
@@ -560,6 +625,9 @@ label silver_sextape:
 
                     tasma "Nie mów tak, to nie jest twój ojciec."
 
+                    $ social_links["tasma"]["description"] = "..."
+                    $ social_links["tasma"]["background_color"] = "#c01e1e"
+
                     luszcz "eh…."
 
                     jump sloneczna2
@@ -571,6 +639,10 @@ label silver_sextape:
                     tasma "Ależ oczywiście! Bo co to dziecko! Co to samotna matka!"
 
                     sex "mAcieju… Macieju… koniec,.. Już… tak… wystarczy.."
+
+                    $ social_links["tasma"]["description"] = "Bez testów DNA nic nie płacę!"
+                    $ social_links["tasma"]["background_color"] = "#c01e1e"
+
 
                     luszcz "eh…"
 
