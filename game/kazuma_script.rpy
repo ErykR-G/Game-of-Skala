@@ -410,6 +410,38 @@ label kazuma:
                 luszcz "Tu masz klucze."
 
                 kazuma "Wow bratku dzięki."
+
+                luszcz "(Poczułem wdzięczność wylewającą się od Kazumy...)"
+
+                play music "audio/music/mope.mp3"
+                scene bg interrogation_room with wipeup
+                show luszcz prison at slightright
+                show bartuch neutral at slightleft
+                bartuch "Byłem zdumiony, tym ile mieliście szczęścia."
+                bartuch "Ktoś musiał Ci je dostarczyć..."
+                bartuch "Kto to był!?"
+
+                if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                    scene bg jezioro with Fade(1.0, 0.5, 1.0, color="#fff")
+                else:
+                    scene bg jezioro_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+                show kazuma neutral at slightright
+                show luszcz neutral at slightleft
+
+                $ renpy.pause(0.5)
+
+                $ social_links["kazuma"]["known"] = True
+                
+                $ renpy.music.set_volume(0.25, delay=0.3)
+                show social_credits zorder 15 with dissolve
+                play sound "audio/sfx/tarot.mp3"
+                $ renpy.pause(14.0)
+                hide social_credits with dissolve
+                $ renpy.music.set_volume(1.0, delay=0.3)
+
+                play music "audio/music/ryby.mp3"
+                stop sound
+
                 kazuma "To ja nie tracę czasu, tylko się zwijam."
 
                 $ kazuma_social_link = 1
@@ -429,6 +461,12 @@ label kazuma:
 
                 kazuma "A daj spokój, dzięki."
                 kazuma "Tobie też powodzenia."
+
+                $ social_links["krystian"]["known"] = True
+                $ social_links["krystian"]["max_rank"] = 1
+                $ social_links["krystian"]["description"] = "Biedny :("
+                $ social_links["krystian"]["background_color"] = "#c01e1e"
+                $ social_links["krystian"]["show_meeting"] = False
 
                 $ kazuma_social_link = 10
                 $ kazuma_wybory = 1
@@ -506,6 +544,12 @@ label kazuma2:
                 yusuke "W takim razie się stąd usuwam."
                 yusuke "Dowidzenia."
                 yusuke "Panu."
+
+                $ social_links["yusuke"]["known"] = True
+                $ social_links["yusuke"]["max_rank"] = 1
+                $ social_links["yusuke"]["background_color"] = "#c01e1e"
+                $ social_links["yusuke"]["description"] = "Darmozjada utrzymywać nie będę!"
+                $ social_links["yusuke"]["show_meeting"] = False
 
                 if kazuma_social_link >= 1 and kazuma_social_link <= 2 or kazuma_social_link == 12:
                     if drukowanko == 1:
@@ -598,6 +642,52 @@ label kazuma2:
 
                 yusuke "Ah, słyszałem coś o tym. Ogłaszano to podczas mszy, gdy przechodziłem obok żeby napić się wody święconej."
                 yusuke "Oczywiście że stanę po twojej stronie, mistrzu."
+
+                luszcz "(Poczułem pełne zaufanie w moje decyzję ze strony Yusuke...)"
+
+                play music "audio/music/mope.mp3"
+                scene bg interrogation_room with wipeup
+                show luszcz prison at slightright
+                show bartuch neutral at slightleft
+                bartuch "Byłem zdumiony tym, że do propagandy nie używałeś AI."
+                bartuch "W tych czasach, w tej ekonomii!?"
+                bartuch "Kto ci rysował propagandę za miskę ryżu!?"
+                
+                if kazuma_social_link >= 1 and kazuma_social_link <= 2 or kazuma_social_link == 12:
+                    if drukowanko == 1:
+                        scene bg pokoj24 with Fade(1.0, 0.5, 1.0, color="#fff")
+                    else:
+                        scene bg pokoj23 with Fade(1.0, 0.5, 1.0, color="#fff")
+                else:
+                    if drukowanko == 1:
+                        scene bg pokoj18 with Fade(1.0, 0.5, 1.0, color="#fff")
+                    else:
+                        scene bg pokoj17 with Fade(1.0, 0.5, 1.0, color="#fff")
+                
+                show grzesiu makowiec:
+                    xalign 0.23
+                    yalign 0.63
+                
+                show yusuke neutral at slightleft2
+                show luszcz neutral right at slightright
+
+                $ renpy.pause(0.5)
+
+                $ social_links["yusuke"]["known"] = True
+                
+                $ renpy.music.set_volume(0.25, delay=0.3)
+                show social_credits zorder 15 with dissolve
+                play sound "audio/sfx/tarot.mp3"
+                $ renpy.pause(14.0)
+                hide social_credits with dissolve
+                $ renpy.music.set_volume(1.0, delay=0.3)
+
+                if drukowanko == 1:
+                    play music "audio/music/drukowanie.mp3"
+                else:
+                    play music "audio/music/pokoj.mp3"
+
+                stop sound
 
                 luszcz "No i sigmastycznie."
 
@@ -722,6 +812,15 @@ label kazuma2:
             $ money -= 2
             luszcz "Bierz i korzystaj."
 
+            luszcz "(Poczułem ogromną wdzięczność od Kazumy...)"
+            $ social_links["kazuma"]["rank"] = 2
+            $ social_links["kazuma"]["description"] = "Mamy się spotkać, by zarobić trochę pieniędzy na długi Kazumy..."
+            $ social_links["kazuma"]["location"] = "Klub Seniora GROTA"
+            $ social_links["kazuma"]["time"] = "16:00 - 22:00"
+            show social_credits zorder 15 with dissolve
+            $ renpy.pause(2.5)
+            hide social_credits with dissolve
+
             kazuma "Dzięki! To widzimy się w Klubie Seniora!"
 
             luszcz "Oki"
@@ -765,8 +864,11 @@ label kazuma2:
 
             luszcz "Spk"
 
+            $ social_links["kazuma"]["description"] = "Czeka w moim domu, aż dam mu pieniądze do kasyna..."
+            $ social_links["kazuma"]["background_color"] = "#151515"
+
             $ kazuma_social_link = 1
-            $ kazuma_wybory = 1
+            $ kazuma_wybory = 0
 
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"
@@ -1125,6 +1227,7 @@ label kazuma3:
                     hide grzesiu
                     show luszcz neutral right at slightright
                     show kazuma strzal right at slightleft
+                    $ social_links["grzes"]["known"] = 1
 
                     kazuma "aaaaaa krew jest wszędzie aaaa!!!"
 
@@ -1166,6 +1269,11 @@ label kazuma3:
                         show luszcz neutral at center
                         $ kazuma_social_link = 100
                         $ kazuma_wybory = 10
+                        $ social_links["kazuma"]["rank"] = 3
+                        $ social_links["kazuma"]["description"] = "RIP Kazuma."
+                        $ social_links["kazuma"]["background_color"] = "#770808"
+                        $ social_links["kazuma"]["show_meeting"] = False
+
                         luszcz "Ehhhh, spoczywaj w pokoju przyjacielu!"
                         luszcz "Tutaj powinno być Ci dobrze"
                         luszcz "Choć wiem, ze nie byłeś żydem, to jednak twoja smykałka do interesów łączyła Cię z nimi bardziej niż z jakimkolwiek innym narodem!"
@@ -1990,6 +2098,104 @@ label kazuma3:
                         grzes "Zajmę się samochodem zanim Pomarańcza wróci."
                         grzes "Oczy widzą uszy słyszą usta milczą."
 
+                        luszcz "(Poczułem minimalną nić porozumienia kiełkującą między mną a Grzesiem...)"
+
+                        play music "audio/music/mope.mp3"
+                        scene bg interrogation_room with wipeup
+                        show luszcz prison at slightright
+                        show bartuch neutral at slightleft
+                        bartuch "Byłem zdumiony, twoją przebiegłością i sprytem."
+                        bartuch "Ktoś musiał cię tego nauczyć..."
+                        bartuch "Kto to był!?"
+
+                        if timer >= 360 and timer <= 1200:       
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 1800 and timer <= 2640:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica2 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 3240 and timer <= 4080:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica3 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 4680 and timer <= 5520:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica4 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 6120 and timer <= 6960:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica5 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 7560 and timer <= 8400:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica6 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 9000 and timer <= 9840:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica7 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer >= 10440 and timer <= 11280:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica8 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if timer > 1200 and timer < 1800:       
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 2640 and timer < 3240:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica2_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 4080 and timer < 4680:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica3_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 5520 and timer < 6120:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica4_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 6960 and timer < 7560:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica5_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 8400 and timer < 9000:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica6_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 9840 and timer < 10440:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica7_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                        if  timer > 11280:
+                            scene bg black with Fade(1.0, 0.5, 1.0, color="#fff")
+                            scene bg granica8_noc with Fade(1.0, 0.5, 1.0, color="#fff")
+                        show kazuma neutral zorder 11 at right
+                        show luszcz neutral right zorder 11 at slightright
+                        show auto2 zorder 9
+                        show gamma dead2
+                        show grzesiu neutral zorder 11 at left
+                        $ renpy.pause(0.5)
+
+                        $ social_links["grzes"]["known"] = True
+                        $ social_links["grzes"]["background_color"] = "#151515"
+                        $ social_links["grzes"]["description"] = "Śliski typ."
+                        
+                        $ renpy.music.set_volume(0.25, delay=0.3)
+                        show social_credits zorder 15 with dissolve
+                        play sound "audio/sfx/tarot.mp3"
+                        $ renpy.pause(14.0)
+                        hide social_credits with dissolve
+                        $ renpy.music.set_volume(1.0, delay=0.3)
+
+                        if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
+                            play music "audio/music/pole.mp3"
+                        else:
+                            play music "audio/music/pole_noc.mp3"
+
+                        stop sound
+
                         luszcz "Jesteś ostatnią osobą do muwienia takich rzeczy, ale spoko."
 
                         kazuma "To siema."
@@ -2028,6 +2234,15 @@ label kazuma3:
 
                                 kazuma "cnie"
 
+                                luszcz "(Poczułem zaufanie jakim obdarzył mnie Kazuma...)"
+                                $ social_links["kazuma"]["rank"] = 3
+                                $ social_links["kazuma"]["description"] = "Lepszy Kazuma w garści niż urząd skarbowy na dachu."
+                                $ social_links["kazuma"]["background_color"] = "#2326cc"
+                                $ social_links["kazuma"]["show_meeting"] = False
+                                show social_credits zorder 15 with dissolve
+                                $ renpy.pause(2.5)
+                                hide social_credits with dissolve
+
                                 luszcz "To możesz do mnie dołączyć."
 
                                 kazuma "sigmastycznie."
@@ -2043,6 +2258,16 @@ label kazuma3:
 
                                 kazuma "No w sumie rel"
                                 kazuma "Niech będzie"
+
+                                luszcz "(Poczułem wdzięczność od Kazumy...)"
+                                $ social_links["kazuma"]["rank"] = 3
+                                $ social_links["kazuma"]["description"] = "Będzie dobrze."
+                                $ social_links["kazuma"]["background_color"] = "#0a9120"
+                                $ social_links["kazuma"]["show_meeting"] = False
+                                show social_credits zorder 15 with dissolve
+                                $ renpy.pause(2.5)
+                                hide social_credits with dissolve
+
                                 kazuma "To do zobaczenia kolego ziomek fam kicia bratku towarzyszu kamracie."
 
                                 luszcz "Baj baj"

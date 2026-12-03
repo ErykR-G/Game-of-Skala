@@ -113,6 +113,28 @@ default social_links = {
         "time": "09:00 - 18:00"
     },
 
+    "kazuma": {
+
+        "name": "Kazuma",
+        "title": "Gambler",
+        "portrait": "images/social/kazuma.png",
+        
+        "background_color": "#0a9120",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 3,
+
+        "description": "Pozwoliłem mu ukrywać się w moim domu przed urzędem skarbowym...",
+
+        "show_meeting": True,
+
+        "location": "Dom",
+        "time": "06:00 - 19:45"
+    },
+
     "zyd": {
 
         "name": "Żyd",
@@ -133,6 +155,50 @@ default social_links = {
 
         "location": "Cmentarz Żydowski",
         "time": "06:00 - 20:00"
+    },
+
+    "yusuke": {
+
+        "name": "Yusuke",
+        "title": "Malarz",
+        "portrait": "images/social/yusuke.png",
+        
+        "background_color": "#0a9120",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 6,
+
+        "description": "Pozwoliłem mu zamieszkać w moim domu i obiecałem zabierać go do różnych miejscówek gdzie będzie malował...",
+
+        "show_meeting": True,
+
+        "location": "Dom",
+        "time": "06:00 - 20:00"
+    },
+
+    "grzes": {
+
+        "name": "Grześ",
+        "title": "Kapuś",
+        "portrait": "images/social/grzes.png",
+        
+        "background_color": "#c01e1e",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Skurwiel, Kapuś, Sześcdziesiona, Zdrajca, Zdrajca, Zdrajca!!!",
+
+        "show_meeting": False,
+
+        "location": "Jezioro",
+        "time": "09:00 - 18:00"
     },
 
     "toxic": {
@@ -178,8 +244,6 @@ default social_links = {
         "location": "Klub Seniora GROTA",
         "time": "16:00 - 22:00"
     },
-
-
 
     "krystian": {
 

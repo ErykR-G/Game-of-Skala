@@ -133,6 +133,12 @@ label babcia:
                     yusuke "Dowidzenia."
                     yusuke "Panu."
 
+                    $ social_links["yusuke"]["known"] = True
+                    $ social_links["yusuke"]["max_rank"] = 1
+                    $ social_links["yusuke"]["background_color"] = "#c01e1e"
+                    $ social_links["yusuke"]["description"] = "Darmozjada utrzymywać nie będę!"
+                    $ social_links["yusuke"]["show_meeting"] = False
+
                     if kazuma_social_link >= 1 and kazuma_social_link <= 2 or kazuma_social_link == 12:
                         if drukowanko == 1:
                             scene bg pokoj20
@@ -214,6 +220,49 @@ label babcia:
 
                     yusuke "Ah, słyszałem coś o tym. Ogłaszano to podczas mszy, gdy przechodziłem obok żeby napić się wody święconej."
                     yusuke "Oczywiście że stanę po twojej stronie, mistrzu."
+
+                    luszcz "(Poczułem pełne zaufanie w moje decyzję ze strony Yusuke...)"
+
+                    play music "audio/music/mope.mp3"
+                    scene bg interrogation_room with wipeup
+                    show luszcz prison at slightright
+                    show bartuch neutral at slightleft
+                    bartuch "Byłem zdumiony tym, że do propagandy nie używałeś AI."
+                    bartuch "W tych czasach, w tej ekonomii!?"
+                    bartuch "Kto ci rysował propagandę za miskę ryżu!?"
+                    
+                    if kazuma_social_link >= 1 and kazuma_social_link <= 2 or kazuma_social_link == 12:
+                        if drukowanko == 1:
+                            scene bg pokoj24 with Fade(1.0, 0.5, 1.0, color="#fff")
+                        else:
+                            scene bg pokoj23 with Fade(1.0, 0.5, 1.0, color="#fff")
+                    else:
+                        if drukowanko == 1:
+                            scene bg pokoj18 with Fade(1.0, 0.5, 1.0, color="#fff")
+                        else:
+                            scene bg pokoj17 with Fade(1.0, 0.5, 1.0, color="#fff")
+                    
+                    show yusuke neutral at slightleft2
+                    show luszcz neutral right at slightright
+
+                    $ renpy.pause(0.5)
+
+                    $ social_links["yusuke"]["known"] = True
+                    
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show social_credits zorder 15 with dissolve
+                    play sound "audio/sfx/tarot.mp3"
+                    $ renpy.pause(14.0)
+                    hide social_credits with dissolve
+                    $ renpy.music.set_volume(1.0, delay=0.3)
+
+                    if drukowanko == 1:
+                        play music "audio/music/drukowanie.mp3"
+                    else:
+                        play music "audio/music/pokoj.mp3"
+
+                    stop sound
+
 
                     luszcz "No i sigmastycznie."
 

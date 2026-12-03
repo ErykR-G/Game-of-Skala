@@ -1101,6 +1101,15 @@ label gotka:
 
                 kazuma "dobrze gotki zawsze posłucham"
 
+                luszcz "(Poczułem pełną synchronizację myśli z Kazumą...)"
+                $ social_links["kazuma"]["rank"] = 3
+                $ social_links["kazuma"]["description"] = "Kto nie umarł ten żyje."
+                $ social_links["kazuma"]["background_color"] = "#0a9120"
+                $ social_links["kazuma"]["show_meeting"] = False
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
+
                 gotka "To idźcie już stąd"
 
                 show gotka neutral
@@ -1330,6 +1339,16 @@ label gotka:
                 gotka "Ale było tam coś na rany postrzałowe"
                 gotka "Jeśli chcesz żeby kolega przeżył to musisz mi znaleźć podobny egzemplarz zanim lody ze Skały stopnieją!"
 
+                $ social_links["kazuma"]["rank"] = 3
+                $ social_links["kazuma"]["max_rank"] = 4
+                $ social_links["kazuma"]["description"] = "Muszę przynieść księgę czarnej magii, aby uratować jego życie..."
+                $ social_links["kazuma"]["background_color"] = "#151515"
+                $ social_links["kazuma"]["location"] = "Apteka"
+                $ social_links["kazuma"]["time"] = "08:00 - 20:00"
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
+
                 luszcz "Jak są ze skały to raczej będą długo trzymać"
 
                 gotka "Wow ale krejzi żart"
@@ -1379,6 +1398,12 @@ label gotka:
                 $ kazuma_wybory = 10
 
                 gotka "Hej ogółem z tym postrzelonym kolegą..."
+
+                $ social_links["kazuma"]["rank"] = 4
+                $ social_links["kazuma"]["description"] = "RIP Kazuma."
+                $ social_links["kazuma"]["background_color"] = "#770808"
+                $ social_links["kazuma"]["show_meeting"] = False
+
                 gotka "Umarł i w nocy jakiś karaluch zabrał jego ciało"
                 gotka "za grube pieniądze"
 
@@ -1530,6 +1555,15 @@ label gotka:
                 gotka "ok"
 
                 kazuma "dobrze gotki zawsze posłucham"
+
+                luszcz "(Poczułem pełną synchronizację myśli z Kazumą...)"
+                $ social_links["kazuma"]["rank"] = 4
+                $ social_links["kazuma"]["description"] = "Kto nie umarł ten żyje."
+                $ social_links["kazuma"]["background_color"] = "#0a9120"
+                $ social_links["kazuma"]["show_meeting"] = False
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
 
                 gotka "To idźcie już stąd"
 

@@ -202,6 +202,8 @@ label yusuke:
                         yusuke "Dobre mięso nie jest złe."
                         yusuke "Ale nie widzę w tym niczego wyjątkowego. Może spróbujmy następnym razem iść gdzie indziej?"
 
+                        $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+
                     if mieso == 0 and samosamo == 0:
                         yusuke "…wybacz mi, ale czy to nie jest sałatka w cieście?"
 
@@ -209,6 +211,8 @@ label yusuke:
 
                         yusuke "Znaczy, jest dobra."
                         yusuke "Ale nie widzę w tym niczego wyjątkowego. Może spróbujmy następnym razem iść gdzie indziej?"
+
+                        $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
 
 
                     if mieso == 1 and samosamo == 0:
@@ -230,6 +234,13 @@ label yusuke:
                         luszcz "No mówiłem że smakuwa"
 
                         yusuke "Moja miłość do kebabów musi zostać przelana na papier. Wróćmy do domu."
+
+                        luszcz "(Poczułem silną motywację od Yusuke...)"
+                        $ social_links["yusuke"]["rank"] = +1
+                        $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                        show social_credits zorder 15 with dissolve
+                        $ renpy.pause(2.5)
+                        hide social_credits with dissolve
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
@@ -288,6 +299,13 @@ label yusuke:
                     yusuke "Mistrzu myślę że jestem emo teraz."
                     yusuke "Muszę przelać moje emo smutne myśli na papier. Wróćmy do domu."
 
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
+
                     $ obraz_emo_outline = 1
                     $ yusuke_social_link += 1
 
@@ -343,6 +361,13 @@ label yusuke:
                     yusuke "…"
                     yusuke "Dobrze, możemy iść. Muszę przelać ten widok na papier. Wróćmy do domu."
 
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
+
                     $ obraz_hitla = 1
                     $ yusuke_social_link += 1
 
@@ -388,6 +413,13 @@ label yusuke:
 
                     yusuke "Hm."
                     yusuke "Ten widok dał mi do myślenia. Muszę to przelać na papier. Wróćmy do domu."
+
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
 
                     $ obraz_glaz = 1
                     $ yusuke_social_link += 1
@@ -446,6 +478,13 @@ label yusuke:
 
                     yusuke "Mhm dokładnie"
                     yusuke "To wróćmy do domu."
+
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
 
                     $ obraz_allozaur = 1
                     $ yusuke_social_link += 1
@@ -727,6 +766,13 @@ label yusuke:
                     yusuke "tak dziękuję"
                     yusuke "To było takie inspirujące. wracajmy do domu. muszę to przelać na papier."
 
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
+
                     $ obraz_golab = 1
                     $ yusuke_social_link += 1
 
@@ -819,6 +865,13 @@ label yusuke:
 
                     yusuke "Mistrzu, dziękuję że mnie tu zabrałeś."
                     yusuke "Chodźmy do domu. Muszę przelać moją nowo zdobytą wiedzę na płótno."
+
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
 
                     $ obraz_dich_autko = 1
                     $ yusuke_social_link += 1
@@ -1048,6 +1101,13 @@ label yusuke:
 
                     yusuke "Tak, podobało"
                     yusuke "Będę musiał przelać to doświadczenie na płótno. Chodźmy do domu."
+
+                    luszcz "(Poczułem silną motywację od Yusuke...)"
+                    $ social_links["yusuke"]["rank"] = +1
+                    $ social_links["yusuke"]["description"] = "Obiecałem zabierać go do różnych miejscówek gdzie będzie szukał inspiracji..."
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
 
                     $ obraz_dwie_wieze = 1
                     $ yusuke_social_link += 1
@@ -1574,6 +1634,11 @@ label yusuke:
             play sound "audio/sfx/traveling.mp3" 
             scene bg black with fade
 
+            $ social_links["yusuke"]["rank"] = 6
+            $ social_links["yusuke"]["description"] = "Na wojnie zawsze są ofiary..."
+            $ social_links["yusuke"]["background_color"] = "#c01e1e"
+            $ social_links["yusuke"]["show_meeting"] = False
+
             n "{i}Łuszczu znajduje bobra i wraca na nim błyskawicznie do skały opłakując losy swojego pierwszego ever współlokatora.{/i}"
 
             luszcz "łe łe łe"
@@ -1658,6 +1723,11 @@ label yusuke:
 
             luszcz "w sumie lepiej że nie pamiętasz"
             luszcz "to ja zmykam"
+
+            $ social_links["yusuke"]["rank"] = 6
+            $ social_links["yusuke"]["description"] = "Judasz!"
+            $ social_links["yusuke"]["background_color"] = "#c01e1e"
+            $ social_links["yusuke"]["show_meeting"] = False
 
             stop music
             play sound "audio/sfx/traveling.mp3" 
