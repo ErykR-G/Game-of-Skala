@@ -1636,7 +1636,7 @@ label yusuke:
 
             $ social_links["yusuke"]["rank"] = 6
             $ social_links["yusuke"]["description"] = "Na wojnie zawsze są ofiary..."
-            $ social_links["yusuke"]["background_color"] = "#c01e1e"
+            $ social_links["yusuke"]["background_color"] = "#770808"
             $ social_links["yusuke"]["show_meeting"] = False
 
             n "{i}Łuszczu znajduje bobra i wraca na nim błyskawicznie do skały opłakując losy swojego pierwszego ever współlokatora.{/i}"
