@@ -355,6 +355,28 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
+    "babcia": {
+
+        "name": "Babcia",
+        "title": "Szwaczka",
+        "portrait": "images/social/babcia.png",
+        
+        "background_color": "#0a9120",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 3,
+
+        "description": "Obiecała mi uszyć szalik jeśli przyniosę jej materiał...",
+
+        "show_meeting": True,
+
+        "location": "Dom",
+        "time": "06:00 - 19:45"
+    },
+
 }
 
 init python:

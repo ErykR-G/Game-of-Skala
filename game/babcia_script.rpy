@@ -5,7 +5,7 @@ label babcia:
         play music "audio/music/dom_kultury.mp3"
         show luszcz neutral at slightleft
         show babcia neutral at slightright
-
+        
         babcia "Oh… Witaj kochaniutki"
 
         luszcz "Dzień dobry, gdzie cała reszta?"
@@ -31,7 +31,7 @@ label babcia:
         babcia "Nie dlatego że ma touretta, tylko dlatego że jest czarny."
 
         luszcz "Ah."
-        luszcz "Anyway jeśli pani hce to chętnie przyjmę od pani szalik."
+        luszcz "Anyway jeśli pani hce to chętnie przyjmem od pani szalik."
 
         babcia "Dobrze, tylko przynieś mi proszę jakiś materiał"
         babcia "Kończy mi się włóczka więc będziemy musieli szpącić dookoła."
@@ -41,6 +41,35 @@ label babcia:
 
         babcia "Nie jestem pewna co to znaczy, ale chyba tak.."
         babcia "Zobaczymy, gdy je przyniesiesz."
+
+        luszcz "(Poczułem babciną troskę od Babcii...)"
+
+        play music "audio/music/mope.mp3"
+        scene bg interrogation_room with wipeup
+        show luszcz prison at slightright
+        show bartuch neutral at slightleft
+        bartuch "Byłem zdumiony jakością twoich ubrań..."
+        bartuch "Musiał Ci je uszyć jakiś znany szwacz..."
+        bartuch "Kim on jest!?"
+
+        scene bg dom_kultury with Fade(1.0, 0.5, 1.0, color="#fff")
+        show luszcz neutral at slightleft
+        show babcia neutral at slightright
+
+        $ renpy.pause(0.5)
+
+        $ social_links["babcia"]["known"] = True
+        
+        $ renpy.music.set_volume(0.25, delay=0.3)
+        show social_credits zorder 15 with dissolve
+        play sound "audio/sfx/tarot.mp3"
+        $ renpy.pause(14.0)
+        hide social_credits with dissolve
+        $ renpy.music.set_volume(1.0, delay=0.3)
+
+        play music "audio/music/dom_kultury.mp3"
+
+        stop sound
 
         luszcz "W takim razie pójdę po nie."
 
@@ -368,6 +397,11 @@ label babcia:
 
         luszcz "Okej, w takim razie to ten drugi folder."
 
+        $ social_links["babcia"]["rank"] = 2
+        $ social_links["babcia"]["description"] = "Zdobyłem materiał, teraz muszę go tylko przynieść..."
+        $ social_links["babcia"]["location"] = "Dom Kultury"
+        $ social_links["babcia"]["time"] = "07:00 - 19:00"
+
         $ babcia_social_link = 2
         $ ile_item_fabularne += 1
         $ folder_memow = 1
@@ -431,6 +465,14 @@ label babcia:
 
         babcia "Nie ma za co, bogaty seksisto"
         babcia "Skop księdzu dupsko"
+
+        luszcz "(Poczułem pełne zaufanie jakim obdarzyła mnie Babcia...)"
+        $ social_links["babcia"]["rank"] = 3
+        $ social_links["babcia"]["description"] = "Nie każdy rasista jest zły, tak jak nie każdy ksiądz lubi dzieci — niektórym wystarczą ministranci."
+        $ social_links["babcia"]["show_meeting"] = False
+        show social_credits zorder 15 with dissolve
+        $ renpy.pause(2.5)
+        hide social_credits with dissolve
 
         luszcz "Spk."
 
