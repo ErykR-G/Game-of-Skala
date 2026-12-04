@@ -458,6 +458,11 @@ label spanko:
             $ social_links["mleczarz"]["location"] = "Mleczarnia"
             $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
+        if kosc_social_link == 2 and timer > 6960:
+            $ social_links["kosc"]["max_rank"] = 2
+            $ social_links["kosc"]["show_meeting"] = False
+            $ social_links["kosc"]["description"] = "Kto umarł ten nie żyje."
+
         $ luszcz_piguly = 0
         $ eminem_piguly = 0
         $ urban_piguly = 0
@@ -600,6 +605,11 @@ label spanko2:
         $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
         $ social_links["mleczarz"]["location"] = "Mleczarnia"
         $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
+    
+    if kosc_social_link == 2 and timer > 6960:
+            $ social_links["kosc"]["max_rank"] = 2
+            $ social_links["kosc"]["show_meeting"] = False
+            $ social_links["kosc"]["description"] = "Kto umarł ten nie żyje."
 
     $ luszcz_piguly = 0
     $ eminem_piguly = 0

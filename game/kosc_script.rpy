@@ -74,6 +74,35 @@ label kosc:
 
         kosc "A gdybyś chciał się jeszcze pouczyć ze mną o Bogu, to co ty na to aby pójść na moje lekcje religii w podstawówce? Uczę teraz o religii w historii."
 
+        luszcz "(Poczułem bijacą chęć nawracania od Kościelnego...)"
+
+        play music "audio/music/mope.mp3"
+        scene bg interrogation_room with wipeup
+        show luszcz prison at slightright
+        show bartuch neutral at slightleft
+        bartuch "Byłem zdumiony twoją wiedzą o Bogu, młody."
+        bartuch "Musiałeś zinfiltrować struktury Kościoła od środka..."
+        bartuch "Kto cię wprowadził!?"
+
+        scene bg kosciol with Fade(1.0, 0.5, 1.0, color="#fff")
+        show luszcz neutral at left
+        show kosc neutral at center 
+
+        $ renpy.pause(0.5)
+
+        $ social_links["kosc"]["known"] = True
+        
+        $ renpy.music.set_volume(0.25, delay=0.3)
+        show social_credits zorder 15 with dissolve
+        play sound "audio/sfx/tarot.mp3"
+        $ renpy.pause(14.0)
+        hide social_credits with dissolve
+        $ renpy.music.set_volume(1.0, delay=0.3)
+
+        play music "audio/music/kosciol.mp3"
+
+        stop sound
+
         luszcz "Historia jest ogułem fajna"
         luszcz "Jest szansa że nie dowiem się niczego nowego, ale myślę że mogę przyjść."
 
@@ -82,11 +111,6 @@ label kosc:
         luszcz "Spoko, dzięki, Szczęść Borze"
 
         kosc "Szczęść Boże młody."
-
-        if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
-            play music "audio/music/pole.mp3"
-        else:
-            play music "audio/music/pole_noc.mp3"
 
         $ kosc_social_link = 1
         if rynek == 1:
@@ -221,6 +245,12 @@ label kosc:
                     luszcz "ale wasze kłamstwo się długo nie utrzyma!"
                     luszcz "zobaczycie kiedyś ludzie przejrzą na oczy!"
 
+                    $ social_links["kosc"]["rank"] = 2
+                    $ social_links["kosc"]["max_rank"] = 2
+                    $ social_links["kosc"]["background_color"] = "#c01e1e"
+                    $ social_links["kosc"]["description"] = "Nie pozwolę na indoktrynację dzieci!"
+                    $ social_links["kosc"]["show_meeting"] = False
+
                     scene bg szkola
                     show luszcz neutral at center
                     luszcz "Ehhh nie powinienem się bratać z katolami"
@@ -305,6 +335,16 @@ label kosc:
 
                 kosc "yaaay oki to cześć młody niech będzie pochwalon"
 
+                luszcz "(Poczułem radość płynącą od Kościelnego...)"
+                $ social_links["kosc"]["rank"] = 2
+                $ social_links["kosc"]["description"] = "Mamy razem pójść na koncert Zenka Martyniuka..."
+                $ social_links["kosc"]["location"] = "Kościół"
+                $ social_links["kosc"]["time"] = "15:00 - 20:00"
+                $ social_links["kosc"]["background_color"] = "#0a9120"
+                
+                show social_credits zorder 15 with dissolve
+                $ renpy.pause(2.5)
+                hide social_credits with dissolve
                 luszcz "Niech będzie niech będzie"
 
                 $ kosc_social_link = 2
@@ -339,6 +379,12 @@ label kosc:
                 kosc "I w ogóle"
                 kosc "Widzimy się w niedzielę czy coś.."
                 kosc "Pa.."
+
+                $ social_links["kosc"]["rank"] = 2
+                $ social_links["kosc"]["max_rank"] = 2
+                $ social_links["kosc"]["background_color"] = "#c01e1e"
+                $ social_links["kosc"]["description"] = "Zenek Martyniuk to przesada!"
+                $ social_links["kosc"]["show_meeting"] = False
 
                 $ kosc_social_link = 10
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
@@ -400,12 +446,24 @@ label kosc:
             luszcz "Biedny… i to tuż przed koncertem…"
             luszcz "A tak mu zależało… nie spotka swojego idola…"
             luszcz "Może na pójdę na koncert? Tak ku pamięci?"
+            $ social_links["kosc"]["background_color"] = "#770808"
+            $ social_links["kosc"]["description"] = "Niby nie żyje, ale pójść na koncert w jego imieniu nie zaszkodzi."
         else:
             if kosc_social_link == 10:
                 luszcz "Nie, żeby mnie to jakoś obchodziło czy coś"
+                $ social_links["kosc"]["background_color"] = "#770808"
+                $ social_links["kosc"]["description"] = "Kto umarł ten nie żyje."
 
             else:
-                luszcz "whatever"
+                if kosc_social_link == 1:
+                    $ social_links["kosc"]["background_color"] = "#770808"
+                    $ social_links["kosc"]["description"] = "Whatever."
+                    $ social_links["kosc"]["show_meeting"] = False
+                    $ social_links["kosc"]["max_rank"] = 1
+
+                    luszcz "whatever"
+                else:
+                    luszcz "whatever"
         
         hide luszcz
         if rynek == 1:
@@ -525,6 +583,13 @@ label kosc:
             luszcz "kto to widział takie rzeczy"
             luszcz "I poczcie polskiej terz nigdy tego nie zapomnę."
             luszcz "Gdybym tylko mugł go jakoś wrucić do rzywych……………………………………………..…………………………………………………………………."
+
+            $ social_links["kosc"]["portrait"] = "images/social/kosc2.png"
+            $ social_links["kosc"]["rank"] = 3
+            $ social_links["kosc"]["description"] = "Stał się duchem, który nie może pójść do nieba. Muszę znaleźć kogoś kto mu pomoże..."
+            $ social_links["kosc"]["location"] = "???"
+            $ social_links["kosc"]["time"] = "???"
+                
             luszcz "…………………………………………………..…………………………………………………………………"
             luszcz "Dobra, spadam stąd."
 
@@ -601,6 +666,11 @@ label kosc:
 
         luszcz "Ah, no przecierz"
         luszcz "Dziękuję Harambe"
+
+        $ social_links["kosc"]["rank"] = 4
+        $ social_links["kosc"]["description"] = "Aby go wskrzesić potrzebuje znaleźć ailbiB, zdobyć ciało i przynieść te rzeczy do Harambe..."
+        $ social_links["kosc"]["location"] = "Cmentarz"
+        $ social_links["kosc"]["time"] = "20:01 - 05:59"
 
         harambe "Przyjaciel."
 
@@ -778,6 +848,17 @@ label kosc:
                     emina "Fuck"
                     emina "Dziękuję ci, młody, za zaaranżowanie tego"
                     emina "Jestem ci nieskończenie wdzięczny"
+
+                    luszcz "(Poczułem wdzięczność od eeee no jego...)"
+                    $ social_links["kosc"]["rank"] = 5
+                    $ social_links["kosc"]["description"] = "Lepiej żyć niż nie żyć."
+                    $ social_links["kosc"]["show_meeting"] = False
+                    $ social_links["kosc"]["background_color"] = "#0a9120"
+                    $ social_links["kosc"]["portrait"] = "images/social/kosc3.png"
+                    show social_credits zorder 15 with dissolve
+                    $ renpy.pause(2.5)
+                    hide social_credits with dissolve
+
                     emina "Fuck"
                     emina "Pozwól że pójdę oczyszczać to ciało z grzechu ciężką pracą. Fuck."
                     emina "Przy okazji korzystając z kinowania pierwszego człowieka póki mogę."
@@ -853,6 +934,13 @@ label kosc:
                     luszcz "To chyba nie był dobry pomysł."
 
                     harambe "Hm."
+
+                    $ social_links["kosc"]["rank"] = 5
+                    $ social_links["kosc"]["description"] = "Eeeeeeeeeem no tak."
+                    $ social_links["kosc"]["show_meeting"] = False
+                    $ social_links["kosc"]["background_color"] = "#c01e1e"
+                    $ social_links["kosc"]["portrait"] = "images/social/kosc4.png"
+
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"

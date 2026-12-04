@@ -355,6 +355,27 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
+    "kosc": {
+
+        "name": "Kościelny",
+        "title": "Sługa Boży",
+        "portrait": "images/social/kosc.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 5,
+
+        "description": "Zaprosił mnie na jego lekcję historii...",
+
+        "show_meeting": True,
+
+        "location": "Szkoła",
+        "time": "08:00 - 15:00"
+    },
 
     "trump": {
 
