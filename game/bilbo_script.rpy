@@ -75,12 +75,14 @@ label bilbo:
 
         bilbo "To jak zabrałbyś się z nami? Swoją drogą nie mamy żadnych predyspozycji do walki będziemy raczej stać obok i patrzeć gdyby coś się działo. Nie chciałbym też podrażnić moich wrażliwych stópek."
 
+        $ social_links["bilbo"]["known"] = True
+
         $ config.menu_include_disabled = True
         menu:
             "{i}tak mam czym jechać i możemy to zrobić (5h){/i}" if cybertruck == 1:
                 $ balbo = 2
                 $ config.menu_include_disabled = False
-                if timer > 9805 and timer <= 9840:
+                if timer > 9505 and timer <= 9840:
                     luszcz "Ojej no chciałbym ale jóż się robi puzyno to tak średnio dziś"
 
                     bilbo "To jak chcesz to możesz jutro"
@@ -93,7 +95,7 @@ label bilbo:
                         play music "audio/music/pole_noc.mp3"
                     jump sloneczna
                 
-                if timer > 11352 and timer <= 11377:
+                if timer > 11052 and timer <= 11377:
                     luszcz "Ojej no chciałbym ale jóż się robi puzyno to tak średnio dziś"
 
                     bilbo "To jak chcesz to możesz jutro"
@@ -1564,6 +1566,9 @@ label bilbo:
 
                 luszcz "Dobra chodźmy stąd"
 
+                $ social_links["tesla"]["known"] = True
+                $ social_links["dilbo"]["known"] = True
+
                 $ cybertruck = 0
                 $ ile_item_fabularne -= 1
 
@@ -1578,6 +1583,13 @@ label bilbo:
                 cybertruck3 "No.. dobra.."
 
                 luszcz "I git"
+
+                $ social_links["tesla"]["known"] = True
+                $ social_links["tesla"]["background_color"] = "#151515"
+                $ social_links["tesla"]["description"] = "Może i elektryk, ale przynajmniej jeździ, gdzie chcę."
+                $ social_links["dilbo"]["known"] = True
+                $ social_links["dilbo"]["background_color"] = "#151515"
+                $ social_links["dilbo"]["portrait"] = "images/social/dilbo2.png"
 
             scene bg pustelnia5 with fade
             show salmonella neutral at slightleft
@@ -1731,16 +1743,10 @@ label bilbo:
             show dilbo neutral at right
 
             bilbo "Dobra to jak już po wszystkim"
-            bilbo "Chcielibyśmy ci ostatecznie złożyć dzięki za twoja przysługę"
-            bilbo "Miałem ci coś pomóc przeciw księdzu tak?"
-
-            luszcz "Po prostu przy każdej okazji mów przeciw włączaniu Skały do Krakowa"
-
-            bilbo "Okej jestem w stanie to zrobić"
 
             if stupka >= 2:
                 $ bilbo_social_link = 1
-                bilbo "Jeszcze chciałbym dodać"
+                bilbo "To chciałbym powiedzieć, że..."
                 bilbo "Że nic kurwa nie potrafisz dbać o moje spiękne stópki i że są teraz usrane całe po tej przygodzie"
                 bilbo "Bardzo mnie to drażni i mimo mojej wdzięczności nie będę ukrywał swojego niezadowolenia. Miałeś jedno zadanie i jednego side questa i udało ci się go zawalić. Tego side questa"
 
@@ -1748,9 +1754,59 @@ label bilbo:
                 luszcz "Nic nie powiem"
 
                 bilbo "No może się tu rozstańmy"
+
+                $ social_links["bilbo"]["background_color"] = "#c01e1e"
+                $ social_links["bilbo"]["rank"] = 2
+                $ social_links["bilbo"]["show_meeting"] = False
+                $ social_links["bilbo"]["description"] = "Stópek masować mu nie będę!"
             
             else:
+                bilbo "Chcielibyśmy ci ostatecznie złożyć dzięki za twoja przysługę"
+                bilbo "Miałem ci coś pomóc przeciw księdzu tak?"
+
+                luszcz "Po prostu przy każdej okazji mów przeciw włączaniu Skały do Krakowa"
+
+                bilbo "Okej jestem w stanie to zrobić"
+
+                luszcz "(Poczułem wdzięczność za wszystko co dla niego zrobiłem od Bilbo...)"
+
+                play music "audio/music/mope.mp3"
+                scene bg interrogation_room with wipeup
+                show luszcz prison at slightright
+                show bartuch neutral at slightleft
+                bartuch "Byłem zdumiony, twoim wpływami wśród ludów środziemia."
+                bartuch "Czy jak się nazywa ten świat z Lotra..."
+                bartuch "..."
+                bartuch "Jak to się stało!?"
+
+                if kaput == 1:
+                    scene bg przystanek with Fade(1.0, 0.5, 1.0, color="#fff")
+                else:
+                    scene bg przystanek2 with Fade(1.0, 0.5, 1.0, color="#fff")
+
+                show bilbo neutral at center
+                show luszcz neutral at left
+                show dilbo neutral at right
+
+                $ renpy.pause(0.5)
+
+                $ social_links["bilbo"]["background_color"] = "#0a9120"
+                $ social_links["bilbo"]["rank"] = 2
+                $ social_links["bilbo"]["show_meeting"] = False
+                $ social_links["bilbo"]["description"] = "Nie każde złoto jasno błyszczy, nie każdy błądzi, kto wędruje."
+                
+                $ renpy.music.set_volume(0.25, delay=0.3)
+                show social_credits zorder 15 with dissolve
+                play sound "audio/sfx/tarot.mp3"
+                $ renpy.pause(14.0)
+                hide social_credits with dissolve
+                $ renpy.music.set_volume(1.0, delay=0.3)
+
+                play music "audio/music/natura.mp3"
+
+                stop sound
                 $ bilbo_social_link = 2
+                
             
             luszcz "To dobra to papatki dowidzenia widzimy się kiedyś może dobrze się robiło z wami biznes"
 

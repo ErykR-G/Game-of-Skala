@@ -17,6 +17,7 @@ label allozaur:
             menu:
                 "{b}Stypa{/b}":
                     luszcz "Ale siara nie mam nic dla niego."
+                    $ social_links["allozaur"]["known"] = True
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
                     else:
@@ -55,6 +56,10 @@ label allozaur:
 
                     luszcz "Dziękuję ci Allozaurze."
 
+                    $ social_links["allozaur"]["known"] = True
+                    $ social_links["allozaur"]["rank"] += 1
+                    $ social_links["allozaur"]["description"] = "Przyniosłem mu dinozarła do jedzenie, ale chyba zjadłby coś innego."
+
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
                     else:
@@ -62,6 +67,7 @@ label allozaur:
                     jump sloneczna
 
                 "{b}Kremówka{/b}" if kremowka == 1:
+                    $ allozaur_jedzenie += 1
                     luszcz "Wszyscy kochają kremówki."
 
                     "{i}Łuszczu zamachuje się do rzutu{/i}"
@@ -157,6 +163,10 @@ label allozaur:
                             "{i}*Kawałek ziemi po której stąpał jp2 został dodany do ekwipunku*{/i}" 
 
                             luszcz "A teraz spowrotem."
+
+                            $ social_links["allozaur"]["known"] = True
+                            $ social_links["allozaur"]["rank"] += 1
+                            $ social_links["allozaur"]["description"] = "Powinienem przynieść mu coś do jedzenia co nie odleci..."
                             
                             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                 play music "audio/music/pole.mp3"
@@ -173,6 +183,11 @@ label allozaur:
                                 easeout 0.4 xalign 1.5
 
                             luszcz "To jednak allozaur nic nie dostanie."
+
+                            $ social_links["allozaur"]["known"] = True
+                            $ social_links["allozaur"]["rank"] += 1
+                            $ social_links["allozaur"]["description"] = "Powinienem przynieść mu coś do jedzenia co nie odleci..."
+
                             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                 play music "audio/music/pole.mp3"
                             else:
@@ -188,6 +203,10 @@ label allozaur:
                     "{b}Pogłaskaj Allozaura{/b}":
                         "{i}Allozaur mruczeniem docenia głaskanie{/i}"
                         "{i}Chyba nic tutaj więcej nie zrobię...{/i}"
+
+                        $ social_links["allozaur"]["background_color"] = "#0a9120"
+                        $ social_links["allozaur"]["description"] = "Słodziak."
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             play music "audio/music/pole.mp3"
                         else:
@@ -244,6 +263,15 @@ label allozaur:
 
                         luszcz "Dziękuję ci Allozaurze."
 
+                        if allozaur_jedzenie == 1:
+                            $ social_links["allozaur"]["known"] = True
+                            $ social_links["allozaur"]["rank"] += 1
+                            $ social_links["allozaur"]["description"] = "Przyniosłem mu dinozarła do jedzenie, ale chyba zjadłby coś innego."
+                        else:
+                            $ social_links["allozaur"]["rank"] += 1
+                            $ social_links["allozaur"]["description"] = "Chyba nie ma już nic co mógłbym mu dać do jedzenia."
+                            $ social_links["allozaur"]["show_meeting"] = False
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             play music "audio/music/pole.mp3"
                         else:
@@ -251,6 +279,7 @@ label allozaur:
                         jump sloneczna
 
                     "{b}Kremówka{/b}" if kremowka == 1:
+                        $ allozaur_jedzenie += 1
                         luszcz "Wszyscy kochają kremówki."
 
                         "{i}Łuszczu zamachuje się do rzutu{/i}"
@@ -347,6 +376,15 @@ label allozaur:
                                 "{i}*Kawałek ziemi po której stąpał jp2 został dodany do ekwipunku*{/i}" 
 
                                 luszcz "A teraz spowrotem."
+
+                                if allozaur_jedzenie == 1:
+                                    $ social_links["allozaur"]["known"] = True
+                                    $ social_links["allozaur"]["rank"] += 1
+                                    $ social_links["allozaur"]["description"] = "Powinienem przynieść mu coś do jedzenia co nie odleci..."
+                                else:
+                                    $ social_links["allozaur"]["rank"] += 1
+                                    $ social_links["allozaur"]["description"] = "Chyba nie ma już nic co mógłbym mu dać do jedzenia."
+                                    $ social_links["allozaur"]["show_meeting"] = False
                                 
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     play music "audio/music/pole.mp3"
@@ -363,6 +401,16 @@ label allozaur:
                                     easeout 0.4 xalign 1.5
 
                                 luszcz "To jednak allozaur nic nie dostanie."
+
+                                if allozaur_jedzenie == 1:
+                                    $ social_links["allozaur"]["known"] = True
+                                    $ social_links["allozaur"]["rank"] += 1
+                                    $ social_links["allozaur"]["description"] = "Powinienem przynieść mu coś do jedzenia co nie odleci..."
+                                else:
+                                    $ social_links["allozaur"]["rank"] += 1
+                                    $ social_links["allozaur"]["description"] = "Chyba nie ma już nic co mógłbym mu dać do jedzenia."
+                                    $ social_links["allozaur"]["show_meeting"] = False
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     play music "audio/music/pole.mp3"
                                 else:

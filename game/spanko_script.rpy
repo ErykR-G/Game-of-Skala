@@ -451,6 +451,12 @@ label spanko:
         luszcz "Nienawidzę tego syfu, tego państwa..."
 
         $ gdzie_spisz = 0
+        
+        if mleczarz_social_link >= 6 and krowka == 0:
+            $ social_links["mleczarz"]["show_meeting"] = True
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
         $ luszcz_piguly = 0
         $ eminem_piguly = 0
@@ -587,6 +593,13 @@ label spanko2:
                         else:
                             if timer > 9840 and timer < 10440:
                                 $ timer = 10740
+
+
+    if mleczarz_social_link >= 6 and krowka == 0:
+        $ social_links["mleczarz"]["show_meeting"] = True
+        $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+        $ social_links["mleczarz"]["location"] = "Mleczarnia"
+        $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
     $ luszcz_piguly = 0
     $ eminem_piguly = 0

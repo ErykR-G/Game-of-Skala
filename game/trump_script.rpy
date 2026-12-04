@@ -122,6 +122,17 @@ label trump:
                         trump "Ewentualnie, jako smakołyki dla pracowników."
                         trump "Tu masz pieniądze."
 
+                        $ social_links["mleczarz"]["rank"] += 1
+        
+                        if krowko_limit == 1:
+                            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+                            $ social_links["mleczarz"]["show_meeting"] = False
+                        
+                        else:
+                            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+                            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+                            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
+
                         $ money += 2
                         $ mleczarz_social_link = 1
 
@@ -157,6 +168,17 @@ label trump:
                     trump "Mam nadzieję że zrobią dobrą robotę, jako klocki budowlane."
                     trump "Ewentualnie, jako smakołyki dla pracowników."
                     trump "Tu masz pieniądze."
+
+                    $ social_links["mleczarz"]["rank"] += 1
+        
+                    if krowko_limit == 1:
+                        $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+                        $ social_links["mleczarz"]["show_meeting"] = False
+                    
+                    else:
+                        $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+                        $ social_links["mleczarz"]["location"] = "Mleczarnia"
+                        $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
                     $ money += 2
                     $ mleczarz_social_link = 1
@@ -347,6 +369,17 @@ label trump:
             trump "Mam nadzieję że zrobią dobrą robotę, jako klocki budowlane."
             trump "Ewentualnie, jako smakołyki dla pracowników."
             trump "Tu masz pieniądze."
+
+            $ social_links["mleczarz"]["rank"] += 1
+        
+            if krowko_limit == 1:
+                $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+                $ social_links["mleczarz"]["show_meeting"] = False
+            
+            else:
+                $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+                $ social_links["mleczarz"]["location"] = "Mleczarnia"
+                $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
             $ money += 2
             $ mleczarz_social_link = 1

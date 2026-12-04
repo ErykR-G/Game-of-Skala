@@ -24,6 +24,11 @@ label mleczarz:
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie na granicy. Wielki mur. Chyba."
 
+                    $ social_links["mleczarz"]["known"] = True
+                    $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
+                    $ social_links["mleczarz"]["location"] = "Granica"
+                    $ social_links["mleczarz"]["time"] = "06:00 - 20:00"
+
                     $ ile_item_fabularne += 1
                     $ krowka = 1
                     $ krowko_limit = 1
@@ -55,6 +60,10 @@ label mleczarz:
                 "{b}Dostarczyć coś komuś?{/b}":
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie na Słonecznej. Różowy dom."
+
+                    $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
+                    $ social_links["mleczarz"]["location"] = "Różowy Dom"
+                    $ social_links["mleczarz"]["time"] = "09:00 - 19:00"
 
                     $ ile_item_fabularne += 1
                     $ krowka = 1
@@ -101,6 +110,10 @@ label mleczarz:
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie na Bohaterów Września. Czerwony dom."
 
+                    $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
+                    $ social_links["mleczarz"]["location"] = "Czerwony Dom"
+                    $ social_links["mleczarz"]["time"] = "09:00 - 19:00"
+
                     $ ile_item_fabularne += 1
                     $ krowka = 1
                     $ krowko_limit = 1
@@ -132,6 +145,10 @@ label mleczarz:
                 "{b}Dostarczyć coś komuś?{/b}":
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie koło Parkingu. Stomatolog."
+
+                    $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
+                    $ social_links["mleczarz"]["location"] = "Stomatolog"
+                    $ social_links["mleczarz"]["time"] = "12:00 - 19:00"
 
                     $ ile_item_fabularne += 1
                     $ krowka = 1
@@ -165,6 +182,10 @@ label mleczarz:
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie koło Parkingu. Przyjdź nocą."
 
+                    $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
+                    $ social_links["mleczarz"]["location"] = "Parking"
+                    $ social_links["mleczarz"]["time"] = "20:01 - 05:59"
+
                     $ ile_item_fabularne += 1
                     $ krowka = 1
                     $ krowko_limit = 1
@@ -197,6 +218,10 @@ label mleczarz:
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie koło podstawówki."
 
+                    $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
+                    $ social_links["mleczarz"]["location"] = "Szkoła"
+                    $ social_links["mleczarz"]["time"] = "08:00 - 15:00"
+
                     $ ile_item_fabularne += 1
                     $ krowka = 1
                     $ krowko_limit = 1
@@ -228,6 +253,40 @@ label mleczarz:
             mleczarz "Teraz ja mogę dostarczyć siebie."
             mleczarz "Na emeryturę."
             mleczarz "Dziękuję."
+
+            luszcz "(Poczułem ogrom wdzięczności jakim obdarzył mnie mleczarz...)"
+
+            play music "audio/music/mope.mp3"
+            scene bg interrogation_room with wipeup
+            show luszcz prison at slightright
+            show bartuch neutral at slightleft
+            bartuch "Mniam, mniam, mniam"
+            bartuch "mniam, mniam, mniam, mniam, mniam, mniam"
+            bartuch "Pychota!"
+            bartuch "Nie mogę się doczekać, aż przerobię mleczarnie na wierzowiec..."
+
+            scene bg mleczarnia with Fade(1.0, 0.5, 1.0, color="#fff")
+            show luszcz neutral at left
+            show mleczarz at slightright
+
+            $ renpy.pause(0.5)
+
+            $ social_links["mleczarz"]["rank"] = 7
+            $ social_links["mleczarz"]["background_color"] = "#0a9120"
+            $ social_links["mleczarz"]["show_meeting"] = False
+            $ social_links["mleczarz"]["description"] = "Nic nie łączy, tak jak krówki."
+            
+            $ renpy.music.set_volume(0.25, delay=0.3)
+            show social_credits zorder 15 with dissolve
+            play sound "audio/sfx/tarot.mp3"
+            $ renpy.pause(14.0)
+            hide social_credits with dissolve
+            $ renpy.music.set_volume(1.0, delay=0.3)
+
+            play music "audio/music/mleczarnia.mp3"
+
+            stop sound
+            
             mleczarz "Żegnaj."
 
             hide mleczarz
@@ -255,6 +314,17 @@ label mleczarz:
         trump "Mam nadzieję że zrobią dobrą robotę, jako klocki budowlane."
         trump "Ewentualnie, jako smakołyki dla pracowników."
         trump "Tu masz pieniądze."
+
+        $ social_links["mleczarz"]["rank"] += 1
+
+        if krowko_limit == 1:
+            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+            $ social_links["mleczarz"]["show_meeting"] = False
+        
+        else:
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
         $ money += 2
         $ mleczarz_social_link = 1
@@ -293,6 +363,17 @@ label mleczarz:
         $ money += 2
         $ mleczarz_social_link = 2
 
+        $ social_links["mleczarz"]["rank"] += 1
+
+        if krowko_limit == 1:
+            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+            $ social_links["mleczarz"]["show_meeting"] = False
+        
+        else:
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
+
         "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
         musial "Miłego dnia!"
@@ -321,6 +402,17 @@ label mleczarz4:
 
         tata "Jestem z ciebie taki dumny synu. Masz pieniążka kup sobie lody."
 
+        $ social_links["mleczarz"]["rank"] += 1
+        
+        if krowko_limit == 1:
+            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+            $ social_links["mleczarz"]["show_meeting"] = False
+        
+        else:
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
+
         $ money += 3
         $ mleczarz_social_link = 4
 
@@ -346,6 +438,17 @@ label mleczarz5:
         nikt ":"
         luszcz ">>>"
         nikt "$"
+
+        $ social_links["mleczarz"]["rank"] += 1
+        
+        if krowko_limit == 1:
+            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+            $ social_links["mleczarz"]["show_meeting"] = False
+        
+        else:
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
         $ money += 2
         $ mleczarz_social_link = 5
@@ -379,6 +482,17 @@ label mleczarz6:
 
         obi "Nie twój interes"
         obi "Oto pieniądze"
+
+        $ social_links["mleczarz"]["rank"] += 1
+        
+        if krowko_limit == 1:
+            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+            $ social_links["mleczarz"]["show_meeting"] = False
+        
+        else:
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
 
         $ money += 2
         $ mleczarz_social_link = 6

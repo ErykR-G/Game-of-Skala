@@ -333,6 +333,29 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
+    "mleczarz": {
+
+        "name": "Mleczarz",
+        "title": "Mleczarz",
+        "portrait": "images/social/mleczarz.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 0,
+
+        "max_rank": 7,
+
+        "description": "Mam dostarczyć krówkę...",
+
+        "show_meeting": True,
+
+        "location": "Granica",
+        "time": "06:00 - 20:00"
+    },
+
+
     "trump": {
 
         "name": "Donald Trump",
@@ -375,6 +398,94 @@ default social_links = {
 
         "location": "Dom",
         "time": "06:00 - 19:45"
+    },
+
+    "allozaur": {
+
+        "name": "Allozaur",
+        "title": "Dinozaur",
+        "portrait": "images/social/allozaur.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 0,
+
+        "max_rank": 2,
+
+        "description": "Czeka, aż ktoś przyniesie mu coś do jedzenia...",
+
+        "show_meeting": True,
+
+        "location": "Plac Budowy",
+        "time": "06:00 - 18:00"
+    },
+
+    "bilbo": {
+
+        "name": "Bilbo",
+        "title": "Hobbit",
+        "portrait": "images/social/bilbo.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "Poprosił mnie bym wybrał się z nim na wycieczkę do czego potrzebujemy samochodu...",
+
+        "show_meeting": True,
+
+        "location": "Zielony Przystanek",
+        "time": "06:00 - 16:30"
+    },
+
+    "tesla": {
+
+        "name": "Tesla",
+        "title": "Meleks",
+        "portrait": "images/social/tesla.png",
+        
+        "background_color": "#770808",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Gdyby nie była meleksem to bym może i zapłakał.",
+
+        "show_meeting": False,
+
+        "location": "Plac Budowy",
+        "time": "06:00 - 18:00"
+    },
+
+    "dilbo": {
+
+        "name": "Dilbo",
+        "title": "Hobbit",
+        "portrait": "images/social/dilbo.png",
+        
+        "background_color": "#c01e1e",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Nie powiem bo się kurwa nie rymuje",
+
+        "show_meeting": False,
+
+        "location": "Zielony Przystanek",
+        "time": "06:00 - 16:30"
     },
 
 }

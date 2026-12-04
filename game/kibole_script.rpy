@@ -25,6 +25,17 @@ label kibole:
         krystian "Jezus wreszcie kocham to gówno"
         krystian "Dziękujemy bardzo oto zapłata"
 
+        $ social_links["mleczarz"]["rank"] += 1
+        
+        if krowko_limit == 1:
+            $ social_links["mleczarz"]["description"] = "Dostarczyłem dzisiejszą krówkę do klienta..."
+            $ social_links["mleczarz"]["show_meeting"] = False
+        
+        else:
+            $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
+            $ social_links["mleczarz"]["location"] = "Mleczarnia"
+            $ social_links["mleczarz"]["time"] = "08:00 - 18:00"
+
         $ mleczarz_social_link = 3
         $ money += 2
         "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
