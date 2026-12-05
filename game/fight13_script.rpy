@@ -78,7 +78,7 @@ label fight131_stats:
 
 label fight131:
     label wybor_fight131:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ zombie3_hp = 20
             $ zombie3_min_attack = 1
             $ zombie3_max_attack = 4
@@ -90,7 +90,7 @@ label fight131:
             $ newspaper_zombie1_max_attack = 6
             
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ zombie3_hp = 25
                 $ zombie3_min_attack = 1
                 $ zombie3_max_attack = 4
@@ -101,7 +101,7 @@ label fight131:
                 $ newspaper_zombie1_min_attack = 1
                 $ newspaper_zombie1_max_attack = 6
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ zombie3_hp = 30
                     $ zombie3_min_attack = 2
                     $ zombie3_max_attack = 5
@@ -113,7 +113,7 @@ label fight131:
                     $ newspaper_zombie1_max_attack = 7
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ zombie3_hp = 35
                         $ zombie3_min_attack = 3
                         $ zombie3_max_attack = 6

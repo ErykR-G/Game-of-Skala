@@ -142,6 +142,32 @@ label eq:
     show eq zorder 100 at center
     $ eq_on = 1
     menu:
+        "{b}Łuszcz ([luszczlvl + 1] LVL){/b}" if liczba_sojusznikow == 1:
+            jump eq
+        "{b}Sojusznicy{/b}" if liczba_sojusznikow > 1:
+            label sojusznicy:
+                menu:
+                    "{b}Łuszcz ([luszczlvl + 1] LVL){/b}" if luszcz_sojusznik == 1:
+                        jump sojusznicy
+
+                    "{b}Shadow ([eminemlvl + 1] LVL){/b}" if eminem_sojusznik == 1:
+                        jump sojusznicy
+                    
+                    "{b}Jerzy Urban ([urbanlvl + 1] LVL){/b}" if urban_sojusznik == 1:
+                        jump sojusznicy
+                    
+                    "{b}Żyd ([zydlvl + 1] LVL){/b}" if zyd_sojusznik == 1:
+                        jump sojusznicy
+                    
+                    "{b}Kazuma ([kazumalvl + 1] LVL){/b}" if kazuma_sojusznik == 1:
+                        jump sojusznicy
+                    
+                    "{b}Naofumi ([tarczowniklvl + 1] LVL){/b}" if tarczownik_sojusznik == 1:
+                        jump sojusznicy
+
+                    "{b}Powrót{/b}":
+                        jump eq 
+
         "{b}Broń{/b}":
             label bron:
                 menu:

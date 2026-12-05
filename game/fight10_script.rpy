@@ -75,7 +75,7 @@ label fight101_stats:
 
 label fight101:
     label wybor_fight101:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ zombie1_hp = 20
             $ zombie1_min_attack = 1
             $ zombie1_max_attack = 4
@@ -86,7 +86,7 @@ label fight101:
             $ all_star_zombie1_min_attack = 2
             $ all_star_zombie1_max_attack = 5
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ zombie1_hp = 25
                 $ zombie1_min_attack = 1
                 $ zombie1_max_attack = 4
@@ -97,7 +97,7 @@ label fight101:
                 $ all_star_zombie1_min_attack = 2
                 $ all_star_zombie1_max_attack = 5
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ zombie1_hp = 30
                     $ zombie1_min_attack = 2
                     $ zombie1_max_attack = 5
@@ -109,7 +109,7 @@ label fight101:
                     $ all_star_zombie1_max_attack = 6
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ zombie1_hp = 35
                         $ zombie1_min_attack = 3
                         $ zombie1_max_attack = 6

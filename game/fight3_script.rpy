@@ -75,7 +75,7 @@ label fight31_stats:
 
 label fight31:
     label wybor_fight31:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ yippee1_hp = 50
             $ yippee1_min_attack = 4
             $ yippee1_max_attack = 7
@@ -84,7 +84,7 @@ label fight31:
             $ yippee2_max_attack = 7
                 
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ yippee1_hp = 55
                 $ yippee1_min_attack = 5
                 $ yippee1_max_attack = 7
@@ -93,7 +93,7 @@ label fight31:
                 $ yippee2_max_attack = 7
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ yippee1_hp = 65
                     $ yippee1_min_attack = 6
                     $ yippee1_max_attack = 8
@@ -102,7 +102,7 @@ label fight31:
                     $ yippee2_max_attack = 8
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ yippee1_hp = 75
                         $ yippee1_min_attack = 7
                         $ yippee1_max_attack = 9

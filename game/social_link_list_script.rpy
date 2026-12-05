@@ -3,6 +3,50 @@
 
 
 default social_links = {
+    "mleczarz": {
+
+        "name": "Mleczarz",
+        "title": "Mleczarz",
+        "portrait": "images/social/mleczarz.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 0,
+
+        "max_rank": 7,
+
+        "description": "Mam dostarczyć krówkę...",
+
+        "show_meeting": True,
+
+        "location": "Granica",
+        "time": "06:00 - 20:00"
+    },
+
+    "gotka": {
+
+        "name": "Gotka",
+        "title": "Aptekarka",
+        "portrait": "images/social/gotka.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 5,
+
+        "description": "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać...",
+
+        "show_meeting": True,
+
+        "location": "Apteka",
+        "time": "08:00 - 20:00"
+    },
+
     "eminem": {
 
         "name": "Cid/Shadow/Jan Kowalski",
@@ -23,94 +67,6 @@ default social_links = {
 
         "location": "Cmentarz Żydowski",
         "time": "06:00 - 20:00"
-    },
-
-    "burmistrz": {
-
-        "name": "Burmistrz",
-        "title": "Strażnik Republiki",
-        "portrait": "images/social/burmistrz.png",
-        
-        "background_color": "#151515",
-
-        "known": False,
-
-        "rank": 1,
-
-        "max_rank": 2,
-
-        "description": "”Poprosił” mnie o pomoc przy rozmieszczeniu ochotniczej straży pożarnej. Choć słowo ”poprosił” raczej nie oddaje faktycznego stanu rzeczy...",
-
-        "show_meeting": True,
-
-        "location": "Plac Budowy",
-        "time": "06:00 - 18:00"
-    },
-
-    "nemeczek": {
-
-        "name": "Nemeczek",
-        "title": "Dówódca sił Republiki",
-        "portrait": "images/social/nemeczek.png",
-        
-        "background_color": "#770808",
-
-        "known": False,
-
-        "rank": 1,
-
-        "max_rank": 1,
-
-        "description": "Pewnie umarł na jakąś chorobę na którą w XXI wieku można się zastrzepić, ale jego matka jest antyszczepionkowcem.",
-
-        "show_meeting": False,
-
-        "location": "Plac Budowy",
-        "time": "06:00 - 18:00"
-    },
-
-    "tarczownik": {
-
-        "name": "Naofumi",
-        "title": "Tarczownik",
-        "portrait": "images/social/tarczownik.png",
-        
-        "background_color": "#151515",
-
-        "known": False,
-
-        "rank": 1,
-
-        "max_rank": 2,
-
-        "description": "Obiecałem mu pomóc w poszukiwaniu tego jego psa czy innego szopa...",
-
-        "show_meeting": True,
-
-        "location": "Portal",
-        "time": "06:00 - 20:00"
-    },
-
-    "urban": {
-
-        "name": "Jerzy Urban",
-        "title": "Komóh",
-        "portrait": "images/social/urban.png",
-        
-        "background_color": "#151515",
-
-        "known": False,
-
-        "rank": 1,
-
-        "max_rank": 2,
-
-        "description": "Obiecał mi pomóc w walce z natankiem, i by tego dokonać muszę pomóc mu zebrać kolegów...",
-
-        "show_meeting": True,
-
-        "location": "Jezioro",
-        "time": "09:00 - 18:00"
     },
 
     "kazuma": {
@@ -157,6 +113,50 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
+    "urban": {
+
+        "name": "Jerzy Urban",
+        "title": "Komóh",
+        "portrait": "images/social/urban.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "Obiecał mi pomóc w walce z natankiem, i by tego dokonać muszę pomóc mu zebrać kolegów...",
+
+        "show_meeting": True,
+
+        "location": "Jezioro",
+        "time": "09:00 - 18:00"
+    },
+    
+    "tarczownik": {
+
+        "name": "Naofumi",
+        "title": "Tarczownik",
+        "portrait": "images/social/tarczownik.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "Obiecałem mu pomóc w poszukiwaniu tego jego psa czy innego szopa...",
+
+        "show_meeting": True,
+
+        "location": "Portal",
+        "time": "06:00 - 20:00"
+    },
+
     "yusuke": {
 
         "name": "Yusuke",
@@ -177,28 +177,6 @@ default social_links = {
 
         "location": "Dom",
         "time": "06:00 - 20:00"
-    },
-
-    "grzes": {
-
-        "name": "Grześ",
-        "title": "Kapuś",
-        "portrait": "images/social/grzes.png",
-        
-        "background_color": "#c01e1e",
-
-        "known": False,
-
-        "rank": 1,
-
-        "max_rank": 1,
-
-        "description": "Skurwiel, Kapuś, Sześcdziesiona, Zdrajca, Zdrajca, Zdrajca!!!",
-
-        "show_meeting": False,
-
-        "location": "Jezioro",
-        "time": "09:00 - 18:00"
     },
 
     "toxic": {
@@ -223,6 +201,28 @@ default social_links = {
         "time": "20:00 - 24:00"
     },
 
+    "kosc": {
+
+        "name": "Kościelny",
+        "title": "Sługa Boży",
+        "portrait": "images/social/kosc.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 5,
+
+        "description": "Zaprosił mnie na jego lekcję historii...",
+
+        "show_meeting": True,
+
+        "location": "Szkoła",
+        "time": "08:00 - 15:00"
+    },
+
     "tasma": {
 
         "name": "Tasma",
@@ -243,6 +243,72 @@ default social_links = {
 
         "location": "Klub Seniora GROTA",
         "time": "16:00 - 22:00"
+    },
+
+    "burmistrz": {
+
+        "name": "Burmistrz",
+        "title": "Strażnik Republiki",
+        "portrait": "images/social/burmistrz.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 2,
+
+        "description": "”Poprosił” mnie o pomoc przy rozmieszczeniu ochotniczej straży pożarnej. Choć słowo ”poprosił” raczej nie oddaje faktycznego stanu rzeczy...",
+
+        "show_meeting": True,
+
+        "location": "Plac Budowy",
+        "time": "06:00 - 18:00"
+    },
+
+    "babcia": {
+
+        "name": "Babcia",
+        "title": "Szwaczka",
+        "portrait": "images/social/babcia.png",
+        
+        "background_color": "#0a9120",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 3,
+
+        "description": "Obiecała mi uszyć szalik jeśli przyniosę jej materiał...",
+
+        "show_meeting": True,
+
+        "location": "Dom",
+        "time": "06:00 - 19:45"
+    },
+
+    "allozaur": {
+
+        "name": "Allozaur",
+        "title": "Dinozaur",
+        "portrait": "images/social/allozaur.png",
+        
+        "background_color": "#151515",
+
+        "known": False,
+
+        "rank": 0,
+
+        "max_rank": 2,
+
+        "description": "Czeka, aż ktoś przyniesie mu coś do jedzenia...",
+
+        "show_meeting": True,
+
+        "location": "Plac Budowy",
+        "time": "06:00 - 18:00"
     },
 
     "krystian": {
@@ -314,7 +380,7 @@ default social_links = {
     "duda": {
 
         "name": "Duda",
-        "title": "Judeorealista",
+        "title": "Prezydent",
         "portrait": "images/social/duda.png",
         
         "background_color": "#0a9120",
@@ -331,50 +397,6 @@ default social_links = {
 
         "location": "Cmentarz Żydowski",
         "time": "06:00 - 20:00"
-    },
-
-    "mleczarz": {
-
-        "name": "Mleczarz",
-        "title": "Mleczarz",
-        "portrait": "images/social/mleczarz.png",
-        
-        "background_color": "#151515",
-
-        "known": False,
-
-        "rank": 0,
-
-        "max_rank": 7,
-
-        "description": "Mam dostarczyć krówkę...",
-
-        "show_meeting": True,
-
-        "location": "Granica",
-        "time": "06:00 - 20:00"
-    },
-
-    "kosc": {
-
-        "name": "Kościelny",
-        "title": "Sługa Boży",
-        "portrait": "images/social/kosc.png",
-        
-        "background_color": "#151515",
-
-        "known": False,
-
-        "rank": 1,
-
-        "max_rank": 5,
-
-        "description": "Zaprosił mnie na jego lekcję historii...",
-
-        "show_meeting": True,
-
-        "location": "Szkoła",
-        "time": "08:00 - 15:00"
     },
 
     "trump": {
@@ -399,48 +421,26 @@ default social_links = {
         "time": "06:00 - 20:00"
     },
 
-    "babcia": {
+    "grzes": {
 
-        "name": "Babcia",
-        "title": "Szwaczka",
-        "portrait": "images/social/babcia.png",
+        "name": "Grześ",
+        "title": "Kapuś",
+        "portrait": "images/social/grzes.png",
         
-        "background_color": "#0a9120",
+        "background_color": "#c01e1e",
 
         "known": False,
 
         "rank": 1,
 
-        "max_rank": 3,
+        "max_rank": 1,
 
-        "description": "Obiecała mi uszyć szalik jeśli przyniosę jej materiał...",
+        "description": "Skurwiel, Kapuś, Sześcdziesiona, Zdrajca, Zdrajca, Zdrajca!!!",
 
-        "show_meeting": True,
+        "show_meeting": False,
 
-        "location": "Dom",
-        "time": "06:00 - 19:45"
-    },
-
-    "allozaur": {
-
-        "name": "Allozaur",
-        "title": "Dinozaur",
-        "portrait": "images/social/allozaur.png",
-        
-        "background_color": "#151515",
-
-        "known": False,
-
-        "rank": 0,
-
-        "max_rank": 2,
-
-        "description": "Czeka, aż ktoś przyniesie mu coś do jedzenia...",
-
-        "show_meeting": True,
-
-        "location": "Plac Budowy",
-        "time": "06:00 - 18:00"
+        "location": "Jezioro",
+        "time": "09:00 - 18:00"
     },
 
     "bilbo": {
@@ -507,6 +507,28 @@ default social_links = {
 
         "location": "Zielony Przystanek",
         "time": "06:00 - 16:30"
+    },
+
+    "nemeczek": {
+
+        "name": "Nemeczek",
+        "title": "Dówódca sił Republiki",
+        "portrait": "images/social/nemeczek.png",
+        
+        "background_color": "#770808",
+
+        "known": False,
+
+        "rank": 1,
+
+        "max_rank": 1,
+
+        "description": "Pewnie umarł na jakąś chorobę na którą w XXI wieku można się zastrzepić, ale jego matka jest antyszczepionkowcem.",
+
+        "show_meeting": False,
+
+        "location": "Plac Budowy",
+        "time": "06:00 - 18:00"
     },
 
 }

@@ -87,7 +87,7 @@ label fight141_stats:
 
 label fight141:
     label wybor_fight141:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ all_star_zombie3_hp = 35
             $ all_star_zombie3_min_attack = 2
             $ all_star_zombie3_max_attack = 5
@@ -99,7 +99,7 @@ label fight141:
             $ engineer1_max_attack = 4
             
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ all_star_zombie3_hp = 40
                 $ all_star_zombie3_min_attack = 2
                 $ all_star_zombie3_max_attack = 5
@@ -110,7 +110,7 @@ label fight141:
                 $ engineer1_min_attack = 3 
                 $ engineer1_max_attack = 5
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ all_star_zombie3_hp = 45
                     $ all_star_zombie3_min_attack = 3
                     $ all_star_zombie3_max_attack = 6
@@ -122,7 +122,7 @@ label fight141:
                     $ engineer1_max_attack = 6
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ all_star_zombie3_hp = 50
                         $ all_star_zombie3_min_attack = 4
                         $ all_star_zombie3_max_attack = 7
@@ -22837,22 +22837,22 @@ label fight141:
             $ engineer1_turret = 1 
             $ engineer1_tuba = 5
             play sound "audio/sfx/mam_turreta.mp3"
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
                 $ engineer1_max_attack_now = 3
                 $ engineer1_min_attack_now = 0
                         
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                     $ engineer1_min_attack_now = 1
                     $ engineer1_max_attack_now = 4
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                         $ engineer1_min_attack_now = 2
                         $ engineer1_max_attack_now = 4
 
                     else:
-                        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                             $ engineer1_min_attack_now = 3
                             $ engineer1_max_attack_now = 5
 

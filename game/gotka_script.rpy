@@ -228,6 +228,17 @@ label gotka:
                     luszcz "Ona mnie naprawi"
                 luszcz "Muszę ogarnąć sobie jak najwięcej powodów żeby spędzać z nią czas!!!"
                 luszcz "Nie będzie mogła się oprzeć mojej nieustępliwości i hot wilkołak osobowości."
+                $ social_links["gotka"]["known"] = True
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
                 jump parking
             
@@ -338,6 +349,32 @@ label gotka:
 
                                 gotka "Ah… wreszcie mam na kim wykorzystać mojego 5m potwora.."
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#f037d7"
+                                $ social_links["gotka"]["name"] = "Takemi"
+                                $ social_links["gotka"]["title"] = "Gotka"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     scene bg klinika3 with fade
                                 else:
@@ -376,6 +413,30 @@ label gotka:
 
                                 gotka "(Ah.. gdyby tylko wiedział że 5m potwór o którym marzy stał tuż przed nim…)"
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#c01e1e"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     play music "audio/music/pole.mp3"
                                 else:
@@ -393,6 +454,29 @@ label gotka:
 
                         luszcz "Miłego"
 
+                        $ social_links["gotka"]["rank"] += 1
+                        if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                            if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                            else:
+                                if kazuma_strzal <= 2 and ailbib == 1:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                        if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                            $ social_links["gotka"]["show_meeting"] = False
+                            if gotka_social_link > 10 or gotka_social_link < 10:
+                                if gotka_szpont == 1:
+                                    $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                else:
+                                    if gotka_social_link < 3:
+                                        $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             scene bg klinika3 with fade
                         else:
@@ -407,6 +491,30 @@ label gotka:
                         luszcz "farewell.."
 
                         jump parking
+
+
+            $ social_links["gotka"]["rank"] += 1
+            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                else:
+                    if kazuma_strzal <= 2 and ailbib == 1:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+            else:
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                $ social_links["gotka"]["show_meeting"] = False
+                if gotka_social_link > 10 or gotka_social_link < 10:
+                    if gotka_szpont == 1:
+                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                    else:
+                        if gotka_social_link < 3:
+                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
 
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"
@@ -511,6 +619,17 @@ label gotka:
                     luszcz "Ona mnie naprawi"
                 luszcz "Muszę ogarnąć sobie jak najwięcej powodów żeby spędzać z nią czas!!!"
                 luszcz "Nie będzie mogła się oprzeć mojej nieustępliwości i hot wilkołak osobowości."
+                $ social_links["gotka"]["known"] = True
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
                 jump parking
             
@@ -621,6 +740,32 @@ label gotka:
 
                                 gotka "Ah… wreszcie mam na kim wykorzystać mojego 5m potwora.."
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#f037d7"
+                                $ social_links["gotka"]["name"] = "Takemi"
+                                $ social_links["gotka"]["title"] = "Gotka"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     scene bg klinika3 with fade
                                 else:
@@ -659,6 +804,30 @@ label gotka:
 
                                 gotka "(Ah.. gdyby tylko wiedział że 5m potwór o którym marzy stał tuż przed nim…)"
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#c01e1e"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     play music "audio/music/pole.mp3"
                                 else:
@@ -675,6 +844,29 @@ label gotka:
 
                         luszcz "Miłego"
 
+                        $ social_links["gotka"]["rank"] += 1
+                        if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                            if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                            else:
+                                if kazuma_strzal <= 2 and ailbib == 1:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                        if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                            $ social_links["gotka"]["show_meeting"] = False
+                            if gotka_social_link > 10 or gotka_social_link < 10:
+                                if gotka_szpont == 1:
+                                    $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                else:
+                                    if gotka_social_link < 3:
+                                        $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             scene bg klinika3 with fade
                         else:
@@ -690,6 +882,29 @@ label gotka:
 
                         jump parking
             
+            $ social_links["gotka"]["rank"] += 1
+            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                else:
+                    if kazuma_strzal <= 2 and ailbib == 1:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+            else:
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                $ social_links["gotka"]["show_meeting"] = False
+                if gotka_social_link > 10 or gotka_social_link < 10:
+                    if gotka_szpont == 1:
+                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                    else:
+                        if gotka_social_link < 3:
+                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"
             else:
@@ -767,6 +982,17 @@ label gotka:
                     luszcz "Ona mnie naprawi"
                 luszcz "Muszę ogarnąć sobie jak najwięcej powodów żeby spędzać z nią czas!!!"
                 luszcz "Nie będzie mogła się oprzeć mojej nieustępliwości i hot wilkołak osobowości."
+                $ social_links["gotka"]["known"] = True
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
                 jump parking
             
@@ -877,6 +1103,32 @@ label gotka:
 
                                 gotka "Ah… wreszcie mam na kim wykorzystać mojego 5m potwora.."
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#f037d7"
+                                $ social_links["gotka"]["name"] = "Takemi"
+                                $ social_links["gotka"]["title"] = "Gotka"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     scene bg klinika3 with fade
                                 else:
@@ -915,6 +1167,30 @@ label gotka:
 
                                 gotka "(Ah.. gdyby tylko wiedział że 5m potwór o którym marzy stał tuż przed nim…)"
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#c01e1e"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     play music "audio/music/pole.mp3"
                                 else:
@@ -932,6 +1208,29 @@ label gotka:
 
                         luszcz "Miłego"
 
+                        $ social_links["gotka"]["rank"] += 1
+                        if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                            if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                            else:
+                                if kazuma_strzal <= 2 and ailbib == 1:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                        if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                            $ social_links["gotka"]["show_meeting"] = False
+                            if gotka_social_link > 10 or gotka_social_link < 10:
+                                if gotka_szpont == 1:
+                                    $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                else:
+                                    if gotka_social_link < 3:
+                                        $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             scene bg klinika3 with fade
                         else:
@@ -947,6 +1246,29 @@ label gotka:
 
                         jump parking
             
+            $ social_links["gotka"]["rank"] += 1
+            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                else:
+                    if kazuma_strzal <= 2 and ailbib == 1:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+            else:
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                $ social_links["gotka"]["show_meeting"] = False
+                if gotka_social_link > 10 or gotka_social_link < 10:
+                    if gotka_szpont == 1:
+                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                    else:
+                        if gotka_social_link < 3:
+                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"
             else:
@@ -1143,6 +1465,17 @@ label gotka:
                         luszcz "Ona mnie naprawi"
                     luszcz "Muszę ogarnąć sobie jak najwięcej powodów żeby spędzać z nią czas!!!"
                     luszcz "Nie będzie mogła się oprzeć mojej nieustępliwości i hot wilkołak osobowości."
+                    $ social_links["gotka"]["known"] = True
+                    if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                        if kazuma_strzal == 0 and kazuma_social_link < 100:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            if kazuma_strzal <= 2 and ailbib == 1:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
                     jump parking
 
@@ -1253,6 +1586,32 @@ label gotka:
 
                                     gotka "Ah… wreszcie mam na kim wykorzystać mojego 5m potwora.."
 
+                                    $ social_links["gotka"]["rank"] += 1
+                                    $ social_links["gotka"]["background_color"] = "#f037d7"
+                                    $ social_links["gotka"]["name"] = "Takemi"
+                                    $ social_links["gotka"]["title"] = "Gotka"
+                                    if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                        if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            if kazuma_strzal <= 2 and ailbib == 1:
+                                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                        $ social_links["gotka"]["show_meeting"] = False
+                                        if gotka_social_link > 10 or gotka_social_link < 10:
+                                            if gotka_szpont == 1:
+                                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                            else:
+                                                if gotka_social_link < 3:
+                                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                                else:
+                                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                         scene bg klinika3 with fade
                                     else:
@@ -1291,6 +1650,30 @@ label gotka:
 
                                     gotka "(Ah.. gdyby tylko wiedział że 5m potwór o którym marzy stał tuż przed nim…)"
 
+                                    $ social_links["gotka"]["rank"] += 1
+                                    $ social_links["gotka"]["background_color"] = "#c01e1e"
+                                    if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                        if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            if kazuma_strzal <= 2 and ailbib == 1:
+                                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                        $ social_links["gotka"]["show_meeting"] = False
+                                        if gotka_social_link > 10 or gotka_social_link < 10:
+                                            if gotka_szpont == 1:
+                                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                            else:
+                                                if gotka_social_link < 3:
+                                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                                else:
+                                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                         play music "audio/music/pole.mp3"
                                     else:
@@ -1308,6 +1691,29 @@ label gotka:
 
                             luszcz "Miłego"
 
+                            $ social_links["gotka"]["rank"] += 1
+                            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                else:
+                                    if kazuma_strzal <= 2 and ailbib == 1:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                $ social_links["gotka"]["show_meeting"] = False
+                                if gotka_social_link > 10 or gotka_social_link < 10:
+                                    if gotka_szpont == 1:
+                                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                    else:
+                                        if gotka_social_link < 3:
+                                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                 scene bg klinika3 with fade
                             else:
@@ -1323,6 +1729,29 @@ label gotka:
 
                             jump parking
                 
+                $ social_links["gotka"]["rank"] += 1
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                    $ social_links["gotka"]["show_meeting"] = False
+                    if gotka_social_link > 10 or gotka_social_link < 10:
+                        if gotka_szpont == 1:
+                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                        else:
+                            if gotka_social_link < 3:
+                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
                 else:
@@ -1381,8 +1810,31 @@ label gotka:
                     luszcz "Ona mnie naprawi"
                     luszcz "Muszę ogarnąć sobie jak najwięcej powodów żeby spędzać z nią czas!!!"
                     luszcz "Nie będzie mogła się oprzeć mojej nieustępliwości i hot wilkołak osobowości."
+                    $ social_links["gotka"]["known"] = True
+                    if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                        if kazuma_strzal == 0 and kazuma_social_link < 100:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            if kazuma_strzal <= 2 and ailbib == 1:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    $ social_links["gotka"]["rank"] = 0
 
                     jump parking
+
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
@@ -1441,6 +1893,29 @@ label gotka:
                 gotka "Dowidzenia"
 
                 luszcz "Dowidzenia"
+
+                $ social_links["gotka"]["max_rank"] -= 1
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                    $ social_links["gotka"]["show_meeting"] = False
+                    if gotka_social_link > 10 or gotka_social_link < 10:
+                        if gotka_szpont == 1:
+                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                        else:
+                            if gotka_social_link < 3:
+                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
 
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
@@ -1683,6 +2158,32 @@ label gotka:
 
                                     gotka "Ah… wreszcie mam na kim wykorzystać mojego 5m potwora.."
 
+                                    $ social_links["gotka"]["rank"] += 1
+                                    $ social_links["gotka"]["background_color"] = "#f037d7"
+                                    $ social_links["gotka"]["name"] = "Takemi"
+                                    $ social_links["gotka"]["title"] = "Gotka"
+                                    if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                        if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            if kazuma_strzal <= 2 and ailbib == 1:
+                                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                        $ social_links["gotka"]["show_meeting"] = False
+                                        if gotka_social_link > 10 or gotka_social_link < 10:
+                                            if gotka_szpont == 1:
+                                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                            else:
+                                                if gotka_social_link < 3:
+                                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                                else:
+                                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                         scene bg klinika3 with fade
                                     else:
@@ -1721,6 +2222,30 @@ label gotka:
 
                                     gotka "(Ah.. gdyby tylko wiedział że 5m potwór o którym marzy stał tuż przed nim…)"
 
+                                    $ social_links["gotka"]["rank"] += 1
+                                    $ social_links["gotka"]["background_color"] = "#c01e1e"
+                                    if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                        if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            if kazuma_strzal <= 2 and ailbib == 1:
+                                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                        $ social_links["gotka"]["show_meeting"] = False
+                                        if gotka_social_link > 10 or gotka_social_link < 10:
+                                            if gotka_szpont == 1:
+                                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                            else:
+                                                if gotka_social_link < 3:
+                                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                                else:
+                                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                         play music "audio/music/pole.mp3"
                                     else:
@@ -1738,6 +2263,29 @@ label gotka:
 
                             luszcz "Miłego"
 
+                            $ social_links["gotka"]["rank"] += 1
+                            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                else:
+                                    if kazuma_strzal <= 2 and ailbib == 1:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                $ social_links["gotka"]["show_meeting"] = False
+                                if gotka_social_link > 10 or gotka_social_link < 10:
+                                    if gotka_szpont == 1:
+                                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                    else:
+                                        if gotka_social_link < 3:
+                                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                 scene bg klinika3 with fade
                             else:
@@ -1753,6 +2301,29 @@ label gotka:
 
                             jump parking
                 
+                $ social_links["gotka"]["rank"] += 1
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                    $ social_links["gotka"]["show_meeting"] = False
+                    if gotka_social_link > 10 or gotka_social_link < 10:
+                        if gotka_szpont == 1:
+                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                        else:
+                            if gotka_social_link < 3:
+                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
                 else:
@@ -1898,6 +2469,17 @@ label gotka:
                     luszcz "Ona mnie naprawi"
                 luszcz "Muszę ogarnąć sobie jak najwięcej powodów żeby spędzać z nią czas!!!"
                 luszcz "Nie będzie mogła się oprzeć mojej nieustępliwości i hot wilkołak osobowości."
+                $ social_links["gotka"]["known"] = True
+                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        if kazuma_strzal <= 2 and ailbib == 1:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                else:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
                 jump parking
             
@@ -2004,6 +2586,32 @@ label gotka:
 
                                 gotka "Ah… wreszcie mam na kim wykorzystać mojego 5m potwora.."
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#f037d7"
+                                $ social_links["gotka"]["name"] = "Takemi"
+                                $ social_links["gotka"]["title"] = "Gotka"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     scene bg klinika3 with fade
                                 else:
@@ -2042,6 +2650,30 @@ label gotka:
 
                                 gotka "(Ah.. gdyby tylko wiedział że 5m potwór o którym marzy stał tuż przed nim…)"
 
+                                $ social_links["gotka"]["rank"] += 1
+                                $ social_links["gotka"]["background_color"] = "#c01e1e"
+                                if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                                    if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                    else:
+                                        if kazuma_strzal <= 2 and ailbib == 1:
+                                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                    $ social_links["gotka"]["show_meeting"] = False
+                                    if gotka_social_link > 10 or gotka_social_link < 10:
+                                        if gotka_szpont == 1:
+                                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                        else:
+                                            if gotka_social_link < 3:
+                                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                            else:
+                                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                                     play music "audio/music/pole.mp3"
                                 else:
@@ -2059,6 +2691,29 @@ label gotka:
 
                         luszcz "Miłego"
 
+                        $ social_links["gotka"]["rank"] += 1
+                        if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                            if kazuma_strzal == 0 and kazuma_social_link < 100:
+                                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                            else:
+                                if kazuma_strzal <= 2 and ailbib == 1:
+                                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+                        if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                            $ social_links["gotka"]["show_meeting"] = False
+                            if gotka_social_link > 10 or gotka_social_link < 10:
+                                if gotka_szpont == 1:
+                                    $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                else:
+                                    if gotka_social_link < 3:
+                                        $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                             scene bg klinika3 with fade
                         else:
@@ -2074,6 +2729,29 @@ label gotka:
 
                         jump parking
             
+            $ social_links["gotka"]["rank"] += 1
+            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                else:
+                    if kazuma_strzal <= 2 and ailbib == 1:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+            else:
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                $ social_links["gotka"]["show_meeting"] = False
+                if gotka_social_link > 10 or gotka_social_link < 10:
+                    if gotka_szpont == 1:
+                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                    else:
+                        if gotka_social_link < 3:
+                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"
             else:

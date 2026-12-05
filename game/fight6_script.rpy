@@ -75,7 +75,7 @@ label fight61_stats:
 
 label fight61:
     label wybor_fight61:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ gnom1_hp = 15
             $ gnom1_min_attack = 1
             $ gnom1_max_attack = 3
@@ -87,7 +87,7 @@ label fight61:
             $ gnom2_max_attack = 3
                 
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ gnom1_hp = 20
                 $ gnom1_min_attack = 1
                 $ gnom1_max_attack = 3
@@ -99,7 +99,7 @@ label fight61:
                 $ gnom2_max_attack = 3
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ gnom1_hp = 25
                     $ gnom1_min_attack = 2
                     $ gnom1_max_attack = 4
@@ -111,7 +111,7 @@ label fight61:
                     $ gnom2_max_attack = 4
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ gnom1_hp = 30
                         $ gnom1_min_attack = 3
                         $ gnom1_max_attack = 5

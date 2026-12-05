@@ -145,7 +145,7 @@ label fight171:
             scene bg granica8_noc 
         show auto zorder 1
 
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ delta_hp = 25
             $ delta_min_attack = 0
             $ delta_max_attack = 3
@@ -157,7 +157,7 @@ label fight171:
             $ gamma_max_attack = 9
                     
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ delta_hp = 30
                 $ delta_min_attack = 1
                 $ delta_max_attack = 4
@@ -169,7 +169,7 @@ label fight171:
                 $ gamma_max_attack = 10
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ delta_hp = 35
                     $ delta_min_attack = 2
                     $ delta_max_attack = 4
@@ -181,7 +181,7 @@ label fight171:
                     $ gamma_max_attack = 11
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ delta_hp = 40
                         $ delta_min_attack = 2
                         $ delta_max_attack = 5

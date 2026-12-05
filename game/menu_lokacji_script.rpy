@@ -4521,6 +4521,164 @@ label menu_lokacji:
                 "{b}Ogólne{/b}":
                     label dev12:
                         menu:
+                            "{b}LVL{/b}":
+                                label devlvl:
+                                    menu:
+                                        "{b}Wybierz członka:{/b}"
+
+                                        "{b}Łuszcz ([luszczlvl + 1] LVL){/b}" if luszcz_sojusznik == 1:
+                                            if luszczlvl == 0:
+                                                $ luszczlvl += 1
+                                                $ luszcz_hp += 1
+                                                $ luszcz_sp += 2
+                                                "{i}*Poziom Łuszcza się zwiększył!*{/i}"
+                                                jump dev2
+                                            else:
+                                                menu:
+                                                    "{b}Co chcesz zrobić?{/b}"
+
+                                                    "{b}Zwiekszyć{/b}":
+                                                        $ luszczlvl += 1
+                                                        $ luszcz_hp += 1
+                                                        $ luszcz_sp += 2
+                                                        "{i}*Poziom Łuszcza się zwiększył!*{/i}"
+                                                        jump dev2
+                                                    
+                                                    "{b}Zmniejszyć{/b}":
+                                                        $ luszczlvl -= 1
+                                                        $ luszcz_hp -= 1
+                                                        $ luszcz_sp -= 2
+                                                        "{i}*Poziom Łuszcza się zmniejszył!*{/i}"
+                                                        jump dev2      
+
+                                        "{b}Shadow ([eminemlvl + 1] LVL){/b}" if eminem_sojusznik == 1:
+                                            if eminemlvl == 0:
+                                                $ eminemlvl += 1
+                                                $ eminem_hp += 1
+                                                $ eminem_sp += 2
+                                                "{i}*Poziom Shadowa się zwiększył!*{/i}"
+                                                jump dev2
+                                            else:
+                                                menu:
+                                                    "{b}Co chcesz zrobić?{/b}"
+
+                                                    "{b}Zwiekszyć{/b}":
+                                                        $ eminemlvl += 1
+                                                        $ eminem_hp += 1
+                                                        $ eminem_sp += 2
+                                                        "{i}*Poziom Shadowa się zwiększył!*{/i}"
+                                                        jump dev2
+                                                    
+                                                    "{b}Zmniejszyć{/b}":
+                                                        $ eminemlvl -= 1
+                                                        $ eminem_hp -= 1
+                                                        $ eminem_sp -= 2
+                                                        "{i}*Poziom Shadowa się zmniejszył!*{/i}"
+                                                        jump dev2
+                                        
+                                        "{b}Jerzy Urban ([urbanlvl + 1] LVL){/b}" if urban_sojusznik == 1:
+                                            if urbanlvl == 0:
+                                                $ urbanlvl += 1
+                                                $ urban_hp += 1
+                                                $ urban_sp += 2
+                                                "{i}*Poziom Jerzego Urbana się zwiększył!*{/i}"
+                                                jump dev2
+                                            else:
+                                                menu:
+                                                    "{b}Co chcesz zrobić?{/b}"
+
+                                                    "{b}Zwiekszyć{/b}":
+                                                        $ urbanlvl += 1
+                                                        $ urban_hp += 1
+                                                        $ urban_sp += 2
+                                                        "{i}*Poziom Jerzego Urbana się zwiększył!*{/i}"
+                                                        jump dev2
+                                                    
+                                                    "{b}Zmniejszyć{/b}":
+                                                        $ urbanlvl -= 1
+                                                        $ urban_hp -= 1
+                                                        $ urban_sp -= 2
+                                                        "{i}*Poziom Jerzego Urbana się zmniejszył!*{/i}"
+                                                        jump dev2
+                                        
+                                        "{b}Żyd ([zydlvl + 1] LVL){/b}" if zyd_sojusznik == 1:
+                                            if zydlvl == 0:
+                                                $ zydlvl += 1
+                                                $ zyd_hp += 1
+                                                $ zyd_sp += 2
+                                                "{i}*Poziom Żyda się zwiększył!*{/i}"
+                                                jump dev2
+                                            else:
+                                                menu:
+                                                    "{b}Co chcesz zrobić?{/b}"
+
+                                                    "{b}Zwiekszyć{/b}":
+                                                        $ zydlvl += 1
+                                                        $ zyd_hp += 1
+                                                        $ zyd_sp += 2
+                                                        "{i}*Poziom Żyda się zwiększył!*{/i}"
+                                                        jump dev2
+                                                    
+                                                    "{b}Zmniejszyć{/b}":
+                                                        $ zydlvl -= 1
+                                                        $ zyd_hp -= 1
+                                                        $ zyd_sp -= 2
+                                                        "{i}*Poziom Żyda się zmniejszył!*{/i}"
+                                                        jump dev2
+                                        
+                                        "{b}Kazuma ([kazumalvl + 1] LVL){/b}" if kazuma_sojusznik == 1:
+                                            if kazumalvl == 0:
+                                                $ kazumalvl += 1
+                                                $ kazuma_hp += 1
+                                                $ kazuma_sp += 2
+                                                "{i}*Poziom Kazumy się zwiększył!*{/i}"
+                                                jump dev2
+                                            else:
+                                                menu:
+                                                    "{b}Co chcesz zrobić?{/b}"
+
+                                                    "{b}Zwiekszyć{/b}":
+                                                        $ kazumalvl += 1
+                                                        $ kazuma_hp += 1
+                                                        $ kazuma_sp += 2
+                                                        "{i}*Poziom Kazumy się zwiększył!*{/i}"
+                                                        jump dev2
+                                                    
+                                                    "{b}Zmniejszyć{/b}":
+                                                        $ kazumalvl -= 1
+                                                        $ kazuma_hp -= 1
+                                                        $ kazuma_sp -= 2
+                                                        "{i}*Poziom Kazumy się zmniejszył!*{/i}"
+                                                        jump dev2
+                                        
+                                        "{b}Naofumi ([tarczowniklvl + 1] LVL){/b}" if tarczownik_sojusznik == 1:
+                                            if tarczowniklvl == 0:
+                                                $ tarczowniklvl += 1
+                                                $ tarczownik_hp += 1
+                                                $ tarczownik_sp += 2
+                                                "{i}*Poziom Naofumiego się zwiększył!*{/i}"
+                                                jump dev2
+                                            else:
+                                                menu:
+                                                    "{b}Co chcesz zrobić?{/b}"
+
+                                                    "{b}Zwiekszyć{/b}":
+                                                        $ tarczowniklvl += 1
+                                                        $ tarczownik_hp += 1
+                                                        $ tarczownik_sp += 2
+                                                        "{i}*Poziom Naofumiego się zwiększył!*{/i}"
+                                                        jump dev2
+                                                    
+                                                    "{b}Zmniejszyć{/b}":
+                                                        $ tarczowniklvl -= 1
+                                                        $ tarczownik_hp -= 1
+                                                        $ tarczownik_sp -= 2
+                                                        "{i}*Poziom Naofumiego się zmniejszył!*{/i}"
+                                                        jump dev2
+
+                                        "{b}Powrót{/b}":
+                                            jump dev2
+
                             "{b}Czas{/b}":                
                                 label dev13:
                                     menu:

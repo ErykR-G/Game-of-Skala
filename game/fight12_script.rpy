@@ -81,7 +81,7 @@ label fight121_stats:
     default tarczownik_horn = 0
 
 label fight121:
-    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
         $ krystian_hp = 30
         $ krystian_min_attack = 3
         $ krystian_max_attack = 7
@@ -92,7 +92,7 @@ label fight121:
         $ tusk_min_attack = 1
         $ tusk_max_attack = 3
     else:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
             $ krystian_hp = 35
             $ krystian_min_attack = 3
             $ krystian_max_attack = 7
@@ -104,7 +104,7 @@ label fight121:
             $ tusk_max_attack = 4
 
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                 $ krystian_hp = 40
                 $ krystian_min_attack = 4
                 $ krystian_max_attack = 8
@@ -116,7 +116,7 @@ label fight121:
                 $ tusk_max_attack = 5
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                     $ krystian_hp = 45
                     $ krystian_min_attack = 5
                     $ krystian_max_attack = 9

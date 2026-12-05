@@ -1718,6 +1718,7 @@ label start:
         menu:
             "{b}akszuli...{b}":
                 $ wypadek1 = 1
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
                 jump akszuli
 
             '{b}Idź lepiej do szpitala zanim się wykrwawisz{/b}':
@@ -1726,6 +1727,7 @@ label start:
                 menu:
                     "{b}Dobra chodź ze mną{b}":
                         $ wypadek1 = 1
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
                         jump akszuli
 
                     "{b}Jakoś sobie poradzisz{/b}":
@@ -1733,6 +1735,17 @@ label start:
 
                         cid "To przynajmniej w podziękowaniu weź tą Tutorialową Wodę Święconą którą udało mi się ukraść z kościoła"
 
+                        $ social_links["gotka"]["max_rank"] -= 1
+                        if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                            $ social_links["gotka"]["show_meeting"] = False
+                            if gotka_social_link > 10 or gotka_social_link < 10:
+                                if gotka_szpont == 1:
+                                    $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                else:
+                                    if gotka_social_link < 3:
+                                        $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                    else:
+                                        $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
                         $ ile_item += 1
                         $ woda += 1
                         $ ekin = 1

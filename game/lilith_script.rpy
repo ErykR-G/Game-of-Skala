@@ -339,6 +339,17 @@ label lilith:
                             $ lilith_social_link = 10
                             scene bg black with fade
                             ""
+                            $ social_links["gotka"]["max_rank"] -= 1
+                            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                $ social_links["gotka"]["show_meeting"] = False
+                                if gotka_social_link > 10 or gotka_social_link < 10:
+                                    if gotka_szpont == 1:
+                                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                    else:
+                                        if gotka_social_link < 3:
+                                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
                             jump spanko_bed
                 
                 "{b}Jesteś może gotką?{/b}":
@@ -384,6 +395,17 @@ label lilith:
                             $ lilith_social_link = 10
                             scene bg black with fade
                             ""
+                            $ social_links["gotka"]["max_rank"] -= 1
+                            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                $ social_links["gotka"]["show_meeting"] = False
+                                if gotka_social_link > 10 or gotka_social_link < 10:
+                                    if gotka_szpont == 1:
+                                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                    else:
+                                        if gotka_social_link < 3:
+                                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                        else:
+                                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
                             jump spanko_bed
                                                     
                         "{b}Jeśli nie dostanę gotki…{/b}":
@@ -653,6 +675,18 @@ label lilith:
                                     n "{i}Dokonałeś swojego haniebnego czynnu poczym schowałeś ciało do szafy{/i}"
                                     n "{i}Od teraz służyło Ci jako seks zabawka po wsze czasy{/i}"
 
+                                    $ social_links["gotka"]["max_rank"] -= 1
+                                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                        $ social_links["gotka"]["show_meeting"] = False
+                                        if gotka_social_link > 10 or gotka_social_link < 10:
+                                            if gotka_szpont == 1:
+                                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                            else:
+                                                if gotka_social_link < 3:
+                                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                                else:
+                                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+
                                     $ lilith_social_link = 10
                                     jump spanko_bed
 
@@ -671,6 +705,18 @@ label lilith:
 
                                     $ money += 3
                                     "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
+
+                                    $ social_links["gotka"]["max_rank"] -= 1
+                                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                                        $ social_links["gotka"]["show_meeting"] = False
+                                        if gotka_social_link > 10 or gotka_social_link < 10:
+                                            if gotka_szpont == 1:
+                                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                                            else:
+                                                if gotka_social_link < 3:
+                                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                                else:
+                                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
 
                                     $ lilith_social_link = 10
                                     jump spanko_bed
@@ -2126,6 +2172,7 @@ label lilith:
             luszcz "Ale najpierw chyba rzeczywiście pójdę spać"
 
             $ wypadek3 = 1
+            $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
 
             scene bg black with fade
             stop music
@@ -2146,6 +2193,30 @@ label lilith:
             jump spanko_bed
 
     label lilith2:
+        if wypadek3 == 1:
+            $ wypadek3 = 0
+            $ social_links["gotka"]["max_rank"] -= 1
+            if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
+                if kazuma_strzal == 0 and kazuma_social_link < 100:
+                    $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                else:
+                    if kazuma_strzal <= 2 and ailbib == 1:
+                        $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+                    else:
+                        $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
+            else:
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
+
+            if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                $ social_links["gotka"]["show_meeting"] = False
+                if gotka_social_link > 10 or gotka_social_link < 10:
+                    if gotka_szpont == 1:
+                        $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                    else:
+                        if gotka_social_link < 3:
+                            $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                        else:
+                            $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
         "{i}{/i}"
         n "{i}Tej nocy piekielnie bolał Cię brzuch{/i}"
         n "{i}Zjadłem za dużo pizzy zapewne powiesz?{/i}"
@@ -2769,6 +2840,12 @@ label lilith:
                             show gotka dead
 
                             n "{i}Gotka umarła nim zdążyła dokończyć.{/i}"
+
+                            $ social_links["gotka"]["description"] = "Lepsza Lilith w garści niż Gotka na dachu."
+                            $ social_links["gotka"]["background_color"] = "#770808"
+                            $ social_links["gotka"]["show_meeting"] = False
+                            $ social_links["gotka"]["max_rank"] = social_links["gotka"]["rank"]
+
                             n "{i}Jezus maria, coś ty uczynił!?{/i}"
 
                             show lilith neutral2 zorder 12 at center:

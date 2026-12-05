@@ -85,7 +85,7 @@ label fight111_stats:
 
 label fight111:
     label wybor_fight111:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ girek_hp = 50
             $ girek_min_attack = 2
             $ girek_max_attack = 4
@@ -97,7 +97,7 @@ label fight111:
             $ urban_zly_max_attack = 4
                     
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ girek_hp = 60
                 $ girek_min_attack = 2
                 $ girek_max_attack = 5
@@ -109,7 +109,7 @@ label fight111:
                 $ urban_zly_max_attack = 4
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ girek_hp = 70
                     $ girek_min_attack = 3
                     $ girek_max_attack = 6
@@ -121,7 +121,7 @@ label fight111:
                     $ urban_zly_max_attack = 4
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ girek_hp = 80
                         $ girek_min_attack = 4
                         $ girek_max_attack = 7

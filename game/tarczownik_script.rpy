@@ -345,6 +345,7 @@ label tarczownik:
                 show tarczownik neutral at center
 
                 luszcz "AŁAAAA"
+                $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
                 if (gotka_szpan > 0 or gotka_social_link > 0) and (gotka_social_link > 10 or gotka_social_link < 10):
                     luszcz "(hm…. Będę mógł z tym iść do gotki… hehe)"
                 luszcz "AŁA CZEMÓ MNIE BIJESZ!?"
@@ -383,6 +384,17 @@ label tarczownik:
                 tarczownik "Dobra nie gadaj tam, tylko spadamy"
             
             "{b}It's a Trap{/b}":
+                $ social_links["gotka"]["max_rank"] -= 1
+                if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                    $ social_links["gotka"]["show_meeting"] = False
+                    if gotka_social_link > 10 or gotka_social_link < 10:
+                        if gotka_szpont == 1:
+                            $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                        else:
+                            if gotka_social_link < 3:
+                                $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                            else:
+                                $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
                 luszcz "Czy mogłabyś ją stamtąd zawołać?"
 
                 owca "…"

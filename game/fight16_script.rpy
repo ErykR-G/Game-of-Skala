@@ -75,7 +75,7 @@ label fight161_stats:
 
 label fight161:
     label wybor_fight161:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ policja1_hp = 35
             $ policja1_min_attack = 5
             $ policja1_max_attack = 8
@@ -84,7 +84,7 @@ label fight161:
             $ policja2_max_attack = 8
                     
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ policja1_hp = 40
                 $ policja1_min_attack = 6
                 $ policja1_max_attack = 9
@@ -93,7 +93,7 @@ label fight161:
                 $ policja2_max_attack = 9
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ policja1_hp = 45
                     $ policja1_min_attack = 7
                     $ policja1_max_attack = 10
@@ -102,7 +102,7 @@ label fight161:
                     $ policja2_max_attack = 10
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ policja1_hp = 50
                         $ policja1_min_attack = 8
                         $ policja1_max_attack = 11

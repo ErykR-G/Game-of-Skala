@@ -102,7 +102,7 @@ label fight151_stats:
 
 label fight151:
     label wybor_fight151:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ gargantuar1_hp = 70
             $ gargantuar1_min_attack = 6
             $ gargantuar1_max_attack = 16
@@ -111,7 +111,7 @@ label fight151:
             $ gargantuar2_max_attack = 16
                     
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ gargantuar1_hp = 80
                 $ gargantuar1_min_attack = 10
                 $ gargantuar1_max_attack = 20
@@ -120,7 +120,7 @@ label fight151:
                 $ gargantuar2_max_attack = 20
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ gargantuar1_hp = 90
                     $ gargantuar1_min_attack = 14
                     $ gargantuar1_max_attack = 24
@@ -129,7 +129,7 @@ label fight151:
                     $ gargantuar2_max_attack = 24
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ gargantuar1_hp = 100
                         $ gargantuar1_min_attack = 18
                         $ gargantuar1_max_attack = 28

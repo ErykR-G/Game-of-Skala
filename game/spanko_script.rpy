@@ -452,7 +452,7 @@ label spanko:
 
         $ gdzie_spisz = 0
         
-        if mleczarz_social_link >= 6 and krowka == 0:
+        if mleczarz_social_link <= 6 and krowka == 0:
             $ social_links["mleczarz"]["show_meeting"] = True
             $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
             $ social_links["mleczarz"]["location"] = "Mleczarnia"
@@ -600,7 +600,7 @@ label spanko2:
                                 $ timer = 10740
 
 
-    if mleczarz_social_link >= 6 and krowka == 0:
+    if mleczarz_social_link <= 6 and krowka == 0:
         $ social_links["mleczarz"]["show_meeting"] = True
         $ social_links["mleczarz"]["description"] = "Mogę odebrać dzisiejszą krówkę od mleczarza..."
         $ social_links["mleczarz"]["location"] = "Mleczarnia"

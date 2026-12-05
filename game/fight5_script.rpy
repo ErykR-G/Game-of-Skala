@@ -75,7 +75,7 @@ label fight51_stats:
 
 label fight51:
     label wybor_fight51:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ ram_hp = 30
             $ ram_min_attack = 2
             $ ram_max_attack = 5
@@ -84,7 +84,7 @@ label fight51:
             $ rem_max_attack = 5
                 
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ ram_hp = 35
                 $ ram_min_attack = 2
                 $ ram_max_attack = 5
@@ -93,7 +93,7 @@ label fight51:
                 $ rem_max_attack = 5
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ ram_hp = 45
                     $ ram_min_attack = 3
                     $ ram_max_attack = 6
@@ -102,7 +102,7 @@ label fight51:
                     $ rem_max_attack = 6
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ ram_hp = 55
                         $ ram_min_attack = 4
                         $ ram_max_attack = 7

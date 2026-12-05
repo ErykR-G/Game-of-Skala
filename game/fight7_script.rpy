@@ -82,7 +82,7 @@ label fight71_stats:
 
 label fight71:
     label wybor_fight71:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ kartaginczyk1_hp = 15
             $ kartaginczyk1_min_attack = 1
             $ kartaginczyk1_max_attack = 3
@@ -94,7 +94,7 @@ label fight71:
             $ tanya_max_attack = 16
 
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ kartaginczyk1_hp = 20
                 $ kartaginczyk1_min_attack = 1
                 $ kartaginczyk1_max_attack = 4
@@ -106,7 +106,7 @@ label fight71:
                 $ tanya_max_attack = 20
 
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ kartaginczyk1_hp = 25
                     $ kartaginczyk1_min_attack = 2
                     $ kartaginczyk1_max_attack = 4
@@ -118,7 +118,7 @@ label fight71:
                     $ tanya_max_attack = 26
 
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ kartaginczyk1_hp = 30
                         $ kartaginczyk1_min_attack = 2
                         $ kartaginczyk1_max_attack = 5

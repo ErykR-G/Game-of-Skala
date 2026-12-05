@@ -1304,6 +1304,18 @@ label kazuma3:
                     jump gotka7
                 
                 "{b}Okradziono nas!{/b}":
+                    $ social_links["gotka"]["max_rank"] -= 1
+                    if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
+                        $ social_links["gotka"]["show_meeting"] = False
+                        if gotka_social_link > 10 or gotka_social_link < 10:
+                            if gotka_szpont == 1:
+                                $ social_links["gotka"]["description"] = "Nie ma na świecie nic lepszego niż dobra Gotka!"
+                            else:
+                                if gotka_social_link < 3:
+                                    $ social_links["gotka"]["description"] = "Chyba nie uda mi się jej poderwać jednak..."
+                                else:
+                                    $ social_links["gotka"]["description"] = "Gotka wspaniała, tylko zasady kurwy."
+                                    
                     luszcz "Grzesio, ziomek, dałbym wszystko ale mam póste kieszenie!"
                     luszcz "Szefowa jak odkryła ile wygraliśmy uciekła ze wszystkim!!"
 

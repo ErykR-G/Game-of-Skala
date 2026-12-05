@@ -78,7 +78,7 @@ label fight81_stats:
 
 label fight81:
     label wybor_fight81:
-        if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 25:
+        if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 24:
             $ obama_hp = 28
             $ obama_min_attack = 2
             $ obama_max_attack = 3
@@ -89,7 +89,7 @@ label fight81:
             $ kononowicz_min_attack = 2
             $ kononowicz_max_attack  = 3
         else:
-            if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 45:
+            if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 37:
                 $ obama_hp = 33
                 $ obama_min_attack = 2
                 $ obama_max_attack = 4
@@ -100,7 +100,7 @@ label fight81:
                 $ kononowicz_min_attack = 2
                 $ kononowicz_max_attack  = 4
             else:
-                if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 70:
+                if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 50:
                     $ obama_hp = 38
                     $ obama_min_attack = 3
                     $ obama_max_attack = 5
@@ -111,7 +111,7 @@ label fight81:
                     $ kononowicz_min_attack = 3
                     $ kononowicz_max_attack  = 5
                 else:
-                    if liczba_sojusznikow*6 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 90:
+                    if liczba_sojusznikow*8 + itemlvl + tarczowniklvl + urbanlvl + kazumalvl + zydlvl + eminemlvl + luszczlvl <= 63:
                         $ obama_hp = 44
                         $ obama_min_attack = 4
                         $ obama_max_attack = 6
