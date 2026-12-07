@@ -5987,6 +5987,16 @@ label bal:
         hide maciak 
         show krystian neutral at center
         krystian "Eghhh, emmm no więc tak"
+		krystian "Nie za bardzo wiem o czym gadała drużyna opozycji, więc ciężko mi się do tego odnieść..."
+		krystian "Ale wiem jakiej jednej rzeczy oni nie wymienili w swojej koncepcji, a mianowicie..."
+		krystian "Wisły!"
+		krystian "Nic nie mówili o Wisełce, bo w Republice Rzymskiej jej nie było!"
+		krtstian "W przeciwieństwie do Austro-Węgier, gdzie ten klub powstał i osiągał pierwsze sukcesy!"
+		krystian "Dlatego mili państwo proszę was o głosowanie na Austro-Węgry zamiast na tą przebrzydłą Republike Rzymską!"
+		krystian "Dziękuję."
+		
+		burmistrz "Kurcze dobry był..."
+		burmistrz "musisz się teraz postarać tato łuszcza"
 
 
 
