@@ -805,7 +805,7 @@ label burmistrz:
                                         $ tarczownik_hp += 1
                                         $ tarczownik_sp += 2
                         queue sound "audio/sfx/lewelek.mp3"
-                        "*Poziom twojej drużyny się podniósł!*"
+                        "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                 $ fight71_przegranko = 0
                 luszcz "Ich jest za dużo! Nie powstrzymam ich samemu!"
                 luszcz "Nie mam już sił, poddaję się!"
@@ -967,7 +967,7 @@ label burmistrz:
                                         $ tarczownik_hp += 1
                                         $ tarczownik_sp += 2
                         queue sound "audio/sfx/lewelek.mp3"
-                        "*Poziom twojej drużyny się podniósł!*"
+                        "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
                 $ fight71_przegranko = 0
                 luszcz "Ich jest za dużo! Nie powstrzymam ich samemu!"

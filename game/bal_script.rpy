@@ -5670,12 +5670,20 @@ label bal:
         tata "Awwww shit to już!"
         tata "Dobra siadaj i spróbuj się dostosować do mnie i Pana Burmistrza"
 
-        luszcz "Burmistrz jest w naszej drużynie!?"
+        if burmistrz_social_link > 0:
+            luszcz "Burmistrz jest w naszej drużynie!?"
 
-        tata "przykro mi"
-        tata "tak wyszło"
+            tata "przykro mi"
+            tata "tak wyszło"
 
-        luszcz "..."
+            luszcz "..."
+        
+        else:
+            luszcz "muszę?"
+
+            tata "TAK!"
+
+            luszcz "..."
 
         nikt "Zaczynamy!"
 
@@ -5972,22 +5980,298 @@ label bal:
         hide putin 
         show krystian neutral at center
         krystian "Eghhh, emmm no więc tak"
-
+    
     else:
         hide maciak 
         show krystian neutral at center
-        krystian "Eghhh, emmm no więc tak"
-		krystian "Nie za bardzo wiem o czym gadała drużyna opozycji, więc ciężko mi się do tego odnieść..."
-		krystian "Ale wiem jakiej jednej rzeczy oni nie wymienili w swojej koncepcji, a mianowicie..."
-		krystian "Wisły!"
-		krystian "Nic nie mówili o Wisełce, bo w Republice Rzymskiej jej nie było!"
-		krtstian "W przeciwieństwie do Austro-Węgier, gdzie ten klub powstał i osiągał pierwsze sukcesy!"
-		krystian "Dlatego mili państwo proszę was o głosowanie na Austro-Węgry zamiast na tą przebrzydłą Republike Rzymską!"
-		krystian "Dziękuję."
-		
-		burmistrz "Kurcze dobry był..."
-		burmistrz "musisz się teraz postarać tato łuszcza"
 
+        krystian "Eghhh, emmm no więc tak"
+
+    krystian "Nie za bardzo wiem o czym gadała drużyna opozycji, więc ciężko mi się do tego odnieść..."
+    krystian "Ale wiem jakiej jednej rzeczy oni nie wymienili w swojej koncepcji, a mianowicie..."
+    krystian "Wisły!"
+    krystian "Nic nie mówili o Wisełce, bo w Republice Rzymskiej jej nie było!"
+    krystian "W przeciwieństwie do Austro-Węgier, gdzie ten klub powstał i osiągał pierwsze sukcesy!"
+    krystian "Dlatego mili państwo proszę was o głosowanie na Austro-Węgry zamiast na tą przebrzydłą Republike Rzymską!"
+    krystian "Dziękuję."
+    burmistrz "Kurcze dobry był..."
+    burmistrz "musisz się teraz postarać tato łuszcza"
+
+    hide krystian
+    show maciak neutral at center 
+
+    mac "Dziękuję za tą przemowę trzeciego mówcy drużyny propozycji i proszę o przemowę jego odpowiednika w drużynie opozycji."
+
+    hide maciak 
+    show tata neutral at center
+
+    tata "Dziękuję bardzo za głos Panie Marszałku"
+    tata "Jako trzeci mówca drużyny opozycji chciałbym zdementować podaną wcześniej fałszywą informację, a jako, by wszystkie narody były równe w Austro-Węgrach."
+    tata "Jest to często powtarzany mit, który powstał w wyniku tego, iż Polacy po reformach w monarchii Habsburgów zostali awansowani z narodu uciskanego do narodu uciskającego!"
+    tata "Możecie zapytać, kogo niby uciskaliśmy w tym czasie?"
+    tata "Na co prostą odpowiedzią są Ukraińcy!"
+    tata "Polacy po reformach przejeli administracje w Galicji i tak jak kiedyś Austriacy uciskali nas tak my zaczęliśmy uciskać Ukraińców!"
+    tata "Dlatego mam nadzieję, że udało mi się przekonać was do tego, iż Austro-Węgry wcale nie były tak dobre!"
+    tata "Dziękuję."
+
+    hide tata
+
+    "{i}Zauważyłeś zdegustowanie na twarzach rzyri{/i}"
+
+    show maciak neutral at center 
+
+    mac "Dziękuję za wypowiedź. Teraz poproszę mówcę czwartego drużyny propozycji o podsumowanie stanowiska jego zespołu"
+    
+    show mclowicz neutral at center
+    mclowicz "Szanowny Marszałku, Wysoka Izbo!"
+    mclowicz "Opozycja proponuje nam Republikę Rzymską."
+    mclowicz "Republikę? Z całym szacunkiem, ale czy my naprawdę chcemy zamienić Warszawę na Rzym, skoro możemy mieć Wiedeń?"
+    mclowicz "Szanowni państwo, Polska nie potrzebuje kolejnego senatu pełnego ludzi przekonanych o własnej wielkości. Polska potrzebuje cesarza!"
+    mclowicz "Potrzebujemy Korony, potrzebujemy dualizmu, potrzebujemy porządnego sznycla i wspólnej przyszłości od Krakowa po Budapeszt!"
+    mclowicz "Nie cofajmy się do starożytności. Idźmy naprzód, ku monarchii habsburskiej!"
+    mclowicz "Niech żyją Austro-Węgry!"
+    mclowicz "Dziękuję."
+
+    hide mclowicz 
+    show maciak neutral at center 
+
+    mac "Dziękuję i poproszę teraz ostatniego mówcę drużyny opozycji!"
+
+    tata "Dajesz synek, wierzę w Ciebie!"
+
+    hide maciak 
+    show luszcz bal at center
+    luszcz "Emmmm, no więc drodzy państwo"
+
+    luszcz "Koncepcją na polskę jaką powinniśmy wybrać jest koncepcja Republiki Rzymskiej, ponieważ jest to koncepcja..."
+
+    menu:
+        "{b}imperialistyczna{/b}":
+            $ putinp += 1
+            luszcz "imperialistyczna!"
+            luszcz "A wszyscy przecież kochamy imperializm czyż nie?"
+            luszcz "Dlatego Polska powinna tak jak Republika Rzymska i podbijać inne narody, aby wykorzystać ich ziemie i ich “ucywilizować”!"
+            luszcz "Dziękuję bardzo."
+
+            hide luszcz
+
+            "{i}Zauważyłeś uznanie w oczach Władimir Władimirowicz Putin{/i}"
+
+        "{b}demokratyczna{/b}":
+            luszcz "demokratyczna!"
+            luszcz "A demokracja jest najważniejsza w państwie!"
+            luszcz "Dlatego powinniśmy ją wprowadzić na wzór Republiki Rzymskiej tak, aby wszyscy byli równi, ale bogatsi byli równiejsi!"
+            luszcz "Dziękuję bardzo."
+
+            hide luszcz
+
+            "{i}Nikt z rzyri nie zaaragował na twoją wypowiedź...{/i}"
+
+        "{b}militarna{/b}":
+            $ kalachp += 1
+            luszcz "militarna!"
+            luszcz "Rzym nie zbudował swojej potęgi na siedzeniu w senacie i piciu wina!"
+            luszcz "Zbudował ją na legionach, dyscyplinie i wielkich strategach, których przenikliwy sposób dowodzenia był fundamentem potęgi państwa!"
+            luszcz "I tak też powinno być dzisiaj!"
+            luszcz "Dziękuję bardzo."
+
+            hide luszcz
+
+            "{i}Zauważyłeś uznanie w oczach Agenta Kremla{/i}"
+
+        "{b}bezpieczna{/b}":
+            $ maciakp += 1
+            luszcz "bezpieczna!"
+            luszcz "Republika Rzymska w swoim centrum była niezwykle bezpieczna i jakiekolwiek konflikty były rzadkością!"
+            luszcz "Oczywiście do momentu jak przyszedł Sulla, który był debilem i wszystko zniszczył..."
+            luszcz "No, ALE po za tym było bezpiecznie i tak samo powinno być teraz!"
+            luszcz "Dziękuję bardzo."
+
+            hide luszcz
+
+            "{i}Zauważyłeś uznanie w oczach Macieja Maciaka{/i}"
+    
+    show maciak neutral at center 
+    mac "Dziękuję bardzo wszystkim uczestniką debaty."
+    mac "Teraz my jako rzyri będziemy potrzebowali 5 minut na konsultacje i ogłosimy kto zwyciężył!"
+
+    hide maciak neutral
+    show luszcz bal at center
+    luszcz "(Oby nam dobrze poszło...)"
+
+    show luszcz bal at slighleft
+    show tata neutral at slightright
+
+    tata "Będzie dobrze synu, świetnie się spisałeś!"
+    tata "Jestem z Ciebie dumny!"
+
+    luszcz "Dzięki tate..."
+
+    show burmistrz neutral at center
+    show luszcz bal at left
+    show tata neutral at right
+
+    burmistrz "No świetnie się spisaliście obaj!"
+
+    if burmistrz_social_link == 10:
+        luszcz "Spierdalaj"
+
+        burmistrz "ooo, bo no ten no..."
+        burmistrz "Ave"
+
+        hide burmistrz
+        show luszcz bal at slighleft
+        show tata neutral at slightright
+
+        tata "..."
+        luszcz "..."
+
+    else:
+        tata "Ta super..."
+
+        burmistrz "O i wiecie, że w Republice Rzymskiej..."
+
+        luszcz "(Błagam tylko nie to...)"
+
+    mac "Ekhhem, proszę o uwagę"
+    hide luszcz
+    hide tata
+    show maciak neutral at center 
+
+    mac "Rzyri podjeło ostateczną decyzję co do zwycięscy debaty."
+    mac "I jest nia to, iż zwycięscą debaty została drużyna..."
+
+    if maciakp > 0 and putinp > 0 or kalachp > 0 and putinp > 0 or maciakp > 0 and kalachp > 0:
+        mac "Drużyna opozycji!"
+
+        show luszcz bal at slighleft
+        show tata neutral at slightright
+
+        tata "Wygraliśmy synu! Wygraliśmy!!!"
+        tata "Jestem z Ciebie taki dumny!"
+        
+        luszcz "..."
+
+        tata "wiesz co? zasłużyłeś!"
+
+        "{i}*Tata Łuszcza wyciągnął 3 portfele z kieszeni*{/i}"
+
+        menu:
+            "{b}Weź pieniądze (ostro){/i}":
+                luszcz "biorę (ostro)"
+
+            "{b}Weź pieniądze{/i}":
+                luszcz "biorę"
+            
+            "{b}Weź pieniądze (łagodnie){/i}":
+                luszcz "biorę (łagodnie)"
+            
+            "{b}Powiedz, że nie trzeba było (ostro){/i}":
+                luszcz "nie trzeba było (ostro)"
+            
+            "{b}Powiedz, że nie trzeba było{/i}":
+                luszcz "nie trzeba było"
+            
+            "{b}Powiedz, że nie trzeba było (łagodnie){/i}":
+                luszcz "nie trzeba było (łagodnie)"
+            
+            "{b}Powiedz, że nie zrobiłeś tego dla tego (ostro){/i}":
+                luszcz "nie zrobiłem tego dla tego (ostro)"
+            
+            "{b}Powiedz, że nie zrobiłeś tego dla tego{/i}":
+                luszcz "nie zrobiłem tego dla tego"
+            
+            "{b}Powiedz, że nie zrobiłeś tego dla tego (łagodnie){/i}":
+                luszcz "nie zrobiłem tego dla tego (łagodnie)"
+            
+        $ money += 3
+
+        "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
+
+        tata "Och synu!!! Synu!!!"
+
+        if maciakp == 1 and putinp == 1 and kalachp == 1:
+            show putin neutral at left 
+            show luszcz bal right at center
+            show tata neutral at right
+            putin "Ekkhem, czy mógłbym zabrać chwilkę pańskiemu synu?"
+
+            tata "Ależ oczywiście! Proszę się mną nie przejmować"
+
+            hide tata 
+            show putin neutral at slightleft 
+            show luszcz bal right at slightright
+
+            luszcz "..."
+
+            putin "Zainponowałeś mi młody człowieku, podobasz mi się."
+
+            luszcz "(Gej!?!?!?!?!?)"
+
+            putin "Nie wiem czy zauważyłeś, ale jestem prezydentem Rosyji"
+            putin "A u nas brakuje tak utalentowanych ludzi jak ty."
+            putin "Dlatego mam dla Ciebie propozycję..."
+            putin "Nie chciałbyś może wyjechać na Erasmusa do Rosyji?"
+            putin "Państwo oczywiście pokryje koszty transportu, mieszkania i wyrzywienia!"
+
+            luszcz "WOW, Panie Prezydencie to bardzo miłe z Pana strony..."
+            luszcz "Niestety teraz nie za bardzo mogę, bo jestem na misji, by ocalić Skałę..."
+            luszcz "Przykro mi..."
+
+            putin "Nic się nie stało. Głowa do góry!"
+            putin "I pamiętaj, jeśli wpadniesz w jakieś tarapaty, to w Rosyji zawsze znajdziesz schronienie!"
+
+            hide putin 
+            show luszcz bal right at center
+
+            luszcz "Wow, to było bardzo miłe..."
+            luszcz "Nie spodziewałem się tego po zbrodniarzu wojennym i dyktatorze..."
+        
+        else:
+            luszcz "(Muszę mu się jakoś wyrwać, bo to się źle skończy...)"
+            luszcz "Eeee, yyy, eeee duszę się muszę na korytarz!"
+
+            scene bg black with fade
+            scene bg bal7 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.75, delay=0.3)
+
+            show luszcz bal at center
+
+            luszcz "Kiwka, się udała tylko co teraz..." 
+    
+    else:
+        mac "Drużyna propozycji!"
+
+        hide maciak
+        show luszcz bal at slighleft
+        show tata neutral at slightright
+
+        tata "Przegraliśmy synu! Coś ty najlepszego narobił!"
+        tata "Masz kare na komputra!"
+
+        luszcz "Ale tate..."
+
+        tata "Żadne, ale tate! Ciesz się, że Cię z domu nie wywaliłem"
+
+        $ tata_wybory = 10
+
+        tata "No, a teraz idę zapijać smutki czy coś."
+        tata "A i ja Cię do domu nie przywiozę, więc pójdziesz sobie na nogach"
+
+        luszcz "Skoro idziesz chlać to i tak byś mnie nie przywiózł..."
+
+        tata "TAKI JESTEŚ KURWA MONDRY!?!?"
+
+        luszcz "Nie, nie sory tate już nic nie mówię..."
+
+        tata "..."
+
+        hide tata 
+        show luszcz bal at center 
+
+        luszcz "..."
+        luszcz "Nie powiniennem był tu przychodzić..."
 
 
 

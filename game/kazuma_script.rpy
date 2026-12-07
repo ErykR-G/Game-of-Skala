@@ -373,7 +373,7 @@ label kazuma:
                                 $ tarczownik_hp += 1
                                 $ tarczownik_sp += 2
                 queue sound "audio/sfx/lewelek.mp3"
-                "*Poziom twojej drużyny się podniósł!*"
+                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
         $ fight161_przegranko = 0
         if gacie_ukradniete > 0:
             luszcz "Czemu kradniesz ludziom ich gacie??"
@@ -1869,7 +1869,7 @@ label kazuma3:
                                                     $ tarczownik_hp += 1
                                                     $ tarczownik_sp += 2
                                     queue sound "audio/sfx/lewelek.mp3"
-                                    "*Poziom twojej drużyny się podniósł!*"
+                                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                             $ fight171_przegranko = 0
                             luszcz "Łatwo z tobą!!"
 
@@ -2015,7 +2015,7 @@ label kazuma3:
                                                     $ tarczownik_hp += 1
                                                     $ tarczownik_sp += 2
                                     queue sound "audio/sfx/lewelek.mp3"
-                                    "*Poziom twojej drużyny się podniósł!*"
+                                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                             
                             $ fight171_przegranko = 0
                             luszcz "Łatwo z tobą!!"

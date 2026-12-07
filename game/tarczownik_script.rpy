@@ -720,7 +720,7 @@ label tarczownik:
                                             $ tarczownik_hp += 1
                                             $ tarczownik_sp += 2
                             queue sound "audio/sfx/lewelek.mp3"
-                            "*Poziom twojej drużyny się podniósł!*"
+                            "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
                     $ fight81_przegranko = 0
                     tentacle "nieeee nie chce wracać do arkham asylum nieeeee…"

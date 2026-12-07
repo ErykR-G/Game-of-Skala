@@ -3939,7 +3939,7 @@ label menu_lokacji:
                                 $ tarczownik_hp += 1
                                 $ tarczownik_sp += 2
                 queue sound "audio/sfx/lewelek.mp3"
-                "*Poziom twojej drużyny się podniósł!*"
+                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
         $ fight51_przegranko = 0
         rem "Siostrczyko, siostrzyczko chyba przegraliśmy ten pojedynek"
         ram "Rem, Rem niestety na to wygląda"
@@ -4137,7 +4137,7 @@ label menu_lokacji:
                                 $ tarczownik_hp += 1
                                 $ tarczownik_sp += 2
                 queue sound "audio/sfx/lewelek.mp3"
-                "*Poziom twojej drużyny się podniósł!*"
+                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
         $ fight61_przegranko = 0
         play sound "audio/sfx/gnomowo.mp3"
         gnom "We've been gnomed!"
@@ -4420,7 +4420,7 @@ label menu_lokacji:
                                 $ tarczownik_hp += 1
                                 $ tarczownik_sp += 2
                 queue sound "audio/sfx/lewelek.mp3"
-                "*Poziom twojej drużyny się podniósł!*"
+                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
         $ fight191_przegranko = 0
         play sound "audio/sfx/rzygi.mp3"
 

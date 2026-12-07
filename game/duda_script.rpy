@@ -263,7 +263,7 @@ label duda:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
             $ fight201_przegranko = 0
             luszcz "no to nam się udało"

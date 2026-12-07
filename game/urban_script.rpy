@@ -402,7 +402,7 @@ label urban:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
             $ fight91_przegranko = 0
             luszcz "o jacie jacie, ale ma pan wielkie usz.... eeee znaczy dziekuje za pomoc"
 
@@ -922,7 +922,7 @@ label urban:
                                                 $ tarczownik_hp += 1
                                                 $ tarczownik_sp += 2
                                 queue sound "audio/sfx/lewelek.mp3"
-                                "*Poziom twojej drużyny się podniósł!*"
+                                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                         $ fight111_przegranko = 0
                         urban "dziekuje ci, dzięki tobie światowa rewolucja będzie mogla rokwitnac na całym swiecie"
 
@@ -1096,7 +1096,7 @@ label urban:
                                                 $ tarczownik_hp += 1
                                                 $ tarczownik_sp += 2
                                 queue sound "audio/sfx/lewelek.mp3"
-                                "*Poziom twojej drużyny się podniósł!*"
+                                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                         $ fight111_przegranko = 0
                         luszcz "no szkoda, myślałem, że się dogadamy"
                         luszcz "ale babcia jednak miała dobre powiedzenie"

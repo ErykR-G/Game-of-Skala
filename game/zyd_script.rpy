@@ -364,7 +364,7 @@ label zyd:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
             
             $ fight21_przegranko = 0
             braun "Awięc to tak"
@@ -1353,7 +1353,7 @@ label zyd:
                                                     $ tarczownik_hp += 1
                                                     $ tarczownik_sp += 2
                                     queue sound "audio/sfx/lewelek.mp3"
-                                    "*Poziom twojej drużyny się podniósł!*"
+                                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                             $ fight31_przegranko = 0
                             luszcz "skurczybyki"
                             $ lethalc21 = 1
@@ -1623,7 +1623,7 @@ label zyd:
                                         $ tarczownik_hp += 1
                                         $ tarczownik_sp += 2
                         queue sound "audio/sfx/lewelek.mp3"
-                        "*Poziom twojej drużyny się podniósł!*"
+                        "{i}*Poziom twojej drużyny się podniósł!*{/i}"
                 $ fight41_przegranko = 0
                 zyd "Czuję pulsującą nienawiść wobec tego czegoś"
 

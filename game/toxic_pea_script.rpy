@@ -166,7 +166,7 @@ label toxic_pea:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
             $ fight101_przegranko = 0
             luszcz2 "Ufff…"
@@ -426,7 +426,7 @@ label toxic_pea:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
             $ fight131_przegranko = 0
             luszcz2 "Ah… to było.. Niebezpieczne"
@@ -727,7 +727,7 @@ label toxic_pea:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
             $ fight141_przegranko = 0
             toxic "Dobra robota, kociaku"
@@ -991,7 +991,7 @@ label toxic_pea:
                                     $ tarczownik_hp += 1
                                     $ tarczownik_sp += 2
                     queue sound "audio/sfx/lewelek.mp3"
-                    "*Poziom twojej drużyny się podniósł!*"
+                    "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
             $ fight151_przegranko = 0
             luszcz2 "Ah…. Całe szczęście…"

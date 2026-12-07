@@ -867,7 +867,7 @@ label jezioro:
                                 $ tarczownik_hp += 1
                                 $ tarczownik_sp += 2
                 queue sound "audio/sfx/lewelek.mp3"
-                "*Poziom twojej drużyny się podniósł!*"
+                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
         $ fight181_przegranko = 0
         $ money += 2

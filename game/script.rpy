@@ -935,7 +935,7 @@ label wybory:
     default zyd_wybory = 0
     default braun_wybory = 0
     default burmistrz_wybory = 0
-    default nemeczek_wybory = 0
+    default nemeczek_wybory = 100
     default toxic_pea_wybory = 0
     default tarczownik_wybory = 0
     default urban_wybory = 0
@@ -953,6 +953,7 @@ label wybory:
     default dilbo_wybory = 0
     default tesla_wybory = 0
     default mleczarz_wybory = 0
+    default tata_wybory = 2
 
 # 0 - NIE ZNA, 1-9 - SOCIAL LINK, 10 - ZŁE ZAKOŃCZENIE, 100 - DEAD END
 
@@ -1692,7 +1693,7 @@ label start:
                                 $ tarczownik_hp += 1
                                 $ tarczownik_sp += 2
                 queue sound "audio/sfx/lewelek.mp3"
-                "*Poziom twojej drużyny się podniósł!*"
+                "{i}*Poziom twojej drużyny się podniósł!*{/i}"
 
         $ fight01_przegranko = 0
         ""
