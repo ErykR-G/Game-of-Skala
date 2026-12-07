@@ -5,6 +5,7 @@ define burmistrzzbroja = 0
 label burmistrz:
     label burmistrz1:
         $ burmistrz_social_link = 1
+        $ burmistrz_wybory = 1
         play music "audio/music/senat.mp3"
         scene bg urzad_gminy with fade
         show burmistrz neutral at slightright
@@ -113,7 +114,6 @@ label burmistrz:
         stop sound
         luszcz "Ehhh, znów się w coś wplątałem"
 
-        $ burmistrz_social_link = 1
         if rynek == 1:
             jump rynek
         if sloneczna == 1:
@@ -245,9 +245,9 @@ label burmistrz:
                 luszcz "..."
                 luszcz "wariaty"
 
-                $ burmistrz_wybory = 0
-                $ nemeczek_wybory = 0
                 $ burmistrz_social_link = 10
+                $ burmistrz_wybory = 10
+                $ nemeczek_wybory = 100
 
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
@@ -473,8 +473,8 @@ label burmistrz:
 
                     luszcz "…"
 
-                    $ burmistrz_wybory = 1
-                    $ nemeczek_wybory = 10
+                    $ burmistrz_wybory = 2
+                    $ nemeczek_wybory = 100
                     $ burmistrz_social_link = 2
                     
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
@@ -832,18 +832,20 @@ label burmistrz:
                 luszcz "Oby zły dotyk jednak nie bolał całe życie,,,"
 
                 if burmistrzkill == 0:
+                    $ nemeczek_wybory = 10
                     $ social_links["nemeczek"]["description"] = "HÓJ."
                     $ social_links["nemeczek"]["known"] = True
                     $ social_links["nemeczek"]["background_color"] = "#c01e1e"
                     $ social_links["nemeczek"]["portrait"] = "images/social/nemeczek2.png"
+                else:
+                    $ nemeczek_wybory = 100
 
                 $ social_links["burmistrz"]["description"] = "HÓJ."
                 $ social_links["burmistrz"]["rank"] = 2
                 $ social_links["burmistrz"]["background_color"] = "#c01e1e"
                 $ social_links["burmistrz"]["show_meeting"] = False
 
-                $ burmistrz_wybory = 0
-                $ nemeczek_wybory = 0
+                $ burmistrz_wybory = 10
                 $ burmistrz_social_link = 10
                 
                 jump sloneczna
@@ -985,11 +987,13 @@ label burmistrz:
 
                 if burmistrzkill == 1:
                     all "Tak jest panie generale"
+                    $ nemeczek_wybory = 100
                 else:
                     $ social_links["nemeczek"]["description"] = "HÓJ MU W DUPE."
                     $ social_links["nemeczek"]["known"] = True
                     $ social_links["nemeczek"]["background_color"] = "#c01e1e"
                     $ social_links["nemeczek"]["portrait"] = "images/social/nemeczek2.png"
+                    $ nemeczek_wybory = 10
                     all "Tak jest panie pułkowniku"
 
                 play sound "audio/sfx/fighting.mp3"
@@ -1030,10 +1034,6 @@ label burmistrz:
                 luszcz "Ehhh… strzelam"
 
                 $ burmistrz_wybory = 2
-                if burmistrzkill == 1:
-                    $ nemeczek_wybory = 10
-                else:
-                    $ nemeczek_wybory = 1
                 $ burmistrz_social_link = 2
                 
                 jump sloneczna

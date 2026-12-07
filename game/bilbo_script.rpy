@@ -73,10 +73,10 @@ label bilbo:
 
         luszcz "oo okej"
 
-        bilbo "To jak zabrałbyś się z nami? Swoją drogą nie mamy żadnych predyspozycji do walki będziemy raczej stać obok i patrzeć gdyby coś się działo. Nie chciałbym też podrażnić moich wrażliwych stópek."
-
+        $ bilbo_wybory = 1
         $ social_links["bilbo"]["known"] = True
 
+        bilbo "To jak zabrałbyś się z nami? Swoją drogą nie mamy żadnych predyspozycji do walki będziemy raczej stać obok i patrzeć gdyby coś się działo. Nie chciałbym też podrażnić moich wrażliwych stópek."
         $ config.menu_include_disabled = True
         menu:
             "{i}tak mam czym jechać i możemy to zrobić (5h){/i}" if cybertruck == 1:
@@ -1568,7 +1568,9 @@ label bilbo:
 
                 $ social_links["tesla"]["known"] = True
                 $ social_links["dilbo"]["known"] = True
-
+                
+                $ dilbo_wybory = 10
+                $ tesla_wybory = 100
                 $ cybertruck = 0
                 $ ile_item_fabularne -= 1
 
@@ -1590,6 +1592,8 @@ label bilbo:
                 $ social_links["dilbo"]["known"] = True
                 $ social_links["dilbo"]["background_color"] = "#151515"
                 $ social_links["dilbo"]["portrait"] = "images/social/dilbo2.png"
+                $ dilbo_wybory = 1
+                $ tesla_wybory = 1
 
             scene bg pustelnia5 with fade
             show salmonella neutral at slightleft
@@ -1745,7 +1749,8 @@ label bilbo:
             bilbo "Dobra to jak już po wszystkim"
 
             if stupka >= 2:
-                $ bilbo_social_link = 1
+                $ bilbo_social_link = 2
+                $ bilbo_wybory = 10
                 bilbo "To chciałbym powiedzieć, że..."
                 bilbo "Że nic kurwa nie potrafisz dbać o moje spiękne stópki i że są teraz usrane całe po tej przygodzie"
                 bilbo "Bardzo mnie to drażni i mimo mojej wdzięczności nie będę ukrywał swojego niezadowolenia. Miałeś jedno zadanie i jednego side questa i udało ci się go zawalić. Tego side questa"
@@ -1756,7 +1761,7 @@ label bilbo:
                 bilbo "No może się tu rozstańmy"
 
                 $ social_links["bilbo"]["background_color"] = "#c01e1e"
-                $ social_links["bilbo"]["rank"] = 2
+                $ social_links["bilbo"]["rank"] = social_links["bilbo"]["max_rank"] 
                 $ social_links["bilbo"]["show_meeting"] = False
                 $ social_links["bilbo"]["description"] = "Stópek masować mu nie będę!"
             
@@ -1791,7 +1796,7 @@ label bilbo:
                 $ renpy.pause(0.5)
 
                 $ social_links["bilbo"]["background_color"] = "#0a9120"
-                $ social_links["bilbo"]["rank"] = 2
+                $ social_links["bilbo"]["rank"] = social_links["bilbo"]["max_rank"] 
                 $ social_links["bilbo"]["show_meeting"] = False
                 $ social_links["bilbo"]["description"] = "Nie każde złoto jasno błyszczy, nie każdy błądzi, kto wędruje."
                 
@@ -1805,6 +1810,7 @@ label bilbo:
                 play music "audio/music/natura.mp3"
 
                 stop sound
+                $ bilbo_wybory = 2
                 $ bilbo_social_link = 2
                 
             
@@ -1813,8 +1819,6 @@ label bilbo:
             bilbo "Dziękuję pozdrawiam nazwajem ppapapapapapa"
 
             dilbo "Żegnam serdecznie ciebie nie ma dla mnie miejsca w niebie"
-
-            $ bilbo_social_link = 1
 
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"

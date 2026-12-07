@@ -24,6 +24,8 @@ label mleczarz:
                     luszcz "Dostarczyć coś komuś?"
                     mleczarz "Zamówienie na granicy. Wielki mur. Chyba."
 
+                    $ mleczarz_wybory = 1
+
                     $ social_links["mleczarz"]["known"] = True
                     $ social_links["mleczarz"]["description"] = "Mam dostarczyć krówkę..."
                     $ social_links["mleczarz"]["location"] = "Granica"
@@ -293,6 +295,7 @@ label mleczarz:
 
             luszcz "Będę tęsknić, kruwkomleczażu."
             $ mleczarz_social_link = 7
+            $ mleczarz_wybory = 2
             if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                 play music "audio/music/pole.mp3"
             else:

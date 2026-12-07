@@ -108,8 +108,8 @@ label duda:
                 luszcz "to nie mój problem, mam ważniejsze żeczy do roboty"
                 luszcz "adios żartownisiu"
 
-                $ duda_social_link = 10
-                $ duda_wybory = 0
+                $ duda_social_link = 100
+                $ duda_wybory = 100
                 $ social_links["duda"]["description"] = "Adios żartownisiu"
                 $ social_links["duda"]["known"] = True
                 $ social_links["duda"]["background_color"] = "#770808"
@@ -298,7 +298,7 @@ label duda:
                     luszcz "do nie widzenia"
 
                     $ duda_social_link = 10
-                    $ duda_wybory = 1
+                    $ duda_wybory = 10
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"

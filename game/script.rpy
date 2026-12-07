@@ -928,7 +928,9 @@ label prolog_decyzje:
     default gotka_poznanie = 0
     default ofiara = 0
 
+# 0 - NIE BO NIE ZNA, 1 - 50/50, 2 - ZAGŁOSUJE NA TAK, 10 - ZAGŁOSUJE NA NIE, 100 - NIE ŻYJE
 label wybory:
+    default allozaur_wybory = 0
     default eminem_wybory = 0
     default zyd_wybory = 0
     default braun_wybory = 0
@@ -941,13 +943,18 @@ label wybory:
     default babcia_wybory = 0
     default krystian_wybory = 0
     default piotrek_wybory = 0
-    default kosc_wybory = 10
+    default kosc_wybory = 100
     default trump_wybory = 0
     default gotka_wybory = 0
     default kazuma_wybory = 0
     default duda_wybory = 0
     default yusuke_wybory = 0
     default bilbo_wybory = 0
+    default dilbo_wybory = 0
+    default tesla_wybory = 0
+    default mleczarz_wybory = 0
+
+# 0 - NIE ZNA, 1-9 - SOCIAL LINK, 10 - ZŁE ZAKOŃCZENIE, 100 - DEAD END
 
 label social_links:
     default zyd_social_link = 0

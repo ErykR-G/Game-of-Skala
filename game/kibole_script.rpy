@@ -143,7 +143,7 @@ label kibole:
                     luszcz "Ah te kluby."
 
                     $ krystian_wybory = 2
-                    $ piotrek_wybory = 0
+                    $ piotrek_wybory = 10
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"
@@ -426,7 +426,7 @@ label kibole:
 
                         $ fight121_przegranko = 0
                         luszcz "Nienawidzę piłki nożnej."
-                        $ krystian_wybory = 0
+                        $ krystian_wybory = 10
                         $ piotrek_wybory = 2
 
                         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
@@ -463,8 +463,8 @@ label kibole:
 
                     luszcz "Chryste, ale dodge."
 
-                    $ krystian_wybory = 0
-                    $ piotrek_wybory = 0
+                    $ krystian_wybory = 10
+                    $ piotrek_wybory = 10
 
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                         play music "audio/music/pole.mp3"

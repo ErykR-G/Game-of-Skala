@@ -108,7 +108,7 @@ label silver_sextape:
         tasma "W takim razie do zobaczenia, Macieju."
 
         $ silver_sextape_social_link = 1
-        $ silver_sextape_wybory = 0
+        $ silver_sextape_wybory = 1
         jump sklep_monopolowy
     
     label silver_sextape2:
@@ -337,7 +337,7 @@ label silver_sextape:
                     play music "audio/music/pole_noc.mp3"
 
                 $ silver_sextape_social_link = 10
-                $ silver_sextape_wybory = 0
+                $ silver_sextape_wybory = 10
 
                 jump sloneczna
 
@@ -348,7 +348,6 @@ label silver_sextape:
         luszcz "Przyjemność po mojej stronie."
 
         $ silver_sextape_social_link = 2
-        $ silver_sextape_wybory = 1
 
         if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
             play music "audio/music/pole.mp3"
@@ -627,7 +626,7 @@ label silver_sextape:
 
                     $ social_links["tasma"]["description"] = "..."
                     $ social_links["tasma"]["background_color"] = "#c01e1e"
-
+                    $ silver_sextape_wybory = 10
                     luszcz "eh…."
 
                     jump sloneczna2
@@ -642,7 +641,7 @@ label silver_sextape:
 
                     $ social_links["tasma"]["description"] = "Bez testów DNA nic nie płacę!"
                     $ social_links["tasma"]["background_color"] = "#c01e1e"
-
+                    $ silver_sextape_wybory = 10
 
                     luszcz "eh…"
 

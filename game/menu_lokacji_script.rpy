@@ -1101,7 +1101,7 @@ label menu_lokacji:
                     $ piwnicax = 0
                     if harambe_social_link == 2 and kosc_social_link == 3 and cialo == 0:
                         $ piwnicax += 1
-                        "{i}Piwnica eminema, w której go pokonalismy i uratowaliśmy Cida{/i}"
+                        "{i}Piwnica Eminema, w której go pokonalismy i uratowaliśmy Cida{/i}"
                         "{i}Może jego zwłoki się nadadzą do rytuału...{/i}"
                     
                     if piwnicax == 0:

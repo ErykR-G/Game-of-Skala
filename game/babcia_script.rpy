@@ -470,6 +470,7 @@ label babcia:
         $ social_links["babcia"]["rank"] = 3
         $ social_links["babcia"]["description"] = "Nie każdy rasista jest zły, tak jak nie każdy ksiądz lubi dzieci — niektórym wystarczą ministranci."
         $ social_links["babcia"]["show_meeting"] = False
+        $ babcia_social_link = 3
         show social_credits zorder 15 with dissolve
         $ renpy.pause(2.5)
         hide social_credits with dissolve

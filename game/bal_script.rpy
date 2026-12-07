@@ -163,16 +163,6 @@ label bal:
                 jump granica
     
     label bal2:
-        stop music
-        hide screen global_eq_key
-        hide screen clock
-        scene brak_bal with fade
-        $ renpy.pause(10.0)
-        $ timer = 9990
-        show screen global_eq_key
-        show screen clock
-        jump spanko
-
         $ timer = 9870
         stop music
         scene bg black with fade
@@ -1124,7 +1114,7 @@ label bal:
 
                     luszcz "wtf, w sensie rub co chceż"
 
-                    yusuku "Dzięki mistrzu!"
+                    yusuke "Dzięki mistrzu!"
 
                     luszcz "..."
 
@@ -1409,7 +1399,7 @@ label bal:
 
                         luszcz "wtf, w sensie rub co chceż"
 
-                        yusuku "Dzięki mistrzu!"
+                        yusuke "Dzięki mistrzu!"
 
                         luszcz "..."
 
@@ -1428,7 +1418,7 @@ label bal:
                     "{b}Żyd{/b}" if zyd_sojusznik == 1:
                         hide eminem
                         hide kazuma 
-                        hide zyd
+                        hide yusuke
                         hide urban 
                         hide tarczownik 
                         show luszcz bal at slightleft
@@ -1494,7 +1484,7 @@ label bal:
                         hide eminem
                         hide kazuma 
                         hide zyd
-                        hide urban 
+                        hide yusuke 
                         hide tarczownik 
                         show luszcz bal at slightleft
                         show urban neutral at slightright
@@ -1548,7 +1538,7 @@ label bal:
                         hide kazuma 
                         hide zyd
                         hide urban 
-                        hide tarczownik 
+                        hide yusuke
                         show luszcz bal at slightleft
                         show tarczownik neutral at slightright
 
