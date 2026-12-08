@@ -5623,7 +5623,136 @@ label bal:
         gotka "“Bardziej umięśnionego”"
 
     label btask3:
-        ""
+        $ btask3 = 1
+        stop music
+        scene bg black with fade
+        scene bg bal6 with fade
+        $ timer += 15
+        play music "audio/music/sonata11.mp3"
+        $ renpy.music.set_volume(1.0, delay=0.3)
+
+        show luszcz bal at left
+
+        luszcz "No i gdzie jest Pan Premier?"
+
+        show tusk neutral at slightright
+
+        tusk "O przyszedłeś młody, choć tu szybko, bo mamy sytuacje awaryjną!"
+
+        show luszcz bal at slightleft
+
+        tusk "Otóż więc eeee dostaliśmy od szanownego pana ambasadora Japonii traktat gospodarczy do podpisania"
+        tusk "Tylko, jest taki drobniutki problem, że…"
+
+        show nawrocki neutral right at left
+        show luszcz bal right at center
+        show tusk neutral at right
+
+        nawrocki "Cały jest zapisany w jakimś Bing Chilling i nie wiemy co tu pisze!"
+
+        luszcz "A potrzebujecie wiedzieć co tu pisze?"
+        luszcz "Przecież wystarczy podpisać"
+
+        nawrocki "Nein! Ja nic nie podpisuję w ciemno!"
+
+        tusk "W jasno również…"
+        tusk "Ale przynajmniej szybko łapiesz słówka"
+
+        nawrocki "…"
+
+        tusk "Dobrze, ale wracając do tematu to nie, nie możemy podpisać tego w ciemno!"
+        tusk "Musimy chociaż zachowywać pozory poważnego państwa"
+
+        luszcz "…"
+        luszcz "Ehhh niech będzie, pokażcie mnie to"
+
+        nawrocki "Łap młody"
+
+        "{i}*Nawrocki poddaje traktat Łuszczowi*{/i}" 
+
+        luszcz "({font=fonts/NotoSansTC-Regular.ttf}日本とポーランドの間の貿易条約{/font})"
+
+        luszcz "(Awww shit, to chyba jakiś upośledzony chiński jest)"
+
+        luszcz "Emmm, panowie, bo to chyba jednak nie jest język chiński..."
+
+        tusk "Wierzymy, że Ci się uda!"
+
+        nawrocki "Dasz rade synu!"
+
+        luszcz "..."
+
+        luszcz "(Chyba muszę sobie jakoś z tym poradzić)"
+        luszcz "(Przynajmniej część krzaczków wygląda tak samo jak w słowniku)"
+        luszcz "(typu w zdaniu {font=fonts/NotoSansTC-Regular.ttf}アニメの30%はポーランド語になります。{/font} jest, aż JEDEN znaczek, który znam!)"
+        luszcz "(I jest to znaczek na język, więc z łatwością mogę się domyśleć, że w zdaniu chodzi o to, aby Polska...)"
+
+        menu:
+            "wysłała 30% polskich dzieci do Japonii na przymusową naukę języka!":
+                luszcz "(wysłała 30% polskich dzieci do Japonii na przymusową naukę języka!)"
+                luszcz "(Tak to jest to.)"
+
+                luszcz "Ekheem"
+                luszcz "Musimy wysłać 30% polskich dzieci do Japonii na przymusową naukę języka!"
+
+                tusk "30%!?"
+                tusk 'Ufff myślałem, że bedzie gorzej.'
+
+                nawrocki "No 30% to do przeżycia!"
+                nawrocki "Czytaj co tam dalej zapisali!"
+
+                luszcz "..."
+
+            "przetłumaczyła 30% anime na język polski!":
+                luszcz "(przetłumaczyła 30% anime na język polski!)"
+                luszcz "(Tak to jest to.)"
+
+                luszcz "Ekheem"
+                luszcz "Musimy przetłumaczyła 30% anime na język polski!"
+
+                tusk "Naprawde to tam napisali?"
+
+                nawrocki "Komu to potrzebne?"
+
+                tusk "A dlaczego?"
+
+                luszcz "..."
+
+            "zaczeła obowiązkowo nauczać japońskiego w szkołach!":
+                luszcz "(zaczeła obowiązkowo nauczać japońskiego w szkołach!)"
+                luszcz "(A 30% to eeee na dobry początek czy coś)"
+                luszcz "(Tak to jest to.)"
+
+                luszcz "Ekheem"
+                luszcz "Musimy zacząć obowiązkowo nauczać japońskiego w szkołach!"
+
+                nawrocki "Ooo mówił mi o tym Trump coś kiedyś"
+
+                tusk "No, było coś, że był w jakiejś Szwajcarii i mówił, że dzięki USA nie mówimy po niemiecku czy japońsku"
+                tusk "Ale najwyraźniej się przejęzyczył"
+
+                nawrocki "Nawet najlepszym się zdarza."
+
+                tusk "Dobra, da się to ogarnąć, czytaj co jest dalej"
+
+                luszcz "..."
+
+            "zamkneła 30% ludzi mówiących po ukraińsku w obozach koncentracyjnych!":
+                luszcz "(zamkneła 30% ludzi mówiących po ukraińsku w obozie koncentracyjnym!)"
+                luszcz "(Tak to jest to na 100%.)"
+
+                luszcz "Ekheem"
+                luszcz "Musimy zamknąć 30% ludzi mówiących po ukraińsku w obozach koncentracyjnych!"
+
+                nawrocki "HELL YEAH!"
+                nawrocki "Podobają mi się ci Japończycy!"
+
+                tusk "Ehhh, skoro tak ładnie proszą to kim jestem, by im odmówić"
+
+                luszcz "..."
+
+
+
 
     tata "O synu jesteś!"
     tata "Potrzebuję Cię na chwilę"
@@ -6091,6 +6220,7 @@ label bal:
 
             "{i}Zauważyłeś uznanie w oczach Macieja Maciaka{/i}"
     
+    $ timer += 15
     show maciak neutral at center 
     mac "Dziękuję bardzo wszystkim uczestniką debaty."
     mac "Teraz my jako rzyri będziemy potrzebowali 5 minut na konsultacje i ogłosimy kto zwyciężył!"
