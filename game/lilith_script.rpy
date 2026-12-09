@@ -383,8 +383,7 @@ label lilith:
                             lilith "jesteś obrzydliwy kurwa japierdole masz te 14 złotych za kickstartera i nie chcę Ciebie więcej widzieć na oczy"
 
                             $ money += 1
-
-                            "{i}*dostajesz 1 portfel do ekwipunku*{/i}"
+                            "{i}*1 Portfel został dodany do ekwipunku*{/i}"
 
                             hide lilith
                             show luszcz neutral right at center

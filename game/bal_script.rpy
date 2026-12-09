@@ -20,6 +20,11 @@ default btask4 = 0
 
 default zapro = 0
 
+default traktat = 0
+default nein = 0
+default negocjator = 0
+default eksmisja = -1
+
 define fastfade = Fade(0.35, 0.0, 0.35)
 
 default putinp = 0
@@ -4594,13 +4599,16 @@ label bal:
                 luszcz "(Pójdę zobaczyć po co wzywa mnie Ambasador)"
                 jump btask1
             
+            "{b}Spotkaj się z Premierem{/b}" if 9930 <= timer <= 9945 and slownik == 1 and nein == 0 and btask3 == 0:
+                luszcz "(Pójdę zobaczyć po co wzywa mnie Premier)"
+                jump btask3
+            
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
                 ""
                 jump btask2
             
             "{b}Spotkaj się z Naofumim{/b}" if 9900 <= timer <= 9915 and tarczownik_sojusznik == 1 and gotka_social_link < 10:
                 ""
-                jump btask3
             
             "{b}Spotkaj się z Żydem{/b}" if timer >= 9915 and timer <= 9930 and zyd_sojusznik == 1 and grzegorz == 1:
                 ""
@@ -4611,7 +4619,7 @@ label bal:
                 jump bal4
 
     label bal4:
-        
+        "stolik"
 
 
 
@@ -5068,6 +5076,7 @@ label bal:
                                     luszcz "wtf? co to było?"
                                 
                                 "{b}Nie zgadzaj się{/b}":
+                                    $ nein = 1
                                     luszcz "Nie"
 
                                     tusk "Jak to nie?"
@@ -5084,6 +5093,7 @@ label bal:
                                     luszcz "wtf? co to było?"
                                 
                                 "{b}Negocjuj{/b}":
+                                    $ negocjator = 1
                                     luszcz "To za mało, więcej to ja dostaje kieszonkowego"
                                     luszcz "4 portfele i ci pomoge"
 
@@ -5363,6 +5373,7 @@ label bal:
                                     luszcz "wtf? co to było?"
                                 
                                 "{b}Nie zgadzaj się{/b}":
+                                    $ nein = 1
                                     luszcz "Nie"
 
                                     tusk "Jak to nie?"
@@ -5379,6 +5390,7 @@ label bal:
                                     luszcz "wtf? co to było?"
                                 
                                 "{b}Negocjuj{/b}":
+                                    $ negocjator = 1
                                     luszcz "To za mało, więcej to ja dostaje kieszonkowego"
                                     luszcz "4 portfele i ci pomoge"
 
@@ -5656,6 +5668,9 @@ label bal:
         nawrocki "Nein! Ja nic nie podpisuję w ciemno!"
 
         tusk "W jasno również…"
+
+        show luszcz bal
+    
         tusk "Ale przynajmniej szybko łapiesz słówka"
 
         nawrocki "…"
@@ -5666,15 +5681,19 @@ label bal:
         luszcz "…"
         luszcz "Ehhh niech będzie, pokażcie mnie to"
 
+        show luszcz bal right
+
         nawrocki "Łap młody"
 
         "{i}*Nawrocki poddaje traktat Łuszczowi*{/i}" 
 
-        luszcz "({font=fonts/NotoSansTC-Regular.ttf}日本とポーランドの間の貿易条約{/font})"
+        luszcz "({font=fonts/NotoSansJP-VariableFont_wght.ttf}日本とポーランドの間の貿易条約{/font})"
 
         luszcz "(Awww shit, to chyba jakiś upośledzony chiński jest)"
 
         luszcz "Emmm, panowie, bo to chyba jednak nie jest język chiński..."
+
+        show luszcz bal
 
         tusk "Wierzymy, że Ci się uda!"
 
@@ -5684,31 +5703,32 @@ label bal:
 
         luszcz "(Chyba muszę sobie jakoś z tym poradzić)"
         luszcz "(Przynajmniej część krzaczków wygląda tak samo jak w słowniku)"
-        luszcz "(typu w zdaniu {font=fonts/NotoSansTC-Regular.ttf}アニメの30%はポーランド語になります。{/font} jest, aż JEDEN znaczek, który znam!)"
+        luszcz "(typu w zdaniu {font=fonts/NotoSansJP-VariableFont_wght.ttf}アニメの30%%はポーランド語になります。{/font} jest, aż JEDEN znaczek, który znam!)"
         luszcz "(I jest to znaczek na język, więc z łatwością mogę się domyśleć, że w zdaniu chodzi o to, aby Polska...)"
 
         menu:
-            "wysłała 30% polskich dzieci do Japonii na przymusową naukę języka!":
-                luszcz "(wysłała 30% polskich dzieci do Japonii na przymusową naukę języka!)"
+            "{b}wysłała 30%% polskich dzieci do Japonii na przymusową naukę języka!{/b}":
+                luszcz "(wysłała 30%% polskich dzieci do Japonii na przymusową naukę języka!)"
                 luszcz "(Tak to jest to.)"
 
                 luszcz "Ekheem"
-                luszcz "Musimy wysłać 30% polskich dzieci do Japonii na przymusową naukę języka!"
+                luszcz "Musimy wysłać 30%% polskich dzieci do Japonii na przymusową naukę języka!"
 
-                tusk "30%!?"
+                tusk "30%%!?"
                 tusk 'Ufff myślałem, że bedzie gorzej.'
 
-                nawrocki "No 30% to do przeżycia!"
+                nawrocki "No 30%% to do przeżycia!"
                 nawrocki "Czytaj co tam dalej zapisali!"
 
                 luszcz "..."
 
-            "przetłumaczyła 30% anime na język polski!":
-                luszcz "(przetłumaczyła 30% anime na język polski!)"
+            "{b}przetłumaczyła 30%% anime na język polski!{/b}":
+                $ traktat += 1
+                luszcz "(przetłumaczyła 30%% anime na język polski!)"
                 luszcz "(Tak to jest to.)"
 
                 luszcz "Ekheem"
-                luszcz "Musimy przetłumaczyła 30% anime na język polski!"
+                luszcz "Musimy przetłumaczyła 30%% anime na język polski!"
 
                 tusk "Naprawde to tam napisali?"
 
@@ -5718,9 +5738,9 @@ label bal:
 
                 luszcz "..."
 
-            "zaczeła obowiązkowo nauczać japońskiego w szkołach!":
+            "{b}zaczeła obowiązkowo nauczać japońskiego w szkołach!{/b}":
                 luszcz "(zaczeła obowiązkowo nauczać japońskiego w szkołach!)"
-                luszcz "(A 30% to eeee na dobry początek czy coś)"
+                luszcz "(A 30%% to eeee na dobry początek czy coś)"
                 luszcz "(Tak to jest to.)"
 
                 luszcz "Ekheem"
@@ -5737,19 +5757,383 @@ label bal:
 
                 luszcz "..."
 
-            "zamkneła 30% ludzi mówiących po ukraińsku w obozach koncentracyjnych!":
-                luszcz "(zamkneła 30% ludzi mówiących po ukraińsku w obozie koncentracyjnym!)"
-                luszcz "(Tak to jest to na 100%.)"
+            "{b}zamkneła 30%% ludzi mówiących po ukraińsku w obozach koncentracyjnych!{/b}":
+                luszcz "(zamkneła 30%% ludzi mówiących po ukraińsku w obozie koncentracyjnym!)"
+                luszcz "(Tak to jest to na 100%%.)"
 
                 luszcz "Ekheem"
-                luszcz "Musimy zamknąć 30% ludzi mówiących po ukraińsku w obozach koncentracyjnych!"
+                luszcz "Musimy zamknąć 30%% ludzi mówiących po ukraińsku w obozach koncentracyjnych!"
 
                 nawrocki "HELL YEAH!"
                 nawrocki "Podobają mi się ci Japończycy!"
 
                 tusk "Ehhh, skoro tak ładnie proszą to kim jestem, by im odmówić"
+                tusk "Dajesz kolejne!"
 
                 luszcz "..."
+        
+        luszcz "({font=fonts/NotoSansJP-VariableFont_wght.ttf}ポーランドはロリの輸出を増やすだろう。{/font})"
+        luszcz "(Tu jest trochę lepiej, bo są, aż 3 słówka z rozmówek!)"
+        luszcz "({font=fonts/NotoSansJP-VariableFont_wght.ttf}輸{/font} oznacza stracić, {font=fonts/NotoSansJP-VariableFont_wght.ttf}出{/font} oznacza na zewnatrz, a {font=fonts/NotoSansJP-VariableFont_wght.ttf}増{/font} oznacza zwiększyć.)"
+        luszcz "(Tylko, że 2 pierwsze tworzą jedno słowo które zapewne oznacza...)"
+
+        menu:
+            "{b}dokonać egzekucji!{/b}":
+                luszcz "(dokonać egzekucji!)"
+                luszcz "(Co sprawia, że całe zdanie znaczy...)"
+                menu:
+                    "{b}Polska musi zwiekszyć ilość egzekucji chińczyków!{/b}":
+                        luszcz "Polska musi zwiekszyć ilość egzekucji chińczyków!"
+
+                        tusk "Spoko, da się zrobić"
+
+                        nawrocki "Nie robią kebabów więc mogą wypierdalać!"
+
+                        luszcz "..."
+
+                    "{b}Polska musi zwiekszyć ilość egzekucji niemców!{/b}":
+                        $ traktat += 1
+                        luszcz "Polska musi zwiekszyć ilość egzekucji niemców!"
+
+                        tusk "Nie ma opcji! Swoich nie tykamy!"
+
+                        nawrocki "Donek, ale skoro Japończycy nas o to proszą..."
+
+                        tusk "Nie ma opcji! Po moim trupie!"
+
+                        nawrocki "..."
+
+                        luszcz "..."
+
+            "{b}eksport!{/b}":
+                luszcz "(eksport!)"
+                luszcz "(Co sprawia, że całe zdanie znaczy...)"
+                menu:
+                    "{b}Polska musi zwiekszyć eksport loli!{/b}":
+                        $ traktat += 1
+                        luszcz "Polska musi zwiekszyć eksport loli!"
+
+                        nawrocki "Loli!? Nie da rady!"
+                        nawrocki "Trump mnie ostatnio poprosił o dostawę, bo nową wyspę zakładają."
+                        nawrocki "Więcej loli nie wyrobimy...."
+
+                        luszcz "..."
+
+                    "{b}Polska musi zwiekszyć eksport buraków cukrowych!{/b}":
+                        luszcz "Polska musi zwiekszyć eksport buraków cukrowych!"
+
+                        tusk "HELL YEAH! Jebać buraki cukrowe!"
+
+                        nawrocki "Real, kto lubi w ogóle to gówno!"
+
+                        luszcz "..."
+
+            "{b}przegrać!{/b}":
+                luszcz "(przegrać!)"
+                luszcz "(Co sprawia, że całe zdanie znaczy...)"
+                menu:
+                    "{b}Polska musi częściej przegrywać z Japonią w piłkę nożną!{/b}":
+                        luszcz "Polska musi częściej przegrywać z Japonią w piłkę nożną!"
+
+                        nawrocki "Nie musieli tego pisać w traktacie, my z wszystkimi przegrywamy..."
+
+                        tusk "Prawda, ten punkt to żaden problem..."
+
+                        luszcz "..."
+
+                    "{b}Polska musi częściej przegrywać z Japonią w siatkówkę!{/b}":
+                        $ traktat += 1
+                        luszcz "Polska musi częściej przegrywać z Japonią w siatkówkę!"
+
+                        tusk "Nie ma opcji! W tym jednym sporcie jesteśmy dobrzy to niech nam go zostawią!"
+
+                        nawrocki "Wara od polskiej siatkówki!"
+
+                        luszcz "..."
+            
+        luszcz "(Dobra, ostatni punkt został!)"
+        luszcz "({font=fonts/NotoSansJP-VariableFont_wght.ttf}Braunが日本に来る{/font})"
+        luszcz "(Chwila co tu robi Braun? WTF)"
+        luszcz "(Muszę to pilnie przetłumaczyć!)"
+        luszcz "({font=fonts/NotoSansJP-VariableFont_wght.ttf}日{/font} oznacza słońce, {font=fonts/NotoSansJP-VariableFont_wght.ttf}本{/font} oznacza siedzibę, a {font=fonts/NotoSansJP-VariableFont_wght.ttf}来{/font} oznacza przybyć.)"
+        luszcz "(Braun przybędzie do siedziby słońca?)"
+        luszcz "(Czym jest siedziba słońca!)"
+
+        menu:
+            "{b}kosmos!{/b}":
+                luszcz "(kosmos!)"
+
+                luszcz "Według ostateniego zapisu Braun musi zostać wysłany w kosmos!"
+
+                tusk "W kosmos? Może być ciężko z naszym programem kosmicznym..."
+                tusk "I czemu akurat Braun?"
+
+                nawrocki "Nie marudź tyle, damy rade!"
+                nawrocki "POLAND CAN INTO SPACE!"
+                nawrocki "chyba"
+
+                tusk "Ehhh, to da się ogarnąć..."
+
+                luszcz "..."
+
+            "{b}żarówka!{/b}":
+                luszcz "(żarówka!)"
+
+                luszcz "Według ostateniego zapisu Braun musi przybyć do żarówki!"
+
+                nawrocki "Jakiej kurwa ŻARÓWKI?"
+
+                tusk "I czemu niby Braun?"
+
+                luszcz "Nie zabijajcie posłańca, ja tylko mówię co tu pisze!"
+
+                tusk "Ehhh, coś się chyba z tym da ogarnąć..."
+
+                luszcz "..."
+
+            "{b}Japonia!{/b}":
+                $ traktat += 1
+                $ eksmisja += 1
+                luszcz "(Japonia!)"
+
+                luszcz "Według ostateniego zapisu Braun musi przybyć do Japonii!"
+
+                nawrocki "Nie ma opcji! Skarbów narodowych się nie eksportuje!"
+
+                tusk "Dokładnie tak! Braun tylko dla polaków!"
+
+                luszcz "..."
+
+        if traktat == 0:
+            tusk "Dobra, skoro to wszystko to chyba nie ma żadnego problemu i można to podpisać"
+
+            nawrocki "Zgadzam się, zróbmy to dla dobra polski!"
+
+            "{i}*Tusk i Nawrocki podpisują traktat*{/i}"
+
+            if crac == 0:
+                tusk "Dziękuję Ci za pomoc młody człowieku!"
+                tusk "Masz tu portfel w ramach podziękowania."
+
+                $ money += 1
+                "{i}*1 Portfel został dodany do ekwipunku*{/i}"
+
+                luszcz "Dziękuję panie premierze"
+                luszcz "Niech moc będzie z tobą!"
+
+            else:
+                tusk "Dobra Karol ty idź zanieść traktat Ambasadorowi, a ja porozmawiam sobie z naszym wspaniałym tłumaczem"
+
+                nawrocki "..."
+                nawrocki "Skoro, tak chcesz..."
+                hide nawrocki 
+                show luszcz bal at slightleft 
+                show tusk neutral at slightright
+
+                if negocjator == 1:
+                    tusk "To tak jak ustalaliśmy masz tu 2 portfele i spadaj!"
+
+                    $ money += 2
+                    "{i}*2 Portfel został dodany do ekwipunku*{/i}"
+                
+                else:
+                    tusk "To tak jak ustalaliśmy masz tu 1 portfel i spadaj!"
+
+                    $ money += 1
+                    "{i}*1 Portfel został dodany do ekwipunku*{/i}"
+                
+                menu: 
+                    "{b}Powiedz, że chcesz więcej{/b}":
+                        luszcz "chcem wiencej"
+                        if smolensklil == 1:
+                            tusk "Odejdź zanim cię stłu...!"
+
+                            luszcz "Co robił Pan 10 kwietnia 2010 roku?"
+
+                            tusk "Emmmm, nic niezwykłego"
+
+                            luszcz "Panie Tusku ja wiem"
+                            luszcz "To Pan zasadził niewidzialne brzozy, w które uderzył Tupolew!"
+
+                            tusk "Jezus maria"
+                            tusk "ciszej, ciszej!"
+                            tusk "Masz!"
+
+                            $ money += 5
+                            "{i}*do ekwipunku zostało dodane 5 portfeli*{/i}"
+
+                            tusk "I spadaj z tąd w tej chwili!"
+
+                            luszcz "Interesy z Panem Premierem to czysta przyjemność!"
+                        
+                        else:
+                            tusk "A w łeb chcesz?"
+                            tusk "Nic już więcej nie dostaniesz, możesz spływać!"
+
+                            luszcz "..."
+                            luszcz "Bleeee..."
+                    
+                    "{b}Oddejdź{/b}":
+                        luszcz "Interesy z Panem Premierem to czysta przyjemność!"
+        else:
+            if traktat == 1:
+                $ eksmisja += 1
+                nawrocki "Nie możemy tego podpisać z takimi rzeczami jakie się tu znajdują!"
+
+                tusk "Oj Karolu, Karolu już nie przesadzaj"
+                tusk "Dyplomacja to sztuka konpremisów"
+                tusk "My coś dajemy od siebie, a w zamian... a w zamian..."
+                tusk "Napewno coś dostaniemy!"
+
+                nawrocki "..."
+                nawrocki "No dobrze, zgadzam się, zróbię to dla dobra polski!"
+
+                tusk "No i klasa!"
+
+                "{i}*Tusk i Nawrocki podpisują traktat*{/i}"
+
+                if crac == 0:
+                    tusk "Dziękuję Ci za pomoc młody człowieku!"
+                    tusk "Masz tu portfel w ramach podziękowania."
+
+                    $ money += 1
+                    "{i}*1 Portfel został dodany do ekwipunku*{/i}"
+
+                    luszcz "Dziękuję panie premierze"
+                    luszcz "Niech moc będzie z tobą!"
+
+                else:
+                    tusk "Dobra Karol ty idź zanieść traktat Ambasadorowi, a ja porozmawiam sobie z naszym wspaniałym tłumaczem"
+
+                    nawrocki "..."
+                    nawrocki "Skoro, tak chcesz..."
+                    hide nawrocki 
+                    show luszcz bal at slightleft 
+                    show tusk neutral at slightright
+
+                    if negocjator == 1:
+                        tusk "To tak jak ustalaliśmy masz tu 2 portfele i spadaj!"
+
+                        $ money += 2
+                        "{i}*2 Portfel został dodany do ekwipunku*{/i}"
+                    
+                    else:
+                        tusk "To tak jak ustalaliśmy masz tu 1 portfel i spadaj!"
+
+                        $ money += 1
+                        "{i}*1 Portfel został dodany do ekwipunku*{/i}"
+                    
+                    menu: 
+                        "{b}Powiedz, że chcesz więcej{/b}":
+                            luszcz "chcem wiencej"
+                            if smolensklil == 1:
+                                tusk "Odejdź zanim cię stłu...!"
+
+                                luszcz "Co robił Pan 10 kwietnia 2010 roku?"
+
+                                tusk "Emmmm, nic niezwykłego"
+
+                                luszcz "Panie Tusku ja wiem"
+                                luszcz "To Pan zasadził niewidzialne brzozy, w które uderzył Tupolew!"
+
+                                tusk "Jezus maria"
+                                tusk "ciszej, ciszej!"
+                                tusk "Masz!"
+
+                                $ money += 5
+                                "{i}*do ekwipunku zostało dodane 5 portfeli*{/i}"
+
+                                tusk "I spadaj z tąd w tej chwili!"
+
+                                luszcz "Interesy z Panem Premierem to czysta przyjemność!"
+                            
+                            else:
+                                tusk "A w łeb chcesz?"
+                                tusk "Nic już więcej nie dostaniesz, możesz spływać!"
+
+                                luszcz "..."
+                                luszcz "Bleeee..."
+                        
+                        "{b}Oddejdź{/b}":
+                            luszcz "Interesy z Panem Premierem to czysta przyjemność!"
+
+            else:
+                if traktat == 2:
+                    tusk "Co to za beznadziejny traktat dostaliśmy!?"
+                    tusk "Ja tego nie podpiszę!"
+
+                    nawrocki "Ja również!"
+
+                    tusk "Chodź Karol, idziemy do Ambasadora wynegocjowac inny, bo ten jest do dupy"
+
+                    nawrocki "Racja!"
+
+                    if crac == 0:
+                        hide tusk 
+                        hide nawrocki
+
+                        luszcz "..."
+                        luszcz "Ehhh, i tak się kończy harowanie bez umowy o prace..."
+
+                    else:
+                        luszcz "Panie Premierze, ale pan obiecał mi zapłatę!"
+
+                        tusk "A no coś było!"
+
+                        tusk "Masz tu portfel, a my idziemy!"
+
+                        $ money += 1
+                        "{i}*1 Portfel został dodany do ekwipunku*{/i}"
+
+                        if negocjator == 1:
+                            luszcz "Ale miały być..."
+
+                            hide tusk 
+                            hide nawrocki 
+
+                            luszcz "...dwa"
+                            luszcz "..."
+                            luszcz "siara"
+                        
+                        else:
+                            hide tusk 
+                            hide nawrocki 
+                            luszcz "..."
+                            luszcz "praca, praca"
+
+                else:
+                    tusk "Skandal!"
+
+                    nawrocki "Skandal!"
+
+                    tusk "Ten azjata zrobił pośmiewisko z narodu polskiego!"
+                    tusk "Tak się nie godzi! Panowie wychodzimy!"
+
+                    nawrocki "Wychodzimy!"
+
+                    if crac == 0:
+                        hide tusk 
+                        hide nawrocki
+
+                        luszcz "..."
+                        luszcz "Ja nigdzie nie idę..."
+                    
+                    else:
+                        luszcz "Ale pan mi jest winny pieniądze..."
+
+                        tusk "Huj w pieniądze, to sprawa wagi państwowej!"
+                        tusk "Nie ma czasu do stracenia!"
+
+                        hide tusk 
+                        hide nawrocki
+
+                        luszcz "..."
+                        luszcz "zostałem oscamowany..."
+
+        scene bg bal7 with fade
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.75, delay=0.3)
+        show luszcz bal at center
 
 
 
@@ -5983,425 +6367,425 @@ label bal:
             "{b}Nie{/b}":
                 luszcz "(Lepiej się nie wychylać...)"
     
-    turek "Czy wiecie, że nawet raz tam kiedyś na pół roku premierem Austro-Węgier został Polak?"
-    turek "Czy to nie jest cudowne!?"
-    turek "Przecież teraz rządzą wami tylko rosyjscy i niemieccy agenci pod przykrywką"
-    turek "A w takich Austro-węgrzech nie będą się musieli z tym ukrywać!"
-    turek "Zróbcie coś dobrego dla nich i wybierzcie Austro-Węgry!"
-    turek "Dziękuję."
+        turek "Czy wiecie, że nawet raz tam kiedyś na pół roku premierem Austro-Węgier został Polak?"
+        turek "Czy to nie jest cudowne!?"
+        turek "Przecież teraz rządzą wami tylko rosyjscy i niemieccy agenci pod przykrywką"
+        turek "A w takich Austro-węgrzech nie będą się musieli z tym ukrywać!"
+        turek "Zróbcie coś dobrego dla nich i wybierzcie Austro-Węgry!"
+        turek "Dziękuję."
 
-    hide turek 
-    show maciak neutral at center 
-    mac "Emmm, dziękujemy za tą przemowe i poprosimy teraz mówce drugiego drużyny opozycji"
+        hide turek 
+        show maciak neutral at center 
+        mac "Emmm, dziękujemy za tą przemowe i poprosimy teraz mówce drugiego drużyny opozycji"
 
-    tata "Dajesz synek, wierzę w Ciebie!"
-    
-    hide maciak 
-    show luszcz bal at center
-    luszcz "Emmmm, eeeee"
-    luszcz "Witam eee wszystkich?"
-    luszcz "Jako drugi mówca eee drużyny opozycji przedstawię teraz nasze argumenty za utworzeniem Republiki Rzymskiej."
-    
-    menu: 
-        "{b}Po pierwsze Republika Rzymska...{/b}"
-
-        "{b}...ma funkcję dyktatora{/b}":
-            $ putinp += 1
-            luszcz "Po pierwsze Republika Rzymska ma funkcję dyktatora"
-            luszcz "Na pierwszy rzut oka może się wydawać, że to nie jest nic dobrego"
-            luszcz "Ale co jeśli ktoś od małego chciał zostać dyktatorem!?"
-            luszcz "Co z takimi ludźmi!?"
-            luszcz "Czy mamy im prawnie zabronić dążenia do tego celu!?"
-            luszcz "NIE!"
-            luszcz "Państwo powinno wspierać swoich obywateli w dążeniu do ich życiowych celów!"
-            luszcz "Dlatego Polska powinna się przekształcić w Republikę Rzymską, aby stać się bardziej inkluzywna!"
-            luszcz "A po drugie!" 
-            luszcz "A pod drugie! To eeee zapomniałem"
-            luszcz "Dziękuję za uwagę czy coś"
-
-            hide luszcz
-
-            "{i}Zauważyłeś uznanie w oczach Władimir Władimirowicz Putin{/i}"
+        tata "Dajesz synek, wierzę w Ciebie!"
         
-        "{b}...to gwarancja dobrobytu i pokoju{/b}":
-            $ maciakp += 1
-            luszcz "Po pierwsze Republika Rzymska to gwarancja dobrobytu i pokoju"
-            luszcz "W Republice Rzymskiej dzięki reformie braci Grakhów każdy będzie miał własne pole i chatke z gówna"
-            luszcz "A dzięki reformie Gajusza Mariusza będziemy mieć silną armie i będzie panował pokój!"
-
-            burmistrz "Emmm, actually 🤓 to reforma Gajusza Mariusza..."
-
-            luszcz "ZAMKNIJ SIĘ!"
-
-            burmistrz "..."
-
-            luszcz "A po drugie!" 
-            luszcz "A pod drugie! To eeee zapomniałem"
-            luszcz "Dziękuję za uwagę czy coś"
-
-            hide luszcz
-
-            "{i}Zauważyłeś uznanie w oczach Macieja Maciaka{/i}"
-        
-        "{b}...była pro-LGBT{/b}":
-            $ kalachp += 1
-            luszcz "Po pierwsze Republika Rzymska była pro-LGBT"
-            luszcz "I say gex to było coś normalnego, a nawet dla niektórych troche cool"
-            luszcz "Co było mega postępowe i co powinniśmy stosować również teraz"
-            luszcz "Dlatego Polska powinna się przekształcić w Republikę Rzymską, aby stać się bardziej inkluzywna!"
-            luszcz "A po drugie!" 
-            luszcz "A pod drugie! To eeee zapomniałem"
-            luszcz "Dziękuję za uwagę czy coś"
-
-            hide luszcz
-
-            "{i}Zauważyłeś uznanie w oczach rapera Ice Wollowkam{/i}"
-        
-        "{b}...szanowała konwencje Genewską{/b}":
-            luszcz "Po pierwsze Republika Rzymska szanowała konwencje Genewską"
-            luszcz "I naprzykład nie używała gazów bojowych ani min przeciwpiechotnych"
-            luszcz "I choć czasami zdarzało się jej łamanie po przez wymordowywanie całych plemion łącznie z kobietami i dziećmi to z założenia nie łamali jej"
-            luszcz "I tak właśnie powinniśmy postępować"
-            luszcz "Dlatego Polska powinna się przekształcić w Republikę Rzymską, aby stać się bardziej cywilizowana!"
-            luszcz "A po drugie!" 
-            luszcz "A pod drugie! To eeee zapomniałem"
-            luszcz "Dziękuję za uwagę czy coś"
-
-            hide luszcz
-
-            "{i}Nikt z rzyri nie zaaragował na twoją wypowiedź...{/i}"
-    
-    show maciak neutral at center 
-    $ timer += 15
-    mac "Dziękuję bardzo mówcy drugiemu drużyny opozycji"
-    mac "Teraz przejdziemy do mówcy trzeciego drużyny propozycji"
-
-    if crac == 1:
-        "{i}...{/i}"
-        "{i}...{/i}"
-        "{i}...{/i}"
-        mac "emmmm haloooo, czy jest z nami w tym pokoju trzeci mówca drużyny propozycji?"
-
-        "{i}...{/i}"
-
-        mac "Ej kapitan co z nim?"
-
-        show mclowicz neutral at slightright
-        show maciak neutral at slightleft
-
-        mclowicz "Emmm, nie wiem mówił, że będzie..."
-
-        mac "Jeśli zaraz się nie zjawi..!"
-
-        nikt "Jestem! Już jestem!"
-
-        hide mclowicz 
-        show krystian neutral at slightright
-        krystian "Przepraszam za spóźnienie, ale strasznie zachlałem i mi się godzinki poomyliły!"
-
-        show putin neutral at left
-
-        putin "Dobre picie nie jest złe"
-
-        mac "Dobra zaczynaj, bo mamy harmonogram!"
-
         hide maciak 
-        hide putin 
-        show krystian neutral at center
-        krystian "Eghhh, emmm no więc tak"
-    
-    else:
-        hide maciak 
-        show krystian neutral at center
-
-        krystian "Eghhh, emmm no więc tak"
-
-    krystian "Nie za bardzo wiem o czym gadała drużyna opozycji, więc ciężko mi się do tego odnieść..."
-    krystian "Ale wiem jakiej jednej rzeczy oni nie wymienili w swojej koncepcji, a mianowicie..."
-    krystian "Wisły!"
-    krystian "Nic nie mówili o Wisełce, bo w Republice Rzymskiej jej nie było!"
-    krystian "W przeciwieństwie do Austro-Węgier, gdzie ten klub powstał i osiągał pierwsze sukcesy!"
-    krystian "Dlatego mili państwo proszę was o głosowanie na Austro-Węgry zamiast na tą przebrzydłą Republike Rzymską!"
-    krystian "Dziękuję."
-    burmistrz "Kurcze dobry był..."
-    burmistrz "musisz się teraz postarać tato łuszcza"
-
-    hide krystian
-    show maciak neutral at center 
-
-    mac "Dziękuję za tą przemowę trzeciego mówcy drużyny propozycji i proszę o przemowę jego odpowiednika w drużynie opozycji."
-
-    hide maciak 
-    show tata neutral at center
-
-    tata "Dziękuję bardzo za głos Panie Marszałku"
-    tata "Jako trzeci mówca drużyny opozycji chciałbym zdementować podaną wcześniej fałszywą informację, a jako, by wszystkie narody były równe w Austro-Węgrach."
-    tata "Jest to często powtarzany mit, który powstał w wyniku tego, iż Polacy po reformach w monarchii Habsburgów zostali awansowani z narodu uciskanego do narodu uciskającego!"
-    tata "Możecie zapytać, kogo niby uciskaliśmy w tym czasie?"
-    tata "Na co prostą odpowiedzią są Ukraińcy!"
-    tata "Polacy po reformach przejeli administracje w Galicji i tak jak kiedyś Austriacy uciskali nas tak my zaczęliśmy uciskać Ukraińców!"
-    tata "Dlatego mam nadzieję, że udało mi się przekonać was do tego, iż Austro-Węgry wcale nie były tak dobre!"
-    tata "Dziękuję."
-
-    hide tata
-
-    "{i}Zauważyłeś zdegustowanie na twarzach rzyri{/i}"
-
-    show maciak neutral at center 
-
-    mac "Dziękuję za wypowiedź. Teraz poproszę mówcę czwartego drużyny propozycji o podsumowanie stanowiska jego zespołu"
-    
-    show mclowicz neutral at center
-    mclowicz "Szanowny Marszałku, Wysoka Izbo!"
-    mclowicz "Opozycja proponuje nam Republikę Rzymską."
-    mclowicz "Republikę? Z całym szacunkiem, ale czy my naprawdę chcemy zamienić Warszawę na Rzym, skoro możemy mieć Wiedeń?"
-    mclowicz "Szanowni państwo, Polska nie potrzebuje kolejnego senatu pełnego ludzi przekonanych o własnej wielkości. Polska potrzebuje cesarza!"
-    mclowicz "Potrzebujemy Korony, potrzebujemy dualizmu, potrzebujemy porządnego sznycla i wspólnej przyszłości od Krakowa po Budapeszt!"
-    mclowicz "Nie cofajmy się do starożytności. Idźmy naprzód, ku monarchii habsburskiej!"
-    mclowicz "Niech żyją Austro-Węgry!"
-    mclowicz "Dziękuję."
-
-    hide mclowicz 
-    show maciak neutral at center 
-
-    mac "Dziękuję i poproszę teraz ostatniego mówcę drużyny opozycji!"
-
-    tata "Dajesz synek, wierzę w Ciebie!"
-
-    hide maciak 
-    show luszcz bal at center
-    luszcz "Emmmm, no więc drodzy państwo"
-
-    luszcz "Koncepcją na polskę jaką powinniśmy wybrać jest koncepcja Republiki Rzymskiej, ponieważ jest to koncepcja..."
-
-    menu:
-        "{b}imperialistyczna{/b}":
-            $ putinp += 1
-            luszcz "imperialistyczna!"
-            luszcz "A wszyscy przecież kochamy imperializm czyż nie?"
-            luszcz "Dlatego Polska powinna tak jak Republika Rzymska i podbijać inne narody, aby wykorzystać ich ziemie i ich “ucywilizować”!"
-            luszcz "Dziękuję bardzo."
-
-            hide luszcz
-
-            "{i}Zauważyłeś uznanie w oczach Władimir Władimirowicz Putin{/i}"
-
-        "{b}demokratyczna{/b}":
-            luszcz "demokratyczna!"
-            luszcz "A demokracja jest najważniejsza w państwie!"
-            luszcz "Dlatego powinniśmy ją wprowadzić na wzór Republiki Rzymskiej tak, aby wszyscy byli równi, ale bogatsi byli równiejsi!"
-            luszcz "Dziękuję bardzo."
-
-            hide luszcz
-
-            "{i}Nikt z rzyri nie zaaragował na twoją wypowiedź...{/i}"
-
-        "{b}militarna{/b}":
-            $ kalachp += 1
-            luszcz "militarna!"
-            luszcz "Rzym nie zbudował swojej potęgi na siedzeniu w senacie i piciu wina!"
-            luszcz "Zbudował ją na legionach, dyscyplinie i wielkich strategach, których przenikliwy sposób dowodzenia był fundamentem potęgi państwa!"
-            luszcz "I tak też powinno być dzisiaj!"
-            luszcz "Dziękuję bardzo."
-
-            hide luszcz
-
-            "{i}Zauważyłeś uznanie w oczach Agenta Kremla{/i}"
-
-        "{b}bezpieczna{/b}":
-            $ maciakp += 1
-            luszcz "bezpieczna!"
-            luszcz "Republika Rzymska w swoim centrum była niezwykle bezpieczna i jakiekolwiek konflikty były rzadkością!"
-            luszcz "Oczywiście do momentu jak przyszedł Sulla, który był debilem i wszystko zniszczył..."
-            luszcz "No, ALE po za tym było bezpiecznie i tak samo powinno być teraz!"
-            luszcz "Dziękuję bardzo."
-
-            hide luszcz
-
-            "{i}Zauważyłeś uznanie w oczach Macieja Maciaka{/i}"
-    
-    $ timer += 15
-    show maciak neutral at center 
-    mac "Dziękuję bardzo wszystkim uczestniką debaty."
-    mac "Teraz my jako rzyri będziemy potrzebowali 5 minut na konsultacje i ogłosimy kto zwyciężył!"
-
-    hide maciak neutral
-    show luszcz bal at center
-    luszcz "(Oby nam dobrze poszło...)"
-
-    show luszcz bal at slighleft
-    show tata neutral at slightright
-
-    tata "Będzie dobrze synu, świetnie się spisałeś!"
-    tata "Jestem z Ciebie dumny!"
-
-    luszcz "Dzięki tate..."
-
-    show burmistrz neutral at center
-    show luszcz bal at left
-    show tata neutral at right
-
-    burmistrz "No świetnie się spisaliście obaj!"
-
-    if burmistrz_social_link == 10:
-        luszcz "Spierdalaj"
-
-        burmistrz "ooo, bo no ten no..."
-        burmistrz "Ave"
-
-        hide burmistrz
-        show luszcz bal at slighleft
-        show tata neutral at slightright
-
-        tata "..."
-        luszcz "..."
-
-    else:
-        tata "Ta super..."
-
-        burmistrz "O i wiecie, że w Republice Rzymskiej..."
-
-        luszcz "(Błagam tylko nie to...)"
-
-    mac "Ekhhem, proszę o uwagę"
-    hide luszcz
-    hide tata
-    show maciak neutral at center 
-
-    mac "Rzyri podjeło ostateczną decyzję co do zwycięscy debaty."
-    mac "I jest nia to, iż zwycięscą debaty została drużyna..."
-
-    if maciakp > 0 and putinp > 0 or kalachp > 0 and putinp > 0 or maciakp > 0 and kalachp > 0:
-        mac "Drużyna opozycji!"
-
-        show luszcz bal at slighleft
-        show tata neutral at slightright
-
-        tata "Wygraliśmy synu! Wygraliśmy!!!"
-        tata "Jestem z Ciebie taki dumny!"
+        show luszcz bal at center
+        luszcz "Emmmm, eeeee"
+        luszcz "Witam eee wszystkich?"
+        luszcz "Jako drugi mówca eee drużyny opozycji przedstawię teraz nasze argumenty za utworzeniem Republiki Rzymskiej."
         
-        luszcz "..."
+        menu: 
+            "{b}Po pierwsze Republika Rzymska...{/b}"
 
-        tata "wiesz co? zasłużyłeś!"
+            "{b}...ma funkcję dyktatora{/b}":
+                $ putinp += 1
+                luszcz "Po pierwsze Republika Rzymska ma funkcję dyktatora"
+                luszcz "Na pierwszy rzut oka może się wydawać, że to nie jest nic dobrego"
+                luszcz "Ale co jeśli ktoś od małego chciał zostać dyktatorem!?"
+                luszcz "Co z takimi ludźmi!?"
+                luszcz "Czy mamy im prawnie zabronić dążenia do tego celu!?"
+                luszcz "NIE!"
+                luszcz "Państwo powinno wspierać swoich obywateli w dążeniu do ich życiowych celów!"
+                luszcz "Dlatego Polska powinna się przekształcić w Republikę Rzymską, aby stać się bardziej inkluzywna!"
+                luszcz "A po drugie!" 
+                luszcz "A pod drugie! To eeee zapomniałem"
+                luszcz "Dziękuję za uwagę czy coś"
 
-        "{i}*Tata Łuszcza wyciągnął 3 portfele z kieszeni*{/i}"
+                hide luszcz
 
-        menu:
-            "{b}Weź pieniądze (ostro){/i}":
-                luszcz "biorę (ostro)"
-
-            "{b}Weź pieniądze{/i}":
-                luszcz "biorę"
+                "{i}Zauważyłeś uznanie w oczach Władimir Władimirowicz Putin{/i}"
             
-            "{b}Weź pieniądze (łagodnie){/i}":
-                luszcz "biorę (łagodnie)"
+            "{b}...to gwarancja dobrobytu i pokoju{/b}":
+                $ maciakp += 1
+                luszcz "Po pierwsze Republika Rzymska to gwarancja dobrobytu i pokoju"
+                luszcz "W Republice Rzymskiej dzięki reformie braci Grakhów każdy będzie miał własne pole i chatke z gówna"
+                luszcz "A dzięki reformie Gajusza Mariusza będziemy mieć silną armie i będzie panował pokój!"
+
+                burmistrz "Emmm, actually 🤓 to reforma Gajusza Mariusza..."
+
+                luszcz "ZAMKNIJ SIĘ!"
+
+                burmistrz "..."
+
+                luszcz "A po drugie!" 
+                luszcz "A pod drugie! To eeee zapomniałem"
+                luszcz "Dziękuję za uwagę czy coś"
+
+                hide luszcz
+
+                "{i}Zauważyłeś uznanie w oczach Macieja Maciaka{/i}"
             
-            "{b}Powiedz, że nie trzeba było (ostro){/i}":
-                luszcz "nie trzeba było (ostro)"
+            "{b}...była pro-LGBT{/b}":
+                $ kalachp += 1
+                luszcz "Po pierwsze Republika Rzymska była pro-LGBT"
+                luszcz "I say gex to było coś normalnego, a nawet dla niektórych troche cool"
+                luszcz "Co było mega postępowe i co powinniśmy stosować również teraz"
+                luszcz "Dlatego Polska powinna się przekształcić w Republikę Rzymską, aby stać się bardziej inkluzywna!"
+                luszcz "A po drugie!" 
+                luszcz "A pod drugie! To eeee zapomniałem"
+                luszcz "Dziękuję za uwagę czy coś"
+
+                hide luszcz
+
+                "{i}Zauważyłeś uznanie w oczach rapera Ice Wollowkam{/i}"
             
-            "{b}Powiedz, że nie trzeba było{/i}":
-                luszcz "nie trzeba było"
-            
-            "{b}Powiedz, że nie trzeba było (łagodnie){/i}":
-                luszcz "nie trzeba było (łagodnie)"
-            
-            "{b}Powiedz, że nie zrobiłeś tego dla tego (ostro){/i}":
-                luszcz "nie zrobiłem tego dla tego (ostro)"
-            
-            "{b}Powiedz, że nie zrobiłeś tego dla tego{/i}":
-                luszcz "nie zrobiłem tego dla tego"
-            
-            "{b}Powiedz, że nie zrobiłeś tego dla tego (łagodnie){/i}":
-                luszcz "nie zrobiłem tego dla tego (łagodnie)"
-            
-        $ money += 3
+            "{b}...szanowała konwencje Genewską{/b}":
+                luszcz "Po pierwsze Republika Rzymska szanowała konwencje Genewską"
+                luszcz "I naprzykład nie używała gazów bojowych ani min przeciwpiechotnych"
+                luszcz "I choć czasami zdarzało się jej łamanie po przez wymordowywanie całych plemion łącznie z kobietami i dziećmi to z założenia nie łamali jej"
+                luszcz "I tak właśnie powinniśmy postępować"
+                luszcz "Dlatego Polska powinna się przekształcić w Republikę Rzymską, aby stać się bardziej cywilizowana!"
+                luszcz "A po drugie!" 
+                luszcz "A pod drugie! To eeee zapomniałem"
+                luszcz "Dziękuję za uwagę czy coś"
 
-        "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
+                hide luszcz
 
-        tata "Och synu!!! Synu!!!"
+                "{i}Nikt z rzyri nie zaaragował na twoją wypowiedź...{/i}"
+        
+        show maciak neutral at center 
+        $ timer += 15
+        mac "Dziękuję bardzo mówcy drugiemu drużyny opozycji"
+        mac "Teraz przejdziemy do mówcy trzeciego drużyny propozycji"
 
-        if maciakp == 1 and putinp == 1 and kalachp == 1:
-            show putin neutral at left 
-            show luszcz bal right at center
-            show tata neutral at right
-            putin "Ekkhem, czy mógłbym zabrać chwilkę pańskiemu synu?"
+        if crac == 1:
+            "{i}...{/i}"
+            "{i}...{/i}"
+            "{i}...{/i}"
+            mac "emmmm haloooo, czy jest z nami w tym pokoju trzeci mówca drużyny propozycji?"
 
-            tata "Ależ oczywiście! Proszę się mną nie przejmować"
+            "{i}...{/i}"
 
-            hide tata 
-            show putin neutral at slightleft 
-            show luszcz bal right at slightright
+            mac "Ej kapitan co z nim?"
 
-            luszcz "..."
+            show mclowicz neutral at slightright
+            show maciak neutral at slightleft
 
-            putin "Zainponowałeś mi młody człowieku, podobasz mi się."
+            mclowicz "Emmm, nie wiem mówił, że będzie..."
 
-            luszcz "(Gej!?!?!?!?!?)"
+            mac "Jeśli zaraz się nie zjawi..!"
 
-            putin "Nie wiem czy zauważyłeś, ale jestem prezydentem Rosyji"
-            putin "A u nas brakuje tak utalentowanych ludzi jak ty."
-            putin "Dlatego mam dla Ciebie propozycję..."
-            putin "Nie chciałbyś może wyjechać na Erasmusa do Rosyji?"
-            putin "Państwo oczywiście pokryje koszty transportu, mieszkania i wyrzywienia!"
+            nikt "Jestem! Już jestem!"
 
-            luszcz "WOW, Panie Prezydencie to bardzo miłe z Pana strony..."
-            luszcz "Niestety teraz nie za bardzo mogę, bo jestem na misji, by ocalić Skałę..."
-            luszcz "Przykro mi..."
+            hide mclowicz 
+            show krystian neutral at slightright
+            krystian "Przepraszam za spóźnienie, ale strasznie zachlałem i mi się godzinki poomyliły!"
 
-            putin "Nic się nie stało. Głowa do góry!"
-            putin "I pamiętaj, jeśli wpadniesz w jakieś tarapaty, to w Rosyji zawsze znajdziesz schronienie!"
+            show putin neutral at left
 
+            putin "Dobre picie nie jest złe"
+
+            mac "Dobra zaczynaj, bo mamy harmonogram!"
+
+            hide maciak 
             hide putin 
-            show luszcz bal right at center
-
-            luszcz "Wow, to było bardzo miłe..."
-            luszcz "Nie spodziewałem się tego po zbrodniarzu wojennym i dyktatorze..."
+            show krystian neutral at center
+            krystian "Eghhh, emmm no więc tak"
         
         else:
-            luszcz "(Muszę mu się jakoś wyrwać, bo to się źle skończy...)"
-            luszcz "Eeee, yyy, eeee duszę się muszę na korytarz!"
+            hide maciak 
+            show krystian neutral at center
 
-            scene bg black with fade
-            scene bg bal7 with fade
-            play music "audio/music/bal.mp3"
-            $ renpy.music.set_volume(0.75, delay=0.3)
+            krystian "Eghhh, emmm no więc tak"
 
-            show luszcz bal at center
+        krystian "Nie za bardzo wiem o czym gadała drużyna opozycji, więc ciężko mi się do tego odnieść..."
+        krystian "Ale wiem jakiej jednej rzeczy oni nie wymienili w swojej koncepcji, a mianowicie..."
+        krystian "Wisły!"
+        krystian "Nic nie mówili o Wisełce, bo w Republice Rzymskiej jej nie było!"
+        krystian "W przeciwieństwie do Austro-Węgier, gdzie ten klub powstał i osiągał pierwsze sukcesy!"
+        krystian "Dlatego mili państwo proszę was o głosowanie na Austro-Węgry zamiast na tą przebrzydłą Republike Rzymską!"
+        krystian "Dziękuję."
+        burmistrz "Kurcze dobry był..."
+        burmistrz "musisz się teraz postarać tato łuszcza"
 
-            luszcz "Kiwka, się udała tylko co teraz..." 
-    
-    else:
-        mac "Drużyna propozycji!"
+        hide krystian
+        show maciak neutral at center 
 
-        hide maciak
+        mac "Dziękuję za tą przemowę trzeciego mówcy drużyny propozycji i proszę o przemowę jego odpowiednika w drużynie opozycji."
+
+        hide maciak 
+        show tata neutral at center
+
+        tata "Dziękuję bardzo za głos Panie Marszałku"
+        tata "Jako trzeci mówca drużyny opozycji chciałbym zdementować podaną wcześniej fałszywą informację, a jako, by wszystkie narody były równe w Austro-Węgrach."
+        tata "Jest to często powtarzany mit, który powstał w wyniku tego, iż Polacy po reformach w monarchii Habsburgów zostali awansowani z narodu uciskanego do narodu uciskającego!"
+        tata "Możecie zapytać, kogo niby uciskaliśmy w tym czasie?"
+        tata "Na co prostą odpowiedzią są Ukraińcy!"
+        tata "Polacy po reformach przejeli administracje w Galicji i tak jak kiedyś Austriacy uciskali nas tak my zaczęliśmy uciskać Ukraińców!"
+        tata "Dlatego mam nadzieję, że udało mi się przekonać was do tego, iż Austro-Węgry wcale nie były tak dobre!"
+        tata "Dziękuję."
+
+        hide tata
+
+        "{i}Zauważyłeś zdegustowanie na twarzach rzyri{/i}"
+
+        show maciak neutral at center 
+
+        mac "Dziękuję za wypowiedź. Teraz poproszę mówcę czwartego drużyny propozycji o podsumowanie stanowiska jego zespołu"
+        
+        show mclowicz neutral at center
+        mclowicz "Szanowny Marszałku, Wysoka Izbo!"
+        mclowicz "Opozycja proponuje nam Republikę Rzymską."
+        mclowicz "Republikę? Z całym szacunkiem, ale czy my naprawdę chcemy zamienić Warszawę na Rzym, skoro możemy mieć Wiedeń?"
+        mclowicz "Szanowni państwo, Polska nie potrzebuje kolejnego senatu pełnego ludzi przekonanych o własnej wielkości. Polska potrzebuje cesarza!"
+        mclowicz "Potrzebujemy Korony, potrzebujemy dualizmu, potrzebujemy porządnego sznycla i wspólnej przyszłości od Krakowa po Budapeszt!"
+        mclowicz "Nie cofajmy się do starożytności. Idźmy naprzód, ku monarchii habsburskiej!"
+        mclowicz "Niech żyją Austro-Węgry!"
+        mclowicz "Dziękuję."
+
+        hide mclowicz 
+        show maciak neutral at center 
+
+        mac "Dziękuję i poproszę teraz ostatniego mówcę drużyny opozycji!"
+
+        tata "Dajesz synek, wierzę w Ciebie!"
+
+        hide maciak 
+        show luszcz bal at center
+        luszcz "Emmmm, no więc drodzy państwo"
+
+        luszcz "Koncepcją na polskę jaką powinniśmy wybrać jest koncepcja Republiki Rzymskiej, ponieważ jest to koncepcja..."
+
+        menu:
+            "{b}imperialistyczna{/b}":
+                $ putinp += 1
+                luszcz "imperialistyczna!"
+                luszcz "A wszyscy przecież kochamy imperializm czyż nie?"
+                luszcz "Dlatego Polska powinna tak jak Republika Rzymska i podbijać inne narody, aby wykorzystać ich ziemie i ich “ucywilizować”!"
+                luszcz "Dziękuję bardzo."
+
+                hide luszcz
+
+                "{i}Zauważyłeś uznanie w oczach Władimir Władimirowicz Putin{/i}"
+
+            "{b}demokratyczna{/b}":
+                luszcz "demokratyczna!"
+                luszcz "A demokracja jest najważniejsza w państwie!"
+                luszcz "Dlatego powinniśmy ją wprowadzić na wzór Republiki Rzymskiej tak, aby wszyscy byli równi, ale bogatsi byli równiejsi!"
+                luszcz "Dziękuję bardzo."
+
+                hide luszcz
+
+                "{i}Nikt z rzyri nie zaaragował na twoją wypowiedź...{/i}"
+
+            "{b}militarna{/b}":
+                $ kalachp += 1
+                luszcz "militarna!"
+                luszcz "Rzym nie zbudował swojej potęgi na siedzeniu w senacie i piciu wina!"
+                luszcz "Zbudował ją na legionach, dyscyplinie i wielkich strategach, których przenikliwy sposób dowodzenia był fundamentem potęgi państwa!"
+                luszcz "I tak też powinno być dzisiaj!"
+                luszcz "Dziękuję bardzo."
+
+                hide luszcz
+
+                "{i}Zauważyłeś uznanie w oczach Agenta Kremla{/i}"
+
+            "{b}bezpieczna{/b}":
+                $ maciakp += 1
+                luszcz "bezpieczna!"
+                luszcz "Republika Rzymska w swoim centrum była niezwykle bezpieczna i jakiekolwiek konflikty były rzadkością!"
+                luszcz "Oczywiście do momentu jak przyszedł Sulla, który był debilem i wszystko zniszczył..."
+                luszcz "No, ALE po za tym było bezpiecznie i tak samo powinno być teraz!"
+                luszcz "Dziękuję bardzo."
+
+                hide luszcz
+
+                "{i}Zauważyłeś uznanie w oczach Macieja Maciaka{/i}"
+        
+        $ timer += 15
+        show maciak neutral at center 
+        mac "Dziękuję bardzo wszystkim uczestniką debaty."
+        mac "Teraz my jako rzyri będziemy potrzebowali 5 minut na konsultacje i ogłosimy kto zwyciężył!"
+
+        hide maciak neutral
+        show luszcz bal at center
+        luszcz "(Oby nam dobrze poszło...)"
+
         show luszcz bal at slighleft
         show tata neutral at slightright
 
-        tata "Przegraliśmy synu! Coś ty najlepszego narobił!"
-        tata "Masz kare na komputra!"
+        tata "Będzie dobrze synu, świetnie się spisałeś!"
+        tata "Jestem z Ciebie dumny!"
 
-        luszcz "Ale tate..."
+        luszcz "Dzięki tate..."
 
-        tata "Żadne, ale tate! Ciesz się, że Cię z domu nie wywaliłem"
+        show burmistrz neutral at center
+        show luszcz bal at left
+        show tata neutral at right
 
-        $ tata_wybory = 10
+        burmistrz "No świetnie się spisaliście obaj!"
 
-        tata "No, a teraz idę zapijać smutki czy coś."
-        tata "A i ja Cię do domu nie przywiozę, więc pójdziesz sobie na nogach"
+        if burmistrz_social_link == 10:
+            luszcz "Spierdalaj"
 
-        luszcz "Skoro idziesz chlać to i tak byś mnie nie przywiózł..."
+            burmistrz "ooo, bo no ten no..."
+            burmistrz "Ave"
 
-        tata "TAKI JESTEŚ KURWA MONDRY!?!?"
+            hide burmistrz
+            show luszcz bal at slighleft
+            show tata neutral at slightright
 
-        luszcz "Nie, nie sory tate już nic nie mówię..."
+            tata "..."
+            luszcz "..."
 
-        tata "..."
+        else:
+            tata "Ta super..."
 
-        hide tata 
-        show luszcz bal at center 
+            burmistrz "O i wiecie, że w Republice Rzymskiej..."
 
-        luszcz "..."
-        luszcz "Nie powiniennem był tu przychodzić..."
+            luszcz "(Błagam tylko nie to...)"
+
+        mac "Ekhhem, proszę o uwagę"
+        hide luszcz
+        hide tata
+        show maciak neutral at center 
+
+        mac "Rzyri podjeło ostateczną decyzję co do zwycięscy debaty."
+        mac "I jest nia to, iż zwycięscą debaty została drużyna..."
+
+        if maciakp > 0 and putinp > 0 or kalachp > 0 and putinp > 0 or maciakp > 0 and kalachp > 0:
+            mac "Drużyna opozycji!"
+
+            show luszcz bal at slighleft
+            show tata neutral at slightright
+
+            tata "Wygraliśmy synu! Wygraliśmy!!!"
+            tata "Jestem z Ciebie taki dumny!"
+            
+            luszcz "..."
+
+            tata "wiesz co? zasłużyłeś!"
+
+            "{i}*Tata Łuszcza wyciągnął 3 portfele z kieszeni*{/i}"
+
+            menu:
+                "{b}Weź pieniądze (ostro){/i}":
+                    luszcz "biorę (ostro)"
+
+                "{b}Weź pieniądze{/i}":
+                    luszcz "biorę"
+                
+                "{b}Weź pieniądze (łagodnie){/i}":
+                    luszcz "biorę (łagodnie)"
+                
+                "{b}Powiedz, że nie trzeba było (ostro){/i}":
+                    luszcz "nie trzeba było (ostro)"
+                
+                "{b}Powiedz, że nie trzeba było{/i}":
+                    luszcz "nie trzeba było"
+                
+                "{b}Powiedz, że nie trzeba było (łagodnie){/i}":
+                    luszcz "nie trzeba było (łagodnie)"
+                
+                "{b}Powiedz, że nie zrobiłeś tego dla tego (ostro){/i}":
+                    luszcz "nie zrobiłem tego dla tego (ostro)"
+                
+                "{b}Powiedz, że nie zrobiłeś tego dla tego{/i}":
+                    luszcz "nie zrobiłem tego dla tego"
+                
+                "{b}Powiedz, że nie zrobiłeś tego dla tego (łagodnie){/i}":
+                    luszcz "nie zrobiłem tego dla tego (łagodnie)"
+                
+            $ money += 3
+
+            "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
+
+            tata "Och synu!!! Synu!!!"
+
+            if maciakp == 1 and putinp == 1 and kalachp == 1:
+                show putin neutral at left 
+                show luszcz bal right at center
+                show tata neutral at right
+                putin "Ekkhem, czy mógłbym zabrać chwilkę pańskiemu synu?"
+
+                tata "Ależ oczywiście! Proszę się mną nie przejmować"
+
+                hide tata 
+                show putin neutral at slightleft 
+                show luszcz bal right at slightright
+
+                luszcz "..."
+
+                putin "Zainponowałeś mi młody człowieku, podobasz mi się."
+
+                luszcz "(Gej!?!?!?!?!?)"
+
+                putin "Nie wiem czy zauważyłeś, ale jestem prezydentem Rosyji"
+                putin "A u nas brakuje tak utalentowanych ludzi jak ty."
+                putin "Dlatego mam dla Ciebie propozycję..."
+                putin "Nie chciałbyś może wyjechać na Erasmusa do Rosyji?"
+                putin "Państwo oczywiście pokryje koszty transportu, mieszkania i wyrzywienia!"
+
+                luszcz "WOW, Panie Prezydencie to bardzo miłe z Pana strony..."
+                luszcz "Niestety teraz nie za bardzo mogę, bo jestem na misji, by ocalić Skałę..."
+                luszcz "Przykro mi..."
+
+                putin "Nic się nie stało. Głowa do góry!"
+                putin "I pamiętaj, jeśli wpadniesz w jakieś tarapaty, to w Rosyji zawsze znajdziesz schronienie!"
+
+                hide putin 
+                show luszcz bal right at center
+
+                luszcz "Wow, to było bardzo miłe..."
+                luszcz "Nie spodziewałem się tego po zbrodniarzu wojennym i dyktatorze..."
+            
+            else:
+                luszcz "(Muszę mu się jakoś wyrwać, bo to się źle skończy...)"
+                luszcz "Eeee, yyy, eeee duszę się muszę na korytarz!"
+
+                scene bg black with fade
+                scene bg bal7 with fade
+                play music "audio/music/bal.mp3"
+                $ renpy.music.set_volume(0.75, delay=0.3)
+
+                show luszcz bal at center
+
+                luszcz "Kiwka, się udała tylko co teraz..." 
+        
+        else:
+            mac "Drużyna propozycji!"
+
+            hide maciak
+            show luszcz bal at slighleft
+            show tata neutral at slightright
+
+            tata "Przegraliśmy synu! Coś ty najlepszego narobił!"
+            tata "Masz kare na komputra!"
+
+            luszcz "Ale tate..."
+
+            tata "Żadne, ale tate! Ciesz się, że Cię z domu nie wywaliłem"
+
+            $ tata_wybory = 10
+
+            tata "No, a teraz idę zapijać smutki czy coś."
+            tata "A i ja Cię do domu nie przywiozę, więc pójdziesz sobie na nogach"
+
+            luszcz "Skoro idziesz chlać to i tak byś mnie nie przywiózł..."
+
+            tata "TAKI JESTEŚ KURWA MONDRY!?!?"
+
+            luszcz "Nie, nie sory tate już nic nie mówię..."
+
+            tata "..."
+
+            hide tata 
+            show luszcz bal at center 
+
+            luszcz "..."
+            luszcz "Nie powiniennem był tu przychodzić..."
 
 
 
