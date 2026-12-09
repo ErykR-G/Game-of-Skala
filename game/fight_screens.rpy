@@ -1886,3 +1886,74 @@ screen tarczownik3_stats():
                 text "[tarczownik_sp_now]/[tarczownik_sp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
 
             text "ATK: [tarczownik_min_attack_now]-[tarczownik_max_attack_now]" style "dmg_text" size 20 xalign 0.5
+
+
+screen luszcz3_speedstats():
+    fixed:
+        xpos 0.11
+        ypos 0.695
+        xanchor 0.5
+
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value luszcz_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[luszcz_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+                
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value luszcz_hp_now range luszcz_hp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if luszcz_hp_now/luszcz_hp > 0.5 else
+                        "#ffcc00" if luszcz_hp_now/luszcz_hp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[luszcz_hp_now]/[luszcz_hp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+screen akane_speedstats():
+    fixed:
+        xpos 0.89
+        ypos 0.695
+        xanchor 0.5
+
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value akane_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[akane_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value akane_shp_now range akane_shp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if akane_shp_now/akane_shp > 0.5 else
+                        "#ffcc00" if akane_shp_now/akane_shp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[akane_hp_now]/[akane_hp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+                
+

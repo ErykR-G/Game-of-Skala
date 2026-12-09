@@ -4603,6 +4603,10 @@ label bal:
                 luszcz "(Pójdę zobaczyć po co wzywa mnie Premier)"
                 jump btask3
             
+            "{b}Spotkaj się z Tatą{/b}" if 10065 <= timer <= 10080 and btask4 == 0:
+                luszcz "(Pójdę zobaczyć do czego potrzebuje mnie tata)"
+                jump btask4
+            
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
                 ""
                 jump btask2
@@ -4625,6 +4629,7 @@ label bal:
 
 
     label btask1:
+        # Eryk-Braun spotkanie
         $ btask1 = 1
         stop music
         scene bg black with fade
@@ -5556,6 +5561,7 @@ label bal:
                 jump bal3
     
     label btask2:
+        # Handel Dragami
         $ btask2 = 1
         $ btask3 = 1
         stop music
@@ -5635,6 +5641,7 @@ label bal:
         gotka "“Bardziej umięśnionego”"
 
     label btask3:
+        # Tłumaczenie traktatu
         $ btask3 = 1
         stop music
         scene bg black with fade
@@ -6064,7 +6071,7 @@ label bal:
 
                     nawrocki "Ja również!"
 
-                    tusk "Chodź Karol, idziemy do Ambasadora wynegocjowac inny, bo ten jest do dupy"
+                    tusk "Chodź Karol, idziemy wynegocjować inny, bo ten jest do dupy"
 
                     nawrocki "Racja!"
 
@@ -6155,6 +6162,7 @@ label bal:
     luszcz "Ehhhh, sraka"
 
     label btask4:
+        # Debata Oxfordzka
         $ btask4 = 1
         stop music
         scene bg black with fade
