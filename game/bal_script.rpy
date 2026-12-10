@@ -31,6 +31,8 @@ default putinp = 0
 default kalachp = 0
 default maciakp = 0
 
+default przebranie = 0
+
 label bal:
     label bal1:
         $ zapro = 1

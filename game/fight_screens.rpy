@@ -1954,6 +1954,91 @@ screen akane_speedstats():
                         "#ff0000"
                     )
 
-                text "[akane_hp_now]/[akane_hp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+                text "[akane_shp_now]/[akane_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
                 
 
+
+
+
+
+
+
+
+
+screen luszcz_karty_screen():
+
+    zorder 100
+
+    frame:
+        xalign 0.5
+        yalign 1.0
+        yoffset -15
+        background "#0009"
+        padding (12, 12)
+
+        hbox:
+            spacing 12
+
+            # Twardy jak Skała
+            if luszcz_skala == 1:
+                add Transform(
+                    "images/cards/skala.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 4 else 1.0
+                )
+
+            # Ręce, które leczą
+            if luszcz_rece == 1:
+                add Transform(
+                    "images/cards/rece.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 8 else 1.0
+                )
+
+            # Steeeeal
+            if luszcz_steeeeal == 1:
+                add Transform(
+                    "images/cards/steeeeal.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 3 else 1.0
+                )
+
+            # Drill, baby, drill
+            if luszcz_drill == 1:
+                add Transform(
+                    "images/cards/drill.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 10 else 1.0
+                )
+
+            # Atak wymierzony w stopy
+            if luszcz_stopy == 1:
+                add Transform(
+                    "images/cards/stopy.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 1 else 1.0
+                )
+
+            # Atak wymierzony w kolano
+            if luszcz_kolano == 1:
+                add Transform(
+                    "images/cards/kolano.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 3 else 1.0
+                )
+
+            # Atak wymierzony w brzuch
+            if luszcz_brzuch == 1:
+                add Transform(
+                    "images/cards/brzuch.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 5 else 1.0
+                )
+
+            # Atak wymierzony w potylicę
+            if luszcz_potylice == 1:
+                add Transform(
+                    "images/cards/potylice.png",
+                    xysize=(270, 360),
+                    alpha=0.4 if luszcz_mana < 7 else 1.0
+                )
