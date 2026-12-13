@@ -1,18 +1,4 @@
 label speedfight11_stats:
-    default luszcz_mana = 0
-    default luszcz_karty = 0
-    default luszcz_zrodelko = 1
-    default luszcz_tarcza = 0
-
-    default luszcz_skala = 0
-    default luszcz_steeeeal = 0
-    default luszcz_drill = 0
-    default luszcz_rece = 0
-    default luszcz_stopy = 0
-    default luszcz_kolano = 0
-    default luszcz_brzuch = 0
-    default luszcz_potylice = 0
-
     default akane_shp = 30
     default akane_shp_now = akane_shp
     default akane_karty = 0
@@ -1877,62 +1863,1458 @@ label speedfight11:
                 "{i}Akane użył umięjetności ”Drill, baby, drill”{/i}"
                 hide p_drill
                 jump start_speedfight11
-            
-            if akane_skala == 1 and akane_mana >= 4:
+
+            if akane_potylice == 1 and akane_mana >= 7:
                 if akane_mana == 10:
                     $ akane_karty -= 1
-                    label los_akane2_speedfight11:
+                    label los_akane67_speedfight11:
                         if akane_karty == 4:
-                            $ akane_skala = 0
+                            $ akane_potylice = 0
                         else:
                             $ kostka = renpy.random.randint(1, 8)
                             if kostka == 1 and akane_skala == 0:
                                 $ akane_skala = 1
                                 $ akane_karty += 1
-                                jump los_akane2_speedfight11
+                                jump los_akane67_speedfight11
                             else:
                                 if kostka == 2 and akane_steeeeal == 0:
                                     $ akane_steeeeal = 1
                                     $ akane_karty += 1
-                                    jump los_akane2_speedfight11
+                                    jump los_akane67_speedfight11
                                 else:
                                     if kostka == 3 and akane_drill == 0:
                                         $ akane_drill = 1
                                         $ akane_karty += 1
-                                        jump los_akane2_speedfight11
+                                        jump los_akane67_speedfight11
                                     else:
                                         if kostka == 4 and akane_rece == 0:
                                             $ akane_rece = 1
                                             $ akane_karty += 1
-                                            jump los_akane2_speedfight11
+                                            jump los_akane67_speedfight11
                                         else:
                                             if kostka == 5 and akane_stopy == 0:
                                                 $ akane_stopy = 1
                                                 $ akane_karty += 1
-                                                jump los_akane2_speedfight11
+                                                jump los_akane67_speedfight11
                                             else:
                                                 if kostka == 6 and akane_kolano == 0:
                                                     $ akane_kolano = 1
                                                     $ akane_karty += 1
-                                                    jump los_akane2_speedfight11
+                                                    jump los_akane67_speedfight11
                                                 else:
                                                     if kostka == 7 and akane_brzuch == 0:
                                                         $ akane_brzuch = 1
                                                         $ akane_karty += 1
-                                                        jump los_akane2_speedfight11
+                                                        jump los_akane67_speedfight11
                                                     else:
                                                         if kostka == 8 and akane_potylice == 0:
                                                             $ akane_potylice = 1
                                                             $ akane_karty += 1
-                                                            jump los_akane2_speedfight11
+                                                            jump los_akane67_speedfight11
                                                         else:
-                                                            jump los_akane2_speedfight11
-                    $ akane_tarcza = 3
-                    $ akane_mana -= 4
-                    play sound "audio/sfx/shield.mp3"
-                    show p_skala
-                    "{i}Akane użył umięjetności ”Twardy jak Skała”{/i}"
-                    hide p_skala
+                                                            jump los_akane67_speedfight11
+
+                    if luszcz_tarcza > 0:
+                        play sound "audio/sfx/shield.mp3"
+                        show p_potylice
+                        $ akane_mana -= 7
+                        "{i}*Akane próbował wykonać atak wymierzony w potylicę*{/i}"
+                        hide p_potylice
+                        jump start_speedfight11
+
+                    if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
+                        play sound "audio/sfx/potylice.mp3"
+                        show p_potylice
+                        $ akane_mana -= 7
+                        $ luszcz_hp_now -= 10
+                        "{i}*Akane wykonuje atak wymierzony w potylicę*{/i}"
+                        hide p_potylice
+
+                        jump start_speedfight11
+                    else:
+                        play sound "audio/sfx/potylice.mp3"
+                        show p_potylice
+                        $ akane_mana -= 7
+                        "{i}*Akane wykonuje atak wymierzony w potylicę*{/i}"
+                        show screen luszcz_karty_screen
+                        label potylice1_speedfight11:
+                            menu:
+                                "{b}Skontruj atakiem wymierzonym w stopy (1){/b}" if luszcz_stopy == 1:
+                                    if luszcz_mana < 1:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump potylice1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz85_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_stopy = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz85_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz85_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz85_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz85_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz85_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz85_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz85_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz85_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz85_speedfight11
+
+                                        $ akane_shp_now -= 1
+
+                                        play sound "audio/sfx/stopy.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_stopy
+                                        $ luszcz_mana -= 1
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w stopy*{/i}"
+                                        hide l_stopy
+                                        hide p_potylice
+                                        jump start_speedfight11
+                                
+                                "{b}Skontruj atakiem wymierzonym w kolano (3){/b}" if luszcz_kolano == 1:
+                                    if luszcz_mana < 3:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump potylice1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz86_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_kolano = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz86_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz86_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz86_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz86_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz86_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz86_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz86_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz86_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz86_speedfight11
+
+                                        $ luszcz_hp_now -= 10
+
+                                        play sound "audio/sfx/kolano.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_kolano
+                                        $ luszcz_mana -= 3
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w kolano*{/i}"
+                                        hide l_kolano
+                                        hide p_potylice
+                                        jump start_speedfight11
+
+                                "{b}Skontruj atakiem wymierzonym w brzuch (5){/b}" if luszcz_brzuch == 1:
+                                    if luszcz_mana < 5:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump potylice1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz87_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_brzuch = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz87_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz87_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz87_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz87_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz87_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz87_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz87_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz87_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz87_speedfight11
+
+                                        $ luszcz_hp_now -= 17
+                                        
+                                        play sound "audio/sfx/brzuch.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_brzuch
+                                        $ luszcz_mana -= 5
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w brzuch*{/i}"
+                                        hide l_brzuch
+                                        hide p_potylice
+                                        jump start_speedfight11
+                                
+                                "{b}Skontruj atakiem wymierzonym w potylicę (7){/b}" if luszcz_potylice == 1:
+                                    if luszcz_mana < 7:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump potylice1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz88_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_potylice = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz88_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz88_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz88_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz88_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz88_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz88_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz88_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz88_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz88_speedfight11
+                                        
+                                        play sound "audio/sfx/potylice.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_potylice
+                                        $ luszcz_mana -= 7
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w potylicę*{/i}"
+                                        hide l_potylice
+                                        hide p_potylice
+                                        jump start_speedfight11
+
+                                "{b}Nic nie rób.{/b}":
+                                    play sound "audio/sfx/potylice.mp3"
+                                    $ luszcz_hp_now -= 10
+                                    hide screen luszcz_karty_screen
+                                    "{i}*Nie kontrujesz ataku*{/i}"
+                                    hide p_potylice
+
+                                    jump start_speedfight11
+                
+                else:
+                    if akane_zrodelko == 1:
+                        $ kostka = renpy.random.randint(1, 4)
+                    else:
+                        $ kostka = renpy.random.randint(1, 3)
+                    if kostka == 1:
+                        $ akane_karty -= 1
+                        label los_akane68_speedfight11:
+                            if akane_karty == 4:
+                                $ akane_potylice = 0
+                            else:
+                                $ kostka = renpy.random.randint(1, 8)
+                                if kostka == 1 and akane_skala == 0:
+                                    $ akane_skala = 1
+                                    $ akane_karty += 1
+                                    jump los_akane68_speedfight11
+                                else:
+                                    if kostka == 2 and akane_steeeeal == 0:
+                                        $ akane_steeeeal = 1
+                                        $ akane_karty += 1
+                                        jump los_akane68_speedfight11
+                                    else:
+                                        if kostka == 3 and akane_drill == 0:
+                                            $ akane_drill = 1
+                                            $ akane_karty += 1
+                                            jump los_akane68_speedfight11
+                                        else:
+                                            if kostka == 4 and akane_rece == 0:
+                                                $ akane_rece = 1
+                                                $ akane_karty += 1
+                                                jump los_akane68_speedfight11
+                                            else:
+                                                if kostka == 5 and akane_stopy == 0:
+                                                    $ akane_stopy = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane68_speedfight11
+                                                else:
+                                                    if kostka == 6 and akane_kolano == 0:
+                                                        $ akane_kolano = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane68_speedfight11
+                                                    else:
+                                                        if kostka == 7 and akane_brzuch == 0:
+                                                            $ akane_brzuch = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane68_speedfight11
+                                                        else:
+                                                            if kostka == 8 and akane_potylice == 0:
+                                                                $ akane_potylice = 1
+                                                                $ akane_karty += 1
+                                                                jump los_akane68_speedfight11
+                                                            else:
+                                                                jump los_akane68_speedfight11
+
+                        if luszcz_tarcza > 0:
+                            play sound "audio/sfx/shield.mp3"
+                            show p_potylice
+                            $ akane_mana -= 7
+                            "{i}*Akane próbował wykonać atak wymierzony w potylicę*{/i}"
+                            hide p_potylice
+                            jump start_speedfight11
+
+                        if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
+                            play sound "audio/sfx/potylice.mp3"
+                            show p_potylice
+                            $ akane_mana -= 7
+                            $ luszcz_hp_now -= 10
+                            "{i}*Akane wykonuje atak wymierzony w potylicę*{/i}"
+                            hide p_potylice
+
+                            jump start_speedfight11
+                        else:
+                            play sound "audio/sfx/potylice.mp3"
+                            show p_potylice
+                            $ akane_mana -= 7
+                            "{i}*Akane wykonuje atak wymierzony w potylicę*{/i}"
+                            show screen luszcz_karty_screen
+                            label potylice2_speedfight11:
+                                menu:
+                                    "{b}Skontruj atakiem wymierzonym w stopy (1){/b}" if luszcz_stopy == 1:
+                                        if luszcz_mana < 1:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump potylice2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz95_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_stopy = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz95_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz95_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz95_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz95_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz95_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz95_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz95_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz95_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz95_speedfight11
+
+                                            $ akane_shp_now -= 1
+
+                                            play sound "audio/sfx/stopy.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_stopy
+                                            $ luszcz_mana -= 1
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w stopy*{/i}"
+                                            hide l_stopy
+                                            hide p_potylice
+                                            jump start_speedfight11
+                                    
+                                    "{b}Skontruj atakiem wymierzonym w kolano (3){/b}" if luszcz_kolano == 1:
+                                        if luszcz_mana < 3:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump potylice2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz96_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_kolano = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz96_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz96_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz96_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz96_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz96_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz96_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz96_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz96_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz96_speedfight11
+
+                                            $ luszcz_hp_now -= 10
+
+                                            play sound "audio/sfx/kolano.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_kolano
+                                            $ luszcz_mana -= 3
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w kolano*{/i}"
+                                            hide l_kolano
+                                            hide p_potylice
+                                            jump start_speedfight11
+
+                                    "{b}Skontruj atakiem wymierzonym w brzuch (5){/b}" if luszcz_brzuch == 1:
+                                        if luszcz_mana < 5:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump potylice2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz97_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_brzuch = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz97_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz97_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz97_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz97_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz97_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz97_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz97_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz97_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz97_speedfight11
+
+                                            $ luszcz_hp_now -= 17
+                                            
+                                            play sound "audio/sfx/brzuch.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_brzuch
+                                            $ luszcz_mana -= 5
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w brzuch*{/i}"
+                                            hide l_brzuch
+                                            hide p_potylice
+                                            jump start_speedfight11
+                                    
+                                    "{b}Skontruj atakiem wymierzonym w potylicę (7){/b}" if luszcz_potylice == 1:
+                                        if luszcz_mana < 7:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump potylice2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz98_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_potylice = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz98_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz98_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz98_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz98_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz98_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz98_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz98_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz98_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz98_speedfight11
+                                            
+                                            play sound "audio/sfx/potylice.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_potylice
+                                            $ luszcz_mana -= 7
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w potylicę*{/i}"
+                                            hide l_potylice
+                                            hide p_potylice
+                                            jump start_speedfight11
+
+                                    "{b}Nic nie rób.{/b}":
+                                        play sound "audio/sfx/potylice.mp3"
+                                        $ luszcz_hp_now -= 10
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie kontrujesz ataku*{/i}"
+                                        hide p_potylice
+
+                                        jump start_speedfight11
+
+            if akane_brzuch == 1 and akane_mana >= 5:
+                if akane_mana == 10:
+                    $ akane_karty -= 1
+                    label los_akane31_speedfight11:
+                        if akane_karty == 4:
+                            $ akane_brzuch = 0
+                        else:
+                            $ kostka = renpy.random.randint(1, 8)
+                            if kostka == 1 and akane_skala == 0:
+                                $ akane_skala = 1
+                                $ akane_karty += 1
+                                jump los_akane31_speedfight11
+                            else:
+                                if kostka == 2 and akane_steeeeal == 0:
+                                    $ akane_steeeeal = 1
+                                    $ akane_karty += 1
+                                    jump los_akane31_speedfight11
+                                else:
+                                    if kostka == 3 and akane_drill == 0:
+                                        $ akane_drill = 1
+                                        $ akane_karty += 1
+                                        jump los_akane31_speedfight11
+                                    else:
+                                        if kostka == 4 and akane_rece == 0:
+                                            $ akane_rece = 1
+                                            $ akane_karty += 1
+                                            jump los_akane31_speedfight11
+                                        else:
+                                            if kostka == 5 and akane_stopy == 0:
+                                                $ akane_stopy = 1
+                                                $ akane_karty += 1
+                                                jump los_akane31_speedfight11
+                                            else:
+                                                if kostka == 6 and akane_kolano == 0:
+                                                    $ akane_kolano = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane31_speedfight11
+                                                else:
+                                                    if kostka == 7 and akane_brzuch == 0:
+                                                        $ akane_brzuch = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane31_speedfight11
+                                                    else:
+                                                        if kostka == 8 and akane_potylice == 0:
+                                                            $ akane_potylice = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane31_speedfight11
+                                                        else:
+                                                            jump los_akane31_speedfight11
+
+                    if luszcz_tarcza > 0:
+                        play sound "audio/sfx/shield.mp3"
+                        show p_brzuch
+                        $ akane_mana -= 5
+                        "{i}*Akane próbował wykonać atak wymierzony w brzuch*{/i}"
+                        hide p_brzuch
+                        jump start_speedfight11
+
+                    if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
+                        play sound "audio/sfx/brzuch.mp3"
+                        show p_brzuch
+                        $ akane_mana -= 5
+                        $ luszcz_hp_now -= 7
+                        "{i}*Akane wykonuje atak wymierzony w brzuch*{/i}"
+                        hide p_brzuch
+
+                        jump start_speedfight11
+                    else:
+                        play sound "audio/sfx/brzuch.mp3"
+                        show p_brzuch
+                        $ akane_mana -= 5
+                        "{i}*Akane wykonuje atak wymierzony w brzuch*{/i}"
+                        show screen luszcz_karty_screen
+                        label brzuch1_speedfight11:
+                            menu:
+                                "{b}Skontruj atakiem wymierzonym w stopy (1){/b}" if luszcz_stopy == 1:
+                                    if luszcz_mana < 1:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump brzuch1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz41_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_stopy = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz41_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz41_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz41_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz41_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz41_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz41_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz41_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz41_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz41_speedfight11
+
+                                        $ luszcz_hp_now -= 7
+
+                                        play sound "audio/sfx/stopy.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_stopy
+                                        $ luszcz_mana -= 1
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w stopy*{/i}"
+                                        hide l_stopy
+                                        hide p_brzuch
+                                        jump start_speedfight11
+                                
+                                "{b}Skontruj atakiem wymierzonym w kolano (3){/b}" if luszcz_kolano == 1:
+                                    if luszcz_mana < 3:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump brzuch1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz42_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_kolano = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz42_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz42_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz42_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz42_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz42_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz42_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz42_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz42_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz42_speedfight11
+
+                                        $ luszcz_hp_now -= 11
+
+                                        play sound "audio/sfx/kolano.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_kolano
+                                        $ luszcz_mana -= 3
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w kolano*{/i}"
+                                        hide l_kolano
+                                        hide p_brzuch
+                                        jump start_speedfight11
+
+                                "{b}Skontruj atakiem wymierzonym w brzuch (5){/b}" if luszcz_brzuch == 1:
+                                    if luszcz_mana < 5:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump brzuch1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz43_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_brzuch = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz43_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz43_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz43_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz43_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz43_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz43_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz43_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz43_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz43_speedfight11
+                                        
+                                        play sound "audio/sfx/brzuch.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_brzuch
+                                        $ luszcz_mana -= 5
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w brzuch*{/i}"
+                                        hide l_brzuch
+                                        hide p_brzuch
+                                        jump start_speedfight11
+                                
+                                "{b}Skontruj atakiem wymierzonym w potylicę (7){/b}" if luszcz_potylice == 1:
+                                    if luszcz_mana < 7:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump brzuch1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz44_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_potylice = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz44_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz44_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz44_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz44_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz44_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz44_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz44_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz44_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz44_speedfight11
+
+                                        $ akane_shp_now -= 10
+                                        
+                                        play sound "audio/sfx/potylice.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_potylice
+                                        $ luszcz_mana -= 7
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w potylicę*{/i}"
+                                        hide l_potylice
+                                        hide p_brzuch
+                                        jump start_speedfight11
+
+                                "{b}Nic nie rób.{/b}":
+                                    play sound "audio/sfx/brzuch.mp3"
+                                    $ luszcz_hp_now -= 7
+                                    hide screen luszcz_karty_screen
+                                    "{i}*Nie kontrujesz ataku*{/i}"
+                                    hide p_brzuch
+
+                                    jump start_speedfight11
+                
+                else:
+                    if akane_zrodelko == 1:
+                        $ kostka = renpy.random.randint(1, 4)
+                    else:
+                        $ kostka = renpy.random.randint(1, 3)
+                    if kostka == 1:
+                        $ akane_karty -= 1
+                        label los_akane32_speedfight11:
+                            if akane_karty == 4:
+                                $ akane_brzuch = 0
+                            else:
+                                $ kostka = renpy.random.randint(1, 8)
+                                if kostka == 1 and akane_skala == 0:
+                                    $ akane_skala = 1
+                                    $ akane_karty += 1
+                                    jump los_akane32_speedfight11
+                                else:
+                                    if kostka == 2 and akane_steeeeal == 0:
+                                        $ akane_steeeeal = 1
+                                        $ akane_karty += 1
+                                        jump los_akane32_speedfight11
+                                    else:
+                                        if kostka == 3 and akane_drill == 0:
+                                            $ akane_drill = 1
+                                            $ akane_karty += 1
+                                            jump los_akane32_speedfight11
+                                        else:
+                                            if kostka == 4 and akane_rece == 0:
+                                                $ akane_rece = 1
+                                                $ akane_karty += 1
+                                                jump los_akane32_speedfight11
+                                            else:
+                                                if kostka == 5 and akane_stopy == 0:
+                                                    $ akane_stopy = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane32_speedfight11
+                                                else:
+                                                    if kostka == 6 and akane_kolano == 0:
+                                                        $ akane_kolano = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane32_speedfight11
+                                                    else:
+                                                        if kostka == 7 and akane_brzuch == 0:
+                                                            $ akane_brzuch = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane32_speedfight11
+                                                        else:
+                                                            if kostka == 8 and akane_potylice == 0:
+                                                                $ akane_potylice = 1
+                                                                $ akane_karty += 1
+                                                                jump los_akane32_speedfight11
+                                                            else:
+                                                                jump los_akane32_speedfight11
+
+                        if luszcz_tarcza > 0:
+                            play sound "audio/sfx/shield.mp3"
+                            show p_brzuch
+                            $ akane_mana -= 5
+                            "{i}*Akane próbował wykonać atak wymierzony w brzuch*{/i}"
+                            hide p_brzuch
+                            jump start_speedfight11
+
+                        if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
+                            play sound "audio/sfx/brzuch.mp3"
+                            show p_brzuch
+                            $ akane_mana -= 5
+                            $ luszcz_hp_now -= 7
+                            "{i}*Akane wykonuje atak wymierzony w brzuch*{/i}"
+                            hide p_brzuch
+
+                            jump start_speedfight11
+                        else:
+                            play sound "audio/sfx/brzuch.mp3"
+                            show p_brzuch
+                            $ akane_mana -= 5
+                            "{i}*Akane wykonuje atak wymierzony w brzuch*{/i}"
+                            show screen luszcz_karty_screen
+                            label brzuch2_speedfight11:
+                                menu:
+                                    "{b}Skontruj atakiem wymierzonym w stopy (1){/b}" if luszcz_stopy == 1:
+                                        if luszcz_mana < 1:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump brzuch2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz51_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_stopy = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz51_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz51_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz51_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz51_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz51_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz51_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz51_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz51_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz51_speedfight11
+
+                                            $ luszcz_hp_now -= 7
+
+                                            play sound "audio/sfx/stopy.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_stopy
+                                            $ luszcz_mana -= 1
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w stopy*{/i}"
+                                            hide l_stopy
+                                            hide p_brzuch
+                                            jump start_speedfight11
+                                    
+                                    "{b}Skontruj atakiem wymierzonym w kolano (3){/b}" if luszcz_kolano == 1:
+                                        if luszcz_mana < 3:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump brzuch2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz52_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_kolano = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz52_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz52_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz52_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz52_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz52_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz52_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz52_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz52_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz52_speedfight11
+
+                                            $ luszcz_hp_now -= 11
+
+                                            play sound "audio/sfx/kolano.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_kolano
+                                            $ luszcz_mana -= 3
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w kolano*{/i}"
+                                            hide l_kolano
+                                            hide p_brzuch
+                                            jump start_speedfight11
+
+                                    "{b}Skontruj atakiem wymierzonym w brzuch (5){/b}" if luszcz_brzuch == 1:
+                                        if luszcz_mana < 5:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump brzuch2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz53_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_brzuch = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz53_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz53_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz53_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz53_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz53_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz53_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz53_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz53_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz53_speedfight11
+                                            
+                                            play sound "audio/sfx/brzuch.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_brzuch
+                                            $ luszcz_mana -= 5
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w brzuch*{/i}"
+                                            hide l_brzuch
+                                            hide p_brzuch
+                                            jump start_speedfight11
+                                    
+                                    "{b}Skontruj atakiem wymierzonym w potylicę (7){/b}" if luszcz_potylice == 1:
+                                        if luszcz_mana < 7:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump brzuch2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz54_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_potylice = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz54_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz54_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz54_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz54_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz54_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz54_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz54_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz54_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz54_speedfight11
+
+                                            $ akane_shp_now -= 10
+                                            
+                                            play sound "audio/sfx/potylice.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_potylice
+                                            $ luszcz_mana -= 7
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w potylicę*{/i}"
+                                            hide l_potylice
+                                            hide p_brzuch
+                                            jump start_speedfight11
+
+                                    "{b}Nic nie rób.{/b}":
+                                        play sound "audio/sfx/brzuch.mp3"
+                                        $ luszcz_hp_now -= 7
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie kontrujesz ataku*{/i}"
+                                        hide p_brzuch
+
+                                        jump start_speedfight11
+
+            if akane_rece == 1 and akane_mana >= 8 and akane_shp_now + 6 <= akane_shp:
+                if akane_mana == 10:
+                    $ akane_karty -= 1
+                    label los_akane6_speedfight11:
+                        if akane_karty == 4:
+                            $ akane_rece = 0
+                        else:
+                            $ kostka = renpy.random.randint(1, 8)
+                            if kostka == 1 and akane_skala == 0:
+                                $ akane_skala = 1
+                                $ akane_karty += 1
+                                jump los_akane6_speedfight11
+                            else:
+                                if kostka == 2 and akane_steeeeal == 0:
+                                    $ akane_steeeeal = 1
+                                    $ akane_karty += 1
+                                    jump los_akane6_speedfight11
+                                else:
+                                    if kostka == 3 and akane_drill == 0:
+                                        $ akane_drill = 1
+                                        $ akane_karty += 1
+                                        jump los_akane6_speedfight11
+                                    else:
+                                        if kostka == 4 and akane_rece == 0:
+                                            $ akane_rece = 1
+                                            $ akane_karty += 1
+                                            jump los_akane6_speedfight11
+                                        else:
+                                            if kostka == 5 and akane_stopy == 0:
+                                                $ akane_stopy = 1
+                                                $ akane_karty += 1
+                                                jump los_akane6_speedfight11
+                                            else:
+                                                if kostka == 6 and akane_kolano == 0:
+                                                    $ akane_kolano = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane6_speedfight11
+                                                else:
+                                                    if kostka == 7 and akane_brzuch == 0:
+                                                        $ akane_brzuch = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane6_speedfight11
+                                                    else:
+                                                        if kostka == 8 and akane_potylice == 0:
+                                                            $ akane_potylice = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane6_speedfight11
+                                                        else:
+                                                            jump los_akane6_speedfight11
+
+                    if akane_shp_now + 4 > akane_shp:
+                        $ akane_shp_now = akane_shp
+                    else:
+                        $ akane_shp_now += 4
+                    $ akane_mana -= 8
+                    play sound "audio/sfx/heal.mp3"
+                    show p_rece
+                    "{i}Akane użył umięjetności ”Ręce, które leczą”{/i}"
+                    hide p_rece
                     jump start_speedfight11
                 
                 else:
@@ -1942,59 +3324,758 @@ label speedfight11:
                         $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
-                        label los_akane3_speedfight11:
+                        label los_akane7_speedfight11:
                             if akane_karty == 4:
-                                $ akane_skala = 0
+                                $ akane_rece = 0
                             else:
                                 $ kostka = renpy.random.randint(1, 8)
                                 if kostka == 1 and akane_skala == 0:
                                     $ akane_skala = 1
                                     $ akane_karty += 1
-                                    jump los_akane3_speedfight11
+                                    jump los_akane7_speedfight11
                                 else:
                                     if kostka == 2 and akane_steeeeal == 0:
                                         $ akane_steeeeal = 1
                                         $ akane_karty += 1
-                                        jump los_akane3_speedfight11
+                                        jump los_akane7_speedfight11
                                     else:
                                         if kostka == 3 and akane_drill == 0:
                                             $ akane_drill = 1
                                             $ akane_karty += 1
-                                            jump los_akane3_speedfight11
+                                            jump los_akane7_speedfight11
                                         else:
                                             if kostka == 4 and akane_rece == 0:
                                                 $ akane_rece = 1
                                                 $ akane_karty += 1
-                                                jump los_akane3_speedfight11
+                                                jump los_akane7_speedfight11
                                             else:
                                                 if kostka == 5 and akane_stopy == 0:
                                                     $ akane_stopy = 1
                                                     $ akane_karty += 1
-                                                    jump los_akane3_speedfight11
+                                                    jump los_akane7_speedfight11
                                                 else:
                                                     if kostka == 6 and akane_kolano == 0:
                                                         $ akane_kolano = 1
                                                         $ akane_karty += 1
-                                                        jump los_akane3_speedfight11
+                                                        jump los_akane7_speedfight11
                                                     else:
                                                         if kostka == 7 and akane_brzuch == 0:
                                                             $ akane_brzuch = 1
                                                             $ akane_karty += 1
-                                                            jump los_akane3_speedfight11
+                                                            jump los_akane7_speedfight11
                                                         else:
                                                             if kostka == 8 and akane_potylice == 0:
                                                                 $ akane_potylice = 1
                                                                 $ akane_karty += 1
-                                                                jump los_akane3_speedfight11
+                                                                jump los_akane7_speedfight11
                                                             else:
-                                                                jump los_akane3_speedfight11
-                        $ akane_tarcza = 3
-                        $ akane_mana -= 4
-                        play sound "audio/sfx/shield.mp3"
-                        show p_skala
-                        "{i}Akane użył umięjetności ”Twardy jak Skała”{/i}"
-                        hide p_skala
+                                                                jump los_akane7_speedfight11
+                        if akane_shp_now + 4 > akane_shp:
+                            $ akane_shp_now = akane_shp
+                        else:
+                            $ akane_shp_now += 4
+                        $ akane_mana -= 8
+                        play sound "audio/sfx/heal.mp3"
+                        show p_rece
+                        "{i}Akane użył umięjetności ”Ręce, które leczą”{/i}"
+                        hide p_rece
                         jump start_speedfight11
+
+            if akane_kolano == 1 and akane_mana >= 3:
+                if akane_mana == 10:
+                    $ akane_karty -= 1
+                    label los_akane26_speedfight11:
+                        if akane_karty == 4:
+                            $ akane_kolano = 0
+                        else:
+                            $ kostka = renpy.random.randint(1, 8)
+                            if kostka == 1 and akane_skala == 0:
+                                $ akane_skala = 1
+                                $ akane_karty += 1
+                                jump los_akane26_speedfight11
+                            else:
+                                if kostka == 2 and akane_steeeeal == 0:
+                                    $ akane_steeeeal = 1
+                                    $ akane_karty += 1
+                                    jump los_akane26_speedfight11
+                                else:
+                                    if kostka == 3 and akane_drill == 0:
+                                        $ akane_drill = 1
+                                        $ akane_karty += 1
+                                        jump los_akane26_speedfight11
+                                    else:
+                                        if kostka == 4 and akane_rece == 0:
+                                            $ akane_rece = 1
+                                            $ akane_karty += 1
+                                            jump los_akane26_speedfight11
+                                        else:
+                                            if kostka == 5 and akane_stopy == 0:
+                                                $ akane_stopy = 1
+                                                $ akane_karty += 1
+                                                jump los_akane26_speedfight11
+                                            else:
+                                                if kostka == 6 and akane_kolano == 0:
+                                                    $ akane_kolano = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane26_speedfight11
+                                                else:
+                                                    if kostka == 7 and akane_brzuch == 0:
+                                                        $ akane_brzuch = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane26_speedfight11
+                                                    else:
+                                                        if kostka == 8 and akane_potylice == 0:
+                                                            $ akane_potylice = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane26_speedfight11
+                                                        else:
+                                                            jump los_akane26_speedfight11
+
+                    if luszcz_tarcza > 0:
+                        play sound "audio/sfx/shield.mp3"
+                        show p_kolano
+                        $ akane_mana -= 3
+                        "{i}*Akane próbował wykonać atak wymierzony w kolano*{/i}"
+                        hide p_kolano
+                        jump start_speedfight11
+
+                    if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
+                        play sound "audio/sfx/kolano.mp3"
+                        show p_kolano
+                        $ akane_mana -= 3
+                        $ luszcz_hp_now -= 4
+                        "{i}*Akane wykonuje atak wymierzony w kolano*{/i}"
+                        hide p_kolano
+
+                        jump start_speedfight11
+                    else:
+                        play sound "audio/sfx/kolano.mp3"
+                        show p_kolano
+                        $ akane_mana -= 3
+                        "{i}*Akane wykonuje atak wymierzony w kolano*{/i}"
+                        show screen luszcz_karty_screen
+                        label kolano1_speedfight11:
+                            menu:
+                                "{b}Skontruj atakiem wymierzonym w stopy (1){/b}" if luszcz_stopy == 1:
+                                    if luszcz_mana < 1:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump kolano1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz103_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_stopy = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz103_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz103_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz103_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz103_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz103_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz103_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz103_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz103_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz103_speedfight11
+
+                                        $ luszcz_hp_now -= 5
+
+                                        play sound "audio/sfx/stopy.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_stopy
+                                        $ luszcz_mana -= 1
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w stopy*{/i}"
+                                        hide l_stopy
+                                        hide p_kolano
+                                        jump start_speedfight11
+                                
+                                "{b}Skontruj atakiem wymierzonym w kolano (3){/b}" if luszcz_kolano == 1:
+                                    if luszcz_mana < 3:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump kolano1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz104_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_kolano = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz104_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz104_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz104_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz104_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz104_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz104_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz104_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz104_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz104_speedfight11
+
+                                        play sound "audio/sfx/kolano.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_kolano
+                                        $ luszcz_mana -= 3
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w kolano*{/i}"
+                                        hide l_kolano
+                                        hide p_kolano
+                                        jump start_speedfight11
+
+                                "{b}Skontruj atakiem wymierzonym w brzuch (5){/b}" if luszcz_brzuch == 1:
+                                    if luszcz_mana < 5:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump kolano1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz105_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_brzuch = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz105_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz105_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz105_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz105_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz105_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz105_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz105_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz105_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz105_speedfight11
+
+                                        $ akane_shp_now -= 7
+                                        
+                                        play sound "audio/sfx/brzuch.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_brzuch
+                                        $ luszcz_mana -= 5
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w brzuch*{/i}"
+                                        hide l_brzuch
+                                        hide p_kolano
+                                        jump start_speedfight11
+                                
+                                "{b}Skontruj atakiem wymierzonym w potylicę (7){/b}" if luszcz_potylice == 1:
+                                    if luszcz_mana < 7:
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie masz wystarczajaco many*{/i}"
+                                        show screen luszcz_karty_screen
+                                        jump kolano1_speedfight11
+                                    else:
+                                        $ luszcz_karty -= 1
+                                        label los_luszcz106_speedfight11:
+                                            if luszcz_karty == 4:
+                                                $ luszcz_potylice = 0
+                                            else:
+                                                $ kostka = renpy.random.randint(1, 8)
+                                                if kostka == 1 and luszcz_skala == 0:
+                                                    $ luszcz_skala = 1
+                                                    $ luszcz_karty += 1
+                                                    jump los_luszcz106_speedfight11
+                                                else:
+                                                    if kostka == 2 and luszcz_steeeeal == 0:
+                                                        $ luszcz_steeeeal = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz106_speedfight11
+                                                    else:
+                                                        if kostka == 3 and luszcz_drill == 0:
+                                                            $ luszcz_drill = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz106_speedfight11
+                                                        else:
+                                                            if kostka == 4 and luszcz_rece == 0:
+                                                                $ luszcz_rece = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz106_speedfight11
+                                                            else:
+                                                                if kostka == 5 and luszcz_stopy == 0:
+                                                                    $ luszcz_stopy = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz106_speedfight11
+                                                                else:
+                                                                    if kostka == 6 and luszcz_kolano == 0:
+                                                                        $ luszcz_kolano = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz106_speedfight11
+                                                                    else:
+                                                                        if kostka == 7 and luszcz_brzuch == 0:
+                                                                            $ luszcz_brzuch = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz106_speedfight11
+                                                                        else:
+                                                                            if kostka == 8 and luszcz_potylice == 0:
+                                                                                $ luszcz_potylice = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz106_speedfight11
+                                                                            else:
+                                                                                jump los_luszcz106_speedfight11
+
+                                        $ luszcz_hp_now -= 4
+                                        
+                                        play sound "audio/sfx/potylice.mp3"
+                                        hide screen luszcz_karty_screen
+                                        show l_potylice
+                                        $ luszcz_mana -= 7
+                                        "{i}*Łuszcz kontruje go atakiem wymierzonym w potylicę*{/i}"
+                                        hide l_potylice
+                                        hide p_kolano
+                                        jump start_speedfight11
+
+                                "{b}Nic nie rób.{/b}":
+                                    play sound "audio/sfx/kolano.mp3"
+                                    $ luszcz_hp_now -= 4
+                                    hide screen luszcz_karty_screen
+                                    "{i}*Nie kontrujesz ataku*{/i}"
+                                    hide p_kolano
+
+                                    jump start_speedfight11
+                
+                else:
+                    if akane_zrodelko == 1:
+                        $ kostka = renpy.random.randint(1, 4)
+                    else:
+                        $ kostka = renpy.random.randint(1, 3)
+                    if kostka == 1:
+                        $ akane_karty -= 1
+                        label los_akane27_speedfight11:
+                            if akane_karty == 4:
+                                $ akane_kolano = 0
+                            else:
+                                $ kostka = renpy.random.randint(1, 8)
+                                if kostka == 1 and akane_skala == 0:
+                                    $ akane_skala = 1
+                                    $ akane_karty += 1
+                                    jump los_akane27_speedfight11
+                                else:
+                                    if kostka == 2 and akane_steeeeal == 0:
+                                        $ akane_steeeeal = 1
+                                        $ akane_karty += 1
+                                        jump los_akane27_speedfight11
+                                    else:
+                                        if kostka == 3 and akane_drill == 0:
+                                            $ akane_drill = 1
+                                            $ akane_karty += 1
+                                            jump los_akane27_speedfight11
+                                        else:
+                                            if kostka == 4 and akane_rece == 0:
+                                                $ akane_rece = 1
+                                                $ akane_karty += 1
+                                                jump los_akane27_speedfight11
+                                            else:
+                                                if kostka == 5 and akane_stopy == 0:
+                                                    $ akane_stopy = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane27_speedfight11
+                                                else:
+                                                    if kostka == 6 and akane_kolano == 0:
+                                                        $ akane_kolano = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane27_speedfight11
+                                                    else:
+                                                        if kostka == 7 and akane_brzuch == 0:
+                                                            $ akane_brzuch = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane27_speedfight11
+                                                        else:
+                                                            if kostka == 8 and akane_potylice == 0:
+                                                                $ akane_potylice = 1
+                                                                $ akane_karty += 1
+                                                                jump los_akane27_speedfight11
+                                                            else:
+                                                                jump los_akane27_speedfight11
+
+                        if luszcz_tarcza > 0:
+                            play sound "audio/sfx/shield.mp3"
+                            show p_kolano
+                            $ akane_mana -= 3
+                            "{i}*Akane próbował wykonać atak wymierzony w kolano*{/i}"
+                            hide p_kolano
+                            jump start_speedfight11
+
+                        if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
+                            play sound "audio/sfx/kolano.mp3"
+                            show p_kolano
+                            $ akane_mana -= 3
+                            $ luszcz_hp_now -= 4
+                            "{i}*Akane wykonuje atak wymierzony w kolano*{/i}"
+                            hide p_kolano
+
+                            jump start_speedfight11
+                        else:
+                            play sound "audio/sfx/kolano.mp3"
+                            show p_kolano
+                            $ akane_mana -= 3
+                            "{i}*Akane wykonuje atak wymierzony w kolano*{/i}"
+                            show screen luszcz_karty_screen
+                            label kolano2_speedfight11:
+                                menu:
+                                    "{b}Skontruj atakiem wymierzonym w stopy (1){/b}" if luszcz_stopy == 1:
+                                        if luszcz_mana < 1:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump kolano2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz30_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_stopy = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz30_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz30_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz30_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz30_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz30_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz30_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz30_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz30_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz30_speedfight11
+
+                                            $ luszcz_hp_now -= 5
+
+                                            play sound "audio/sfx/stopy.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_stopy
+                                            $ luszcz_mana -= 1
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w stopy*{/i}"
+                                            hide l_stopy
+                                            hide p_kolano
+                                            jump start_speedfight11
+                                    
+                                    "{b}Skontruj atakiem wymierzonym w kolano (3){/b}" if luszcz_kolano == 1:
+                                        if luszcz_mana < 3:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump kolano2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz31_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_kolano = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz31_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz31_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz31_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz31_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz31_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz31_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz31_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz31_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz31_speedfight11
+
+                                            play sound "audio/sfx/kolano.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_kolano
+                                            $ luszcz_mana -= 3
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w kolano*{/i}"
+                                            hide l_kolano
+                                            hide p_kolano
+                                            jump start_speedfight11
+
+                                    "{b}Skontruj atakiem wymierzonym w brzuch (5){/b}" if luszcz_brzuch == 1:
+                                        if luszcz_mana < 5:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump kolano2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz32_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_brzuch = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz32_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz32_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz32_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz32_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz32_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz32_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz32_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz32_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz32_speedfight11
+
+                                            $ akane_shp_now -= 7
+                                            
+                                            play sound "audio/sfx/brzuch.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_brzuch
+                                            $ luszcz_mana -= 5
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w brzuch*{/i}"
+                                            hide l_brzuch
+                                            hide p_kolano
+                                            jump start_speedfight11
+                                    
+                                    "{b}Skontruj atakiem wymierzonym w potylicę (7){/b}" if luszcz_potylice == 1:
+                                        if luszcz_mana < 7:
+                                            hide screen luszcz_karty_screen
+                                            "{i}*Nie masz wystarczajaco many*{/i}"
+                                            show screen luszcz_karty_screen
+                                            jump kolano2_speedfight11
+                                        else:
+                                            $ luszcz_karty -= 1
+                                            label los_luszcz33_speedfight11:
+                                                if luszcz_karty == 4:
+                                                    $ luszcz_potylice = 0
+                                                else:
+                                                    $ kostka = renpy.random.randint(1, 8)
+                                                    if kostka == 1 and luszcz_skala == 0:
+                                                        $ luszcz_skala = 1
+                                                        $ luszcz_karty += 1
+                                                        jump los_luszcz33_speedfight11
+                                                    else:
+                                                        if kostka == 2 and luszcz_steeeeal == 0:
+                                                            $ luszcz_steeeeal = 1
+                                                            $ luszcz_karty += 1
+                                                            jump los_luszcz33_speedfight11
+                                                        else:
+                                                            if kostka == 3 and luszcz_drill == 0:
+                                                                $ luszcz_drill = 1
+                                                                $ luszcz_karty += 1
+                                                                jump los_luszcz33_speedfight11
+                                                            else:
+                                                                if kostka == 4 and luszcz_rece == 0:
+                                                                    $ luszcz_rece = 1
+                                                                    $ luszcz_karty += 1
+                                                                    jump los_luszcz33_speedfight11
+                                                                else:
+                                                                    if kostka == 5 and luszcz_stopy == 0:
+                                                                        $ luszcz_stopy = 1
+                                                                        $ luszcz_karty += 1
+                                                                        jump los_luszcz33_speedfight11
+                                                                    else:
+                                                                        if kostka == 6 and luszcz_kolano == 0:
+                                                                            $ luszcz_kolano = 1
+                                                                            $ luszcz_karty += 1
+                                                                            jump los_luszcz33_speedfight11
+                                                                        else:
+                                                                            if kostka == 7 and luszcz_brzuch == 0:
+                                                                                $ luszcz_brzuch = 1
+                                                                                $ luszcz_karty += 1
+                                                                                jump los_luszcz33_speedfight11
+                                                                            else:
+                                                                                if kostka == 8 and luszcz_potylice == 0:
+                                                                                    $ luszcz_potylice = 1
+                                                                                    $ luszcz_karty += 1
+                                                                                    jump los_luszcz33_speedfight11
+                                                                                else:
+                                                                                    jump los_luszcz33_speedfight11
+
+                                            $ luszcz_hp_now -= 4
+                                            
+                                            play sound "audio/sfx/potylice.mp3"
+                                            hide screen luszcz_karty_screen
+                                            show l_potylice
+                                            $ luszcz_mana -= 7
+                                            "{i}*Łuszcz kontruje go atakiem wymierzonym w potylicę*{/i}"
+                                            hide l_potylice
+                                            hide p_kolano
+                                            jump start_speedfight11
+
+                                    "{b}Nic nie rób.{/b}":
+                                        play sound "audio/sfx/kolano.mp3"
+                                        $ luszcz_hp_now -= 4
+                                        hide screen luszcz_karty_screen
+                                        "{i}*Nie kontrujesz ataku*{/i}"
+                                        hide p_kolano
+
+                                        jump start_speedfight11
 
             if akane_steeeeal == 1 and akane_mana >= 3 and luszcz_mana >= 2:
                 if akane_mana == 10:
@@ -2125,132 +4206,6 @@ label speedfight11:
                         hide p_steeeeal
                         jump start_speedfight11
             
-            if akane_rece == 1 and akane_mana >= 8 and akane_shp_now + 6 <= akane_shp:
-                if akane_mana == 10:
-                    $ akane_karty -= 1
-                    label los_akane6_speedfight11:
-                        if akane_karty == 4:
-                            $ akane_rece = 0
-                        else:
-                            $ kostka = renpy.random.randint(1, 8)
-                            if kostka == 1 and akane_skala == 0:
-                                $ akane_skala = 1
-                                $ akane_karty += 1
-                                jump los_akane6_speedfight11
-                            else:
-                                if kostka == 2 and akane_steeeeal == 0:
-                                    $ akane_steeeeal = 1
-                                    $ akane_karty += 1
-                                    jump los_akane6_speedfight11
-                                else:
-                                    if kostka == 3 and akane_drill == 0:
-                                        $ akane_drill = 1
-                                        $ akane_karty += 1
-                                        jump los_akane6_speedfight11
-                                    else:
-                                        if kostka == 4 and akane_rece == 0:
-                                            $ akane_rece = 1
-                                            $ akane_karty += 1
-                                            jump los_akane6_speedfight11
-                                        else:
-                                            if kostka == 5 and akane_stopy == 0:
-                                                $ akane_stopy = 1
-                                                $ akane_karty += 1
-                                                jump los_akane6_speedfight11
-                                            else:
-                                                if kostka == 6 and akane_kolano == 0:
-                                                    $ akane_kolano = 1
-                                                    $ akane_karty += 1
-                                                    jump los_akane6_speedfight11
-                                                else:
-                                                    if kostka == 7 and akane_brzuch == 0:
-                                                        $ akane_brzuch = 1
-                                                        $ akane_karty += 1
-                                                        jump los_akane6_speedfight11
-                                                    else:
-                                                        if kostka == 8 and akane_potylice == 0:
-                                                            $ akane_potylice = 1
-                                                            $ akane_karty += 1
-                                                            jump los_akane6_speedfight11
-                                                        else:
-                                                            jump los_akane6_speedfight11
-
-                    if akane_shp_now + 4 > akane_shp:
-                        $ akane_shp_now = akane_shp
-                    else:
-                        $ akane_shp_now += 4
-                    $ akane_mana -= 8
-                    play sound "audio/sfx/heal.mp3"
-                    show p_rece
-                    "{i}Akane użył umięjetności ”Ręce, które leczą”{/i}"
-                    hide p_rece
-                    jump start_speedfight11
-                
-                else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
-                    else:
-                        $ kostka = renpy.random.randint(1, 3)
-                    if kostka == 1:
-                        $ akane_karty -= 1
-                        label los_akane7_speedfight11:
-                            if akane_karty == 4:
-                                $ akane_rece = 0
-                            else:
-                                $ kostka = renpy.random.randint(1, 8)
-                                if kostka == 1 and akane_skala == 0:
-                                    $ akane_skala = 1
-                                    $ akane_karty += 1
-                                    jump los_akane7_speedfight11
-                                else:
-                                    if kostka == 2 and akane_steeeeal == 0:
-                                        $ akane_steeeeal = 1
-                                        $ akane_karty += 1
-                                        jump los_akane7_speedfight11
-                                    else:
-                                        if kostka == 3 and akane_drill == 0:
-                                            $ akane_drill = 1
-                                            $ akane_karty += 1
-                                            jump los_akane7_speedfight11
-                                        else:
-                                            if kostka == 4 and akane_rece == 0:
-                                                $ akane_rece = 1
-                                                $ akane_karty += 1
-                                                jump los_akane7_speedfight11
-                                            else:
-                                                if kostka == 5 and akane_stopy == 0:
-                                                    $ akane_stopy = 1
-                                                    $ akane_karty += 1
-                                                    jump los_akane7_speedfight11
-                                                else:
-                                                    if kostka == 6 and akane_kolano == 0:
-                                                        $ akane_kolano = 1
-                                                        $ akane_karty += 1
-                                                        jump los_akane7_speedfight11
-                                                    else:
-                                                        if kostka == 7 and akane_brzuch == 0:
-                                                            $ akane_brzuch = 1
-                                                            $ akane_karty += 1
-                                                            jump los_akane7_speedfight11
-                                                        else:
-                                                            if kostka == 8 and akane_potylice == 0:
-                                                                $ akane_potylice = 1
-                                                                $ akane_karty += 1
-                                                                jump los_akane7_speedfight11
-                                                            else:
-                                                                jump los_akane7_speedfight11
-                        if akane_shp_now + 4 > akane_shp:
-                            $ akane_shp_now = akane_shp
-                        else:
-                            $ akane_shp_now += 4
-                        $ akane_mana -= 8
-                        play sound "audio/sfx/heal.mp3"
-                        show p_rece
-                        "{i}Akane użył umięjetności ”Ręce, które leczą”{/i}"
-                        hide p_rece
-                        jump start_speedfight11
-
-
             if akane_stopy == 1 and akane_mana >= 1:
                 if akane_mana == 10:
                     $ akane_karty -= 1
@@ -2590,10 +4545,9 @@ label speedfight11:
 
                                 "{b}Nic nie rób.{/b}":
                                     play sound "audio/sfx/stopy.mp3"
-                                    show p_stopy
                                     $ luszcz_hp_now -= 1
                                     hide screen luszcz_karty_screen
-                                    "{i}*Akane wykonuje atak wymierzony w stopy*{/i}"
+                                    "{i}*Nie kontrujesz ataku*{/i}"
                                     hide p_stopy
 
                                     jump start_speedfight11
@@ -2941,12 +4895,129 @@ label speedfight11:
 
                                     "{b}Nic nie rób.{/b}":
                                         play sound "audio/sfx/stopy.mp3"
-                                        show p_stopy
                                         $ luszcz_hp_now -= 1
                                         hide screen luszcz_karty_screen
-                                        "{i}*Akane wykonuje atak wymierzony w stopy*{/i}"
+                                        "{i}*Nie kontrujesz ataku*{/i}"
                                         hide p_stopy
 
                                         jump start_speedfight11
+
+            if akane_skala == 1 and akane_mana >= 4:
+                if akane_mana == 10:
+                    $ akane_karty -= 1
+                    label los_akane2_speedfight11:
+                        if akane_karty == 4:
+                            $ akane_skala = 0
+                        else:
+                            $ kostka = renpy.random.randint(1, 8)
+                            if kostka == 1 and akane_skala == 0:
+                                $ akane_skala = 1
+                                $ akane_karty += 1
+                                jump los_akane2_speedfight11
+                            else:
+                                if kostka == 2 and akane_steeeeal == 0:
+                                    $ akane_steeeeal = 1
+                                    $ akane_karty += 1
+                                    jump los_akane2_speedfight11
+                                else:
+                                    if kostka == 3 and akane_drill == 0:
+                                        $ akane_drill = 1
+                                        $ akane_karty += 1
+                                        jump los_akane2_speedfight11
+                                    else:
+                                        if kostka == 4 and akane_rece == 0:
+                                            $ akane_rece = 1
+                                            $ akane_karty += 1
+                                            jump los_akane2_speedfight11
+                                        else:
+                                            if kostka == 5 and akane_stopy == 0:
+                                                $ akane_stopy = 1
+                                                $ akane_karty += 1
+                                                jump los_akane2_speedfight11
+                                            else:
+                                                if kostka == 6 and akane_kolano == 0:
+                                                    $ akane_kolano = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane2_speedfight11
+                                                else:
+                                                    if kostka == 7 and akane_brzuch == 0:
+                                                        $ akane_brzuch = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane2_speedfight11
+                                                    else:
+                                                        if kostka == 8 and akane_potylice == 0:
+                                                            $ akane_potylice = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane2_speedfight11
+                                                        else:
+                                                            jump los_akane2_speedfight11
+                    $ akane_tarcza = 3
+                    $ akane_mana -= 4
+                    play sound "audio/sfx/shield.mp3"
+                    show p_skala
+                    "{i}Akane użył umięjetności ”Twardy jak Skała”{/i}"
+                    hide p_skala
+                    jump start_speedfight11
+                
+                else:
+                    if akane_zrodelko == 1:
+                        $ kostka = renpy.random.randint(1, 4)
+                    else:
+                        $ kostka = renpy.random.randint(1, 3)
+                    if kostka == 1:
+                        $ akane_karty -= 1
+                        label los_akane3_speedfight11:
+                            if akane_karty == 4:
+                                $ akane_skala = 0
+                            else:
+                                $ kostka = renpy.random.randint(1, 8)
+                                if kostka == 1 and akane_skala == 0:
+                                    $ akane_skala = 1
+                                    $ akane_karty += 1
+                                    jump los_akane3_speedfight11
+                                else:
+                                    if kostka == 2 and akane_steeeeal == 0:
+                                        $ akane_steeeeal = 1
+                                        $ akane_karty += 1
+                                        jump los_akane3_speedfight11
+                                    else:
+                                        if kostka == 3 and akane_drill == 0:
+                                            $ akane_drill = 1
+                                            $ akane_karty += 1
+                                            jump los_akane3_speedfight11
+                                        else:
+                                            if kostka == 4 and akane_rece == 0:
+                                                $ akane_rece = 1
+                                                $ akane_karty += 1
+                                                jump los_akane3_speedfight11
+                                            else:
+                                                if kostka == 5 and akane_stopy == 0:
+                                                    $ akane_stopy = 1
+                                                    $ akane_karty += 1
+                                                    jump los_akane3_speedfight11
+                                                else:
+                                                    if kostka == 6 and akane_kolano == 0:
+                                                        $ akane_kolano = 1
+                                                        $ akane_karty += 1
+                                                        jump los_akane3_speedfight11
+                                                    else:
+                                                        if kostka == 7 and akane_brzuch == 0:
+                                                            $ akane_brzuch = 1
+                                                            $ akane_karty += 1
+                                                            jump los_akane3_speedfight11
+                                                        else:
+                                                            if kostka == 8 and akane_potylice == 0:
+                                                                $ akane_potylice = 1
+                                                                $ akane_karty += 1
+                                                                jump los_akane3_speedfight11
+                                                            else:
+                                                                jump los_akane3_speedfight11
+                        $ akane_tarcza = 3
+                        $ akane_mana -= 4
+                        play sound "audio/sfx/shield.mp3"
+                        show p_skala
+                        "{i}Akane użył umięjetności ”Twardy jak Skała”{/i}"
+                        hide p_skala
+                        jump start_speedfight11
 
             jump start_speedfight11

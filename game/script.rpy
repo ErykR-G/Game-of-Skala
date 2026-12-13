@@ -39,6 +39,10 @@ label postacie:
     define random1 = Character("Random", color="#4e4e8a")
     define nikt = Character("???", color="#6a6a6e")
 
+    define luszcz1 = Character("Jaciem Czułsz", color="#1d0cbb")
+    define luszcz2 = Character("Ziemniak", color="#1d0cbb")
+    define luszcz3 = Character("Pokojówka Kunegunda", color="#1d0cbb")
+
     define luszcz = Character("Łuszcz", color="#1d0cbb")
     image luszcz siedzi right = Transform("luszcz siedzi", xzoom=-1) 
     image luszcz zmentzony right = Transform("luszcz zmentzony", xzoom=-1) 

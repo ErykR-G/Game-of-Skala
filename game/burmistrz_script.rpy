@@ -633,6 +633,7 @@ label burmistrz:
         show tanya neutral right at center
         show kartaginczyk1 neutral at right
         show kartaginczyk2 neutral at slightright
+        $ tanya_znana = 1
 
         tanya "żołnierze! Przygotować się do blitzkriegu! Musimy dotrzeć do ich stolicy zanim ktokol…."
 

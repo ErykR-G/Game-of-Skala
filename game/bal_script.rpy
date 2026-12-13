@@ -8,6 +8,8 @@ default tarczownik_gadka = 0
 default gadka = 0
 default l1 = 0
 
+default tanya_znana = 0
+
 default bomba = 1
 default urban_spotkanie = 0
 default alko_lvl = 0
@@ -17,6 +19,7 @@ default btask1 = 0
 default btask2 = 0
 default btask3 = 0
 default btask4 = 0
+default btask5 = 0
 
 default zapro = 0
 
@@ -32,6 +35,20 @@ default kalachp = 0
 default maciakp = 0
 
 default przebranie = 0
+
+default luszcz_mana = 0
+default luszcz_karty = 0
+default luszcz_zrodelko = 1
+default luszcz_tarcza = 0
+
+default luszcz_skala = 0
+default luszcz_steeeeal = 0
+default luszcz_drill = 0
+default luszcz_rece = 0
+default luszcz_stopy = 0
+default luszcz_kolano = 0
+default luszcz_brzuch = 0
+default luszcz_potylice = 0
 
 label bal:
     label bal1:
@@ -6797,5 +6814,370 @@ label bal:
             luszcz "..."
             luszcz "Nie powiniennem był tu przychodzić..."
 
+    label btask5:
+        $ btask5 = 1
+        stop music
+        scene bg black with fade
+        scene bg bal10 with fade
+        $ timer += 15
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.25, delay=0.3)
+
+        show luszcz bal at left
+
+        luszcz "To chyba tutaj…"
+
+        show eminem neutral at slightright
+
+        cid "O jesteś Łuszczu! Chodź tu do mnie szybko!"
+
+        show luszcz bal at slightleft
+
+        cid "Musimy cię szybko przebrać, bo turniej się zaraz zacznie!"
+
+        luszcz "Chwila, po co mam się przebierać?"
+
+        cid "Żeby nikt nie odkrył twojej prawdziwej potęgi głuptasku!"
+
+        show luszcz bal_blush
+
+        luszcz "…"
+
+        show luszcz bal
+
+        cid "To w co chcesz się przebrać?"
+        cid "Mam strój szalonego naukowca, ziemniaka i pokojówki"
+
+        menu:
+            "{b}Co wybrać?{/b}"
+
+            "{b}Strój szalonego naukowca{/b}":
+                $ przebranie = 1
+
+                luszcz "Emmm, najlepsze jest chyba przebranie szalonego naukowca"
+
+                cid "Oke to zamknij oczka, a ja ci założę przebranie"
+
+            "{b}Strój ziemniaka{/b}":
+                $ przebranie = 2
+
+                luszcz "Zawsze chciałem sprawdzić czy dobrze wizualizuje sobie jakbym wyglądał w stroju ziemniaka…"
+
+                cid "Oke to zamknij oczka, a ja ci założę przebranie"
+
+            "{b}Strój pokojówki{/b}":
+                $ przebranie = 3
+
+                show luszcz bal_blush
+
+                luszcz "To nie tak, że chcę założyć strój pokojówki czy coś!"
+
+                show luszcz bal
+
+                luszcz "Po prostu, po prostu on gwarantuje największą anonimowość!"
+
+                cid "…"
+                cid "tsundere"
+
+                show luszcz bal_blush
+                
+                luszcz "grrrr…"
+
+                cid "Dobra, dobra nie warcz już tak tylko zamknij oczka, a ja Ci go założę"
+
+                show luszcz bal
+        
+        luszcz "Trochę gejowe ale ok"
+
+        scene bg black with fade
+        $ renpy.music.set_volume(0.0, delay=0.2)
+
+        "{i}*Przyjemną minutkę później*{/i}"
+
+        $ fight_on = 1
+        $ luszcz_nic = 2
+        if luszcz_klata == 2:
+            $ luszcz_klata = 1
+            $ klata_liczba += 1
+            $ luszcz_hp -= 7
+        if ring == 2:
+            $ ring = 1
+        if vr == 2:
+            $ vr = 1
+        if memy == 2:
+            $ memy = 1
+        if ziemia == 2:
+            $ ziemia = 1
+        if zloty == 2:
+            $ zloty = 1
+        if nogi == 2:
+            $ nogi = 1
+            $ luszcz_hp -= 15
+        
+        if luszcz_przepychaczka == 2:
+            $ luszcz_min_attack -= 2
+            $ luszcz_max_attack -= 2
+            $ luszcz_przepychaczka = 1
+            $ przepychaczka_liczba += 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+        
+        if stop == 2:
+            $ luszcz_min_attack -= 1
+            $ luszcz_max_attack -= 2
+            $ stop = 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+
+        if miecz_swietlny == 4:
+            $ luszcz_min_attack -= 3
+            $ luszcz_max_attack -= 2
+            $ miecz_swietlny = 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+        
+        if ostrza_chaosu == 4:
+            $ luszcz_min_attack -= 0
+            $ luszcz_max_attack -= 1
+            $ ostrza_chaosu = 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+        
+        if patyk == 4:
+            $ luszcz_min_attack -= 1
+            $ luszcz_max_attack -= 3
+            $ patyk = 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+        
+        if bazooka == 4:
+            $ luszcz_min_attack -= 1
+            $ luszcz_max_attack -= 1
+            $ bazooka = 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+        
+        if miecz3d == 4:
+            $ luszcz_min_attack -= 2
+            $ luszcz_max_attack -= 3
+            $ miecz3d = 1
+            $ gitara = 2
+            $ luszcz_min_attack += 1
+            $ luszcz_max_attack += 3
+
+        cid "Okej wszystko gotowe, możesz otworzyć oczy!"
+
+        $ renpy.music.set_volume(0.25, delay=0.2)
+        scene bg bal10 with fade
+
+        if przebranie == 1:
+            show eminem neutral at slightright
+            show luszcz okabe at slightleft
+
+            luszcz "Nawet nie jest tak źle"
+            luszcz "Czuję nawet jakby mój iloraz inteligencji się zwiększył!"
+
+            cid "…"
+            cid "To chyba tak nie działa, ale ok"
+
+            luszcz "…"
+
+        else:
+            if przebranie == 2:
+                show eminem neutral at slightright
+                show luszcz ziemniak at slightleft
+
+                luszcz "Wiedziałem, że będe tak wyglądał!"
+                luszcz "Ohhh i ten okrąglutki brzuszek…"
+                luszcz "Na żywo robi jeszcze większe wrażenie niż w wyobraźni"
+
+                cid "…"
+                cid "cieszę się, że strój przypadł ci do gustu"
+
+            else:
+                show eminem neutral at slightright
+                show luszcz maid at slightleft
+
+                luszcz "…"
+
+                show luszcz maid_blush
+
+                luszcz "…"
+                luszcz "jak mus to mus"
+
+                cid "…"
+
+                show luszcz maid
+
+        cid "anyway"
+        cid "Musisz się pospieszyć, bo zaraz turniej się zacznie!"
+
+        luszcz "A ty nie idziesz?"
+
+        cid "Żeby zniszczyć ci przykrywkę!?"
+
+        luszcz "Oj zapomniałem o tym…"
+
+        cid "Ja pójdę na trybuny i postawię cały mój majątek na Ciebie, więc nie zawiedź mnie!"
+
+        luszcz "…"
+
+        cid "O i pamiętaj musisz wyglądać na słabego, by gdy dojdziesz do finału wszyscy byli w szoku!"
+
+        luszcz "…"
+
+        cid "A i ostatnie, zabrałem Ci całę uzbrojenie na wypadek, gdyby ktoś je powiązał z nami"
+        cid "Powodzenia!"
+
+        luszcz "Chwila, że co zrobiłeś!?"
+
+        hide eminem
+
+        luszcz "Jak ja mam walczyć bez… ehhh"
+        luszcz "To chyba zemsta za renke…"
+        luszcz "No nic, czas się przekonać co to dokładnie za turniej…"
+
+        play music "audio/music/turniej.mp3"
+        $ renpy.music.set_volume(0.25, delay=0.3)
+        scene bg bal11 with fade
+
+        if przebranie == 1:
+            show luszcz okabe at left
+        else:
+            if przebranie == 2:
+                show luszcz ziemniak at left
+            else:
+                show luszcz maid at left
+
+        show tanya neutral right at center
+        show burmistrz neutral at right
+
+        luszcz "To chyba tutaj…"
+        
+        tanya "Jak to nie można zabijać!? Że jaka niby konwencja genewska!?"
+
+        burmistrz "No wiem, mi też się nie podoba, ale bez przestrzegania jej, ambasador nie zgodziłby się na turniej"
+
+        if tanya_znana == 1:
+            luszcz "Chwila, czy to nie jest ten cały nie-halibal z którym walczyłem?"
+            luszcz "Nie mogę zdradzić się, że go znam, bo będzie problem..."
+
+        tanya "Popierdoliło ich z tym całym BHP!"
+
+        burmistrz "Przepraszam, nic z tym nie mogę zrobić…"
+
+        tanya "Aghhhhh…"
+
+        show tanya neutral at center
+
+        tanya "…"
+        tanya "A ty kim kurde jesteś!?"
+
+        luszcz "eeeeee"
+
+        if przebranie == 1:
+            luszcz "I am mad scientist!"
+            luszcz "It's so cool!"
+            luszcz "Sonuvabitch."
+
+            tanya "..?"
+
+            luszcz "..."
+            luszcz1 "Jestem Szalonym Naukowcem Jaciem Czułsz!"
+
+            tanya "Ohhh, znowu jakiś cholerny naukowiec staje na mojej drodze!?"
+            
+            luszcz1 "Jestem tu, aby walczyć z organizacją kontrolującą świat!"
+
+            burmistrz "Czyli po prostu przyszłeś zapisać się na walki?"
+
+            luszcz1 "TAK!"
+
+            burmistrz "W takim razie zapraszam do mnie..."
+
+            tanya "...jeśli naprawdę zamierzasz wziąć udział w turnieju to wiedz, że ode mnie forów nie dostaniesz!"
+
+            hide tanya 
+
+            luszcz1 "..."
+
+        else:
+            if przebranie == 2:
+                luszcz2 "Jestem Ziemniakiem!"
+
+                tanya "Ziemniakiem?"
+
+                luszcz2 "TAK, jestem ziemniakiem z pola grzegrzóła"
+
+                tanya "..."
+
+                luszcz2 "No wiesz, tego grzegrzóła co przy jeziorze mieszka!"
+
+                tanya "..."
+                tanya "Nie wiem kim jest grzegrzół, ale wiedz, że ja na froncie to zjadałam ziemniaki!"
+
+                hide tanya 
+                luszcz2 "..."
+
+                burmistrz "Ekheem, potrzebujesz tu czegoś... ziemniaku?"
+
+                luszcz2 "Chciałem się zapisać na turniej!"
+
+                burmistrz "Emmm, na turniej? Przecież jesteś ziemniakiem!"
+
+                luszcz2 "Uważasz, że jak jest się ziemniakiem to nie można brac udziału w walkach!? Hmmmm?"
+
+                burmistrz "Nie! nie o to mi cho..."
+
+                luszcz2 "Jest pan risistą, który dyskryminuje ziemniaki Panie Burmistrzu!?"
+
+                burmistrz "Nie! Nie! Już cię wpisuje szanowny Panie Ziemniaku"
+
+                luszcz2 "No i tak powinno być!"
+
+                burmistrz "Najmocniej Pana przepraszam, jeszcze raz..."
+
+                luszcz2 "Skoro formalności załatwione to ja pana już zostawię."
+
+                burmistrz "..."
+
+            else:
+                show luszcz maid at ukłon
+
+                luszcz "Przepraszam najmocniej panienkę za moją obecność."
+                luszcz3 "Nazywam się Kunegunda i jestem Pokojówką w rezydencji szanownego Pana Jeffreya Epsteina."
+                luszcz3 "Czy mogę jakoś panience pomóc?"
+
+                tanya "eee, yyy eee nie nic nie trzeba"
+                tanya "Ja już chyba pójdę..."
+
+                show luszcz maid at ukłon
+
+                luszcz3 "W takim razie życzę panience udanej drogi."
+
+                hide tanya 
+
+                luszcz3 "..."
+
+                luszcz "(Jestem zajebistą pokojówką!)"
+
+                burmistrz "Ekheem, panno Kunegundo, co w takim razie sprawadza panią tutaj?"
+
+                show luszcz maid at center
+
+                luszcz3 "Mój mistrz poprosił mnię, abym w jego imieniu wzieła udział w turnieju, który ma sie tu odbyć."
+                luszcz3 "Czy dobrze trafiłam, szanowny Panie Burmistrzu?"
+
+                burmistrz "Oh, tak oczywiście, już panienkę zapisuję, panienko Kunegundo"
+
+                luszcz3 "Dziekuję bardzo za tą przysługę, Panie Burmistrzu."
+
+                burmistrz "Ależ to nie był żaden problem!"
 
 

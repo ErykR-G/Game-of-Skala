@@ -15,6 +15,11 @@ transform jump_left_arc:
         easeout 0.6 yalign -0.35
         easein 0.6 yalign 1.25
 
+transform ukłon:
+    yoffset 0
+    ease 1.0 yoffset 50
+    pause 0.3
+    ease 1.0 yoffset 0
 
 label bilbo:
     label bilbo1:
