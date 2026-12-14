@@ -7107,6 +7107,22 @@ label bal:
 
             luszcz1 "..."
 
+            burmistrz "Ekheem, to po co tu przyszedłes panie „Jaciemiu Czułszu”?"
+
+            show luszcz okabe at center
+
+            luszcz1 "Przybyłem tu, aby walczyć z organizacją!"
+
+            burmistrz "Czyli chcesz po prostu wziąć udział w turnieju?"
+
+            luszcz1 "Tak! Aby zniszczyć organizacje!"
+
+            burmistrz "Ehh zapiszę cię, ale masz być grzeczny…"
+
+            luszcz1 "Wszystko zgodnie z planem! Mwuahhhahaha!"
+
+            burmistrz "…"
+
         else:
             if przebranie == 2:
                 luszcz2 "Jestem Ziemniakiem!"
@@ -7126,6 +7142,8 @@ label bal:
                 luszcz2 "..."
 
                 burmistrz "Ekheem, potrzebujesz tu czegoś... ziemniaku?"
+
+                show luszcz ziemniak at center
 
                 luszcz2 "Chciałem się zapisać na turniej!"
 
