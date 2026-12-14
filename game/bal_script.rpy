@@ -7044,7 +7044,7 @@ label bal:
         luszcz "No nic, czas się przekonać co to dokładnie za turniej…"
 
         play music "audio/music/turniej.mp3"
-        $ renpy.music.set_volume(0.25, delay=0.3)
+        $ renpy.music.set_volume(1.0, delay=0.3)
         scene bg bal11 with fade
 
         if przebranie == 1:
@@ -7107,7 +7107,7 @@ label bal:
 
             luszcz1 "..."
 
-            burmistrz "Ekheem, to po co tu przyszedłes panie „Jaciemiu Czułszu”?"
+            burmistrz "Ekheem, czyli przyszedłeś się zapisać na turniej „Jaciemiu Czułszu”?"
 
             show luszcz okabe at center
 
@@ -7197,5 +7197,132 @@ label bal:
                 luszcz3 "Dziekuję bardzo za tą przysługę, Panie Burmistrzu."
 
                 burmistrz "Ależ to nie był żaden problem!"
+
+                show luszcz maid at ukłon
+
+                luszcz3 "W takim razie, ja Pana opuszczę i jeszcze raz dziękuje za wszystko."
+
+                burmistrz "Powodzenia w turnieju!"
+        
+        $ renpy.music.set_volume(0.5, delay=0.3)
+        scene bg bal12 with fade
+
+        if przebranie == 1:
+            show luszcz okabe at center
+        else:
+            if przebranie == 2:
+                show luszcz ziemniak at center
+            else:
+                show luszcz maid at center
+        
+        luszcz "(Dobra, udało mi się zapisać)"
+        luszcz "(Teraz tylko muszę poczekać na rozpoczęcie turnieju...)"
+
+        rem "Siostrzyczko, siostrzyczko jaką masz strategie na turniej?"
+
+        ram "Phyy, zamierzam skopać im wszystkim dupę moimi ślicznymi nóżkami"
+
+        luszcz "(..?)"
+
+        if przebranie == 1:
+            show luszcz okabe at left
+        else:
+            if przebranie == 2:
+                show luszcz ziemniak at left
+            else:
+                show luszcz maid at left
+
+        show ram neutral:
+            xalign 0.55
+            yalign 1.0
+        show rem neutral:
+            xalign 0.95
+            yalign 1.0
+
+        rem "Siostrzyczko, siostrzyczko ty jesteś taka wspaniała!"
+        rem "..."
+
+        if przebranie == 1:
+            rem "Kim pan jest?"
+
+            if raem_wu == 1:
+                luszcz "(O boże, tylko nie one)"
+
+            luszcz1 "Jam jest Jaciem Czułsz, Szalony Naukowiec walczący z organiazacją!"
+            luszcz1 "Mwuahahahaha!"
+
+            rem "Siostrzyczko, siostrzyczko to chyba jakiś dziwak jest!"
+
+            ram "Rem, Rem nie powinniśmy się zadawać z tego typu ludźmi"
+
+            rem "Zgadzam się siostrzyczko, powinniśmy się stąd oddalić"
+
+            hide rem 
+            hide ram
+
+            luszcz1 "..."
+            luszcz1 "Nie jestem dziwakiem, jestem szalonym naukowcem..."
+
+        else:
+            if przebranie == 2:
+                rem "Kim pan jest?"
+
+                if raem_wu == 1:
+                    luszcz "(O boże, tylko nie one)"
+
+                luszcz2 "Ziemniak"
+
+                rem "Ziemniak?"
+
+                luszcz2 "Ziemniak!"
+
+                rem "..."
+                ram "Rem, Rem mam złe przeczucie, chodźmy już stąd"
+
+                rem "Zgadzam się, chodźmy stąd"
+
+                hide rem 
+                hide ram
+
+                luszcz2 "..."
+                luszcz2 "Ziemniak..."
+
+            else:
+                rem "Hmmmm?"
+
+                if raem_wu == 1:
+                    luszcz "(O boże, tylko nie one)"
+                
+                luszcz3 "..?"
+
+                rem "Ohhh, przepraszam nie wiedziałam, ze tu będzie jakaś pokojówka oprócz mnie i mojej wspaniałej siostrzyczki!"
+
+                ram "Hmmm, doprawdy jestem wspaniała, lecz ja również nie spodziewałam się spotkać innej pokojówki"
+
+                show luszcz maid at ukłon
+
+                luszcz3 "Nazywam się Kunegunda i jestem Pokojówką w rezydencji szanownego Pana Jeffreya Epsteina."
+
+                show rem neutral at ukłon
+
+                rem "Ja nazywam się Rem, a moja siostrzyczka nazywa się Ram i obie służymy w rezydencji Roswaala"
+
+                ram "Słyszałam dużo dobrego o panu Epsteinie od naszego mistrza, podobno potrafi sprawić, że nawet najbardziej wpływowi ludzie tracą swoje hamulce..."
+
+                rem "Ram, nie powinnaś tak wypytywać o pracodawcę naszej nowej znajomej."
+
+                ram "Doprawdy? A ja sądziłam, że rozmowa o pracodawcach to całkiem naturalny temat wśród pokojówek."
+
+                luszcz3 "..."
+
+                rem "Wybacz jej proszę. Moja siostrzyczka bywa czasem nieco zbyt bezpośrednia."
+
+                
+
+
+                
+                
+
+
 
 

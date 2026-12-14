@@ -1943,7 +1943,7 @@ label menu_lokacji:
                                         $ timer += 120
                                         jump toxic_pea1
                                     
-                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 2 and toxic_limit = 0:
+                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 2 and toxic_limit == 0:
                                         if timer > 9700 and timer <= 9840:
                                             luszcz "Nie zdąże tego zrobić przed Balem"
                                             jump wolbromska2
@@ -1956,7 +1956,7 @@ label menu_lokacji:
                                         $ timer += 120
                                         jump toxic_pea2
                                     
-                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 3 and toxic_limit = 0:
+                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 3 and toxic_limit == 0:
                                         if timer > 9700 and timer <= 9840:
                                             luszcz "Nie zdąże tego zrobić przed Balem"
                                             jump wolbromska2
@@ -1969,7 +1969,7 @@ label menu_lokacji:
                                         $ timer += 120
                                         jump toxic_pea3
                                     
-                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 4 and toxic_limit = 0:
+                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 4 and toxic_limit == 0:
                                         if timer > 9700 and timer <= 9840:
                                             luszcz "Nie zdąże tego zrobić przed Balem"
                                             jump wolbromska2
@@ -1982,7 +1982,7 @@ label menu_lokacji:
                                         $ timer += 120
                                         jump toxic_pea4
                                     
-                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 5 and toxic_limit = 0:
+                                    "{b}Spotkaj się z Toxic Pea (2h){/b}" if toxic_pea_social_link == 5 and toxic_limit == 0:
                                         if timer > 9700 and timer <= 9840:
                                             luszcz "Nie zdąże tego zrobić przed Balem"
                                             jump wolbromska2
