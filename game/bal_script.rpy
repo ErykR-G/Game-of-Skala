@@ -7317,6 +7317,59 @@ label bal:
 
                 rem "Wybacz jej proszę. Moja siostrzyczka bywa czasem nieco zbyt bezpośrednia."
 
+                luszcz3 "Ależ nic się nie stało, po prostu mój Pan niezbyt lubi się chwalić znajomościami, więc się zaskoczyłam, że tak się o nim mówi"
+
+                ram "Och? A więc pan Epstein jest człowiekiem skromnym? Tego akurat nie spodziewałabym się po kimś o tak rozległych znajomościach"
+
+                rem "Ram, naprawdę jesteś dziś wyjątkowo rozmowna"
+
+                ram "Po prostu staram się podtrzymywać konwersację, Rem"
+
+                luszcz3 "Mój pan ceni sobie dyskrecję. Uważa, że pewne sprawy powinny pozostawać za zamkniętymi drzwiami"
+
+                rem "To bardzo rozsądne podejście. W końcu nie wszystko, co dzieje się w posiadłości, powinno być publiczne"
+
+                ram "Doprawdy? W takim razie mam nadzieję, że dzisiejszy bal nie kryje zbyt wielu tajemnic"
+
+                luszcz3 "Hehe... Oby, panno Ram."
+
+        burmistrz "Uwaga, uwaga! Za chwile rozpoczynamy losowanie do grup! Proszę wszystkich uczestników turnieju o zebranie się!"
+
+        if przebranie == 3:
+
+            rem "Siostrzyczko, siostrzyczko musimy się pospieszyć na losowanie!"
+
+            ram "Rem, Rem masz racje musimy już iść!"
+
+            show rem at ukłon
+
+            rem "Dziękujemy za tą przyjemną rozmowę panienko Kunegundo, lecz na nas już czas"
+
+            hide rem
+            hide ram
+
+            luszcz3 "…"
+
+            luszcz "(Ja chyba też powinienem się pospieszyć)"
+
+        else:
+
+            luszcz "(Chyba powinienem tam już pójść)"
+
+
+        $ renpy.music.set_volume(1.0, delay=0.3)
+        scene bg bal11 with fade
+
+        if przebranie == 1:
+            show luszcz okabe at left
+        else:
+            if przebranie == 2:
+                show luszcz ziemniak at left
+            else:
+                show luszcz maid at left
+        
+        show burmistrz neutral at slightright
+
                 
 
 
