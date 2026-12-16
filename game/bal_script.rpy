@@ -7370,6 +7370,113 @@ label bal:
         
         show burmistrz neutral at slightright
 
+        burmistrz "Ekheem, a więc drodzy państwo…"
+        burmistrz "Za chwilę rozpoczniemy turniej walk Clash Royale, lecz zanim to nastąpi, musimy dokonać oficjalnego przydziału uczestników do poszczególnych grup."
+        burmistrz "Każdy z zawodników zostanie przypisany do jednej z grup, w której zmierzy się z pozostałymi uczestnikami."
+        burmistrz "Przypominam, że awansuje do kolejnego etapu wyłącznie 1 i 2 miejsce w grupie!"
+        burmistrz "A teraz, bez zbędnego przedłużania, przejdźmy do najważniejszej części czyli losowania!"
+
+        luszcz "(Oby tylko nie trafić na Hanibala...)"
+
+        burmistrz "A tylko jakby co ja już was wylosowałem więc tylko pokażę wam grupy"
+
+        luszcz „"(Aha, ale scam)"
+
+        if przebranie == 1:
+            show turniej11
+        else:
+            if przebranie == 2:
+                show turniej12
+            else:
+                show turniej13
+
+        burmistrz "Tadam!"
+
+        luszcz "(Emmm po zobaczeniu mojej grupy myślałem, że ustawione, ale chyba jednak nie)"
+
+        if przebranie == 1:
+            hide turniej11
+        else:
+            if przebranie == 2:
+                hide turniej12
+            else:
+                hide turniej13
+
+        burmistrz "W takim razie skoro grupy już ustalone to zapraszam zawodników do ustawienia się w wyznaczonych miejscach do walki!"
+
+        luszcz "(Na początku walczę z Ram...)"
+        luszcz "(No cóż, lepiej udam się już na pole walki…)"
+
+        scene bg bal13 with fade
+
+        if przebranie == 1:
+            show luszcz okabe at left
+        else:
+            if przebranie == 2:
+                show luszcz ziemniak at left
+            else:
+                show luszcz maid at left
+
+        luszcz "(To chyba tutaj)"
+
+        show ram neutral at right
+
+        if przebranie == 1:
+            ram "…"
+            ram "Zabiję cię!"
+
+            jump speedfight21
+
+        else:
+            if przebranie == 2:
+                ram "…"
+
+                luszcz2 "…"
+
+                ram "…"
+
+                jump speedfight21
+            
+            else:
+                ram "Ohhh, panienka Kunegunda, nie spodziewałam się, że panienka też będzie walczyć"
+
+                luszcz3 "Mój mistrz mnie o to poprosił, więc walczę."
+
+                ram "Rozumiem, w takim razie życzę panience powodzenia i niech wygra najlepsza!"
+
+                show luszcz maid at ukłon
+
+                luszcz3 "Niech wygra najlepsza."
+
+                jump speedfight21
+
+
+
+        label wygranko_speedfight21:
+            ""
+
+
+
+        label przegranko_speedfight21:
+            scene bg bal13 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show ram neutral at right
+
+            if przebranie == 3:
+
+            else:
+                rem "…"
+                rem "żałosne"
+
+                hide rem
+
                 
 
 
