@@ -1956,7 +1956,39 @@ screen akane_speedstats():
 
                 text "[akane_shp_now]/[akane_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
                 
+screen ram_speedstats():
+    fixed:
+        xpos 0.89
+        ypos 0.695
+        xanchor 0.5
 
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value ram_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[ram_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value ram_shp_now range ram_shp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if ram_shp_now/ram_shp > 0.5 else
+                        "#ffcc00" if ram_shp_now/ram_shp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[ram_shp_now]/[ram_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
 
 
 

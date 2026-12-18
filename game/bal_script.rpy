@@ -7380,7 +7380,7 @@ label bal:
 
         burmistrz "A tylko jakby co ja już was wylosowałem więc tylko pokażę wam grupy"
 
-        luszcz „"(Aha, ale scam)"
+        luszcz "(Aha, ale scam)"
 
         if przebranie == 1:
             show turniej11
@@ -7419,7 +7419,7 @@ label bal:
 
         luszcz "(To chyba tutaj)"
 
-        show ram neutral at right
+        show ram neutral right at right
 
         if przebranie == 1:
             ram "…"
@@ -7453,11 +7453,7 @@ label bal:
 
 
         label wygranko_speedfight21:
-            ""
-
-
-
-        label przegranko_speedfight21:
+            play music "audio/music/turniej.mp3"
             scene bg bal13 with fade
             if przebranie == 1:
                 show luszcz okabe at left
@@ -7467,15 +7463,70 @@ label bal:
                 else:
                     show luszcz maid at left
 
-            show ram neutral at right
+            show ram neutral right at right
 
             if przebranie == 3:
+                ram "Dziękuję za pojedynek panienko Kunegundo"
+                ram "Dzięki tobie byłam wstanie zauważyć swoje własne słabości"
+                ram "Możliwość zdobycia takiej lekcji pokory od panienki to wielki zaszczyt"
+
+                luszcz3 "Również dziękuję za pojedynek, panienko Ram."
+                luszcz3 "Do zobaczenia później."
+
+                hide ram 
+
+                luszcz3 "…"
+
+            else:
+                rem "Nie odzywaj się do mnie!"
+
+                hide rem
+
+                if przebranie == 1:
+                    luszcz1 "…"
+                else:
+                    luszcz2 "…"
+
+
+            luszcz "(EZZZZZZZZZZZZZZZZZZZZZ)"
+
+
+        label przegranko_speedfight21:
+            play music "audio/music/turniej.mp3"
+            scene bg bal13 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show ram neutral right at right
+
+            if przebranie == 3:
+                ram "Dziękuję za pojedynek panienko Kunegundo"
+                ram "Byłaś niezwykle tuff przeciwniczką"
+
+                luszcz3 "I wzajemnie panienko Ram"
+
+                hide ram 
+
+                luszcz3 "…"
 
             else:
                 rem "…"
                 rem "żałosne"
 
                 hide rem
+
+                if przebranie == 1:
+                    luszcz1 "…"
+                else:
+                    luszcz2 "…"
+
+
+            luszcz "(Kurwa przegrałem…)"
 
                 
 
