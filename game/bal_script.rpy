@@ -7490,7 +7490,7 @@ label bal:
             else:
                 rem "Nie odzywaj się do mnie!"
 
-                hide rem
+                hide ram
 
                 if przebranie == 1:
                     luszcz1 "…"
@@ -7545,8 +7545,50 @@ label bal:
 
 
         label after_speedfight21:
+            if ram_sf == 1:
+                if przebranie == 1:
+                    show turniej21
+                else:
+                    if przebranie == 2:
+                        show turniej22
+                    
+                    else:
+                        show turniej23
+
+            else:
+                if przebranie == 1:
+                    show turniej31
+                
+                else:
+                    if przebranie == 2:
+                        show turniej32
+                    
+                    else:
+                        show turniej33
+
             luszcz "(Następną walke mam z Rem...)"
             luszcz "(Powinienem udać się na odpowiednią arenę)"
+
+            if ram_sf == 1:
+                if przebranie == 1:
+                    hide turniej21
+                else:
+                    if przebranie == 2:
+                        hide turniej22
+                    
+                    else:
+                        hide turniej23
+
+            else:
+                if przebranie == 1:
+                    hide turniej31
+                
+                else:
+                    if przebranie == 2:
+                        hide turniej32
+                    
+                    else:
+                        hide turniej33
 
             scene bg bal14 with fade
             if przebranie == 1:
@@ -7588,9 +7630,543 @@ label bal:
                         rem "Słyszałam od siostrzyczki, że wcale nie jesteś wyjatkowy, więc szykuj się na porażkę!"
             
             jump speedfight31
+        
+        label wygranko_speedfight31:
+            $ rem_sf = 1
+            play music "audio/music/turniej.mp3"
+            scene bg bal14 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
 
+            show rem neutral at right
+
+            if przebranie == 3:
+                rem "Dziękuję za pojedynek panienko Kunegundo"
+                rem "Nastepnym razem postaram się jeszcze bardziej, aby sprostać panienki oczekiwanią!"
+
+                luszcz3 "Ja również dziękuję za pojedynek, panienko Ram."
+                luszcz3 "Do zobaczenia później."
+
+                hide rem 
+
+                luszcz3 "…"
+
+            else:
+                rem "Zabiję cię kiedyś!"
+
+                hide rem
+
+                if przebranie == 1:
+                    luszcz1 "…"
+                else:
+                    luszcz2 "…"
+
+
+            luszcz "(EZZZZZZZZZZZZZZZZZZZZZ)"
+            luszcz "(Dobrze poszło, teraz tylko utrzymać poziom!)"
+
+            jump after_speedfight31
+
+
+        label przegranko_speedfight31:
+            play music "audio/music/turniej.mp3"
+            scene bg bal14 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show rem neutral at right
+
+            if przebranie == 3:
+                rem "Dziękuję za pojedynek panienko Kunegundo"
+                rem "Byłaś wspaniałą przeciwniczką!"
+                rem "Mam nazieję, że kiedyś jeszcze powtórzymy nasz pojedynek!"
+
+                luszcz3 "I wzajemnie panienko Ram, wzajemnie..."
+
+                hide rem 
+
+                luszcz3 "…"
+
+            else:
+                rem "…"
+                rem "żałosne"
+
+                hide rem
+
+                if przebranie == 1:
+                    luszcz1 "…"
+                else:
+                    luszcz2 "…"
+
+            luszcz "(Kurwa przegrałem…)"
+
+            if ram_sf == 0:
+                luszcz "(Ehhh, chyba już po ptakach, ale i tak nie powinnienem się poddawać!)"
+            else:
+                luszcz "(Trudno, jeśli wygram kolejne następną walkę to mam chyba jeszcze szanse dostać się do kolejnej rundy, więc muszę się postarać!)"
+
+            jump after_speedfight31
+
+        label after_speedfight31:
+            if ram_sf == 1:
+                if rem_sf == 1:
+                    if przebranie == 1:
+                        show turniej41
+                    else:
+                        if przebranie == 2:
+                            show turniej42
+                        
+                        else:
+                            show turniej43
+                else:
+                    if przebranie == 1:
+                        show turniej51
+                    else:
+                        if przebranie == 2:
+                            show turniej52
+                        
+                        else:
+                            show turniej53
+
+            else:
+                if rem_sf == 1:
+                    if przebranie == 1:
+                        show turniej61
+                    else:
+                        if przebranie == 2:
+                            show turniej62
+                        
+                        else:
+                            show turniej63
+                else:
+                    if przebranie == 1:
+                        show turniej71
+                    else:
+                        if przebranie == 2:
+                            show turniej72
+                        
+                        else:
+                            show turniej73
+
+            luszcz "(Następną walke mam z niejaką Faris Nyan Nyan...)"
+            luszcz "(Powinienem udać się na odpowiednią arenę)"
+
+            if ram_sf == 1:
+                if rem_sf == 1:
+                    if przebranie == 1:
+                        hide turniej41
+                    else:
+                        if przebranie == 2:
+                            hide turniej42
+                        
+                        else:
+                            hide turniej43
+                else:
+                    if przebranie == 1:
+                        hide turniej51
+                    else:
+                        if przebranie == 2:
+                            hide turniej52
+                        
+                        else:
+                            hide turniej53
+
+            else:
+                if rem_sf == 1:
+                    if przebranie == 1:
+                        hide turniej61
+                    else:
+                        if przebranie == 2:
+                            hide turniej62
+                        
+                        else:
+                            hide turniej63
+                else:
+                    if przebranie == 1:
+                        hide turniej71
+                    else:
+                        if przebranie == 2:
+                            hide turniej72
+                        
+                        else:
+                            hide turniej73
+
+            scene bg bal15 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show faris neutral at right
+
+            ""
+
+            if przebranie == 1:
+                luszcz1 "A więc to ty jesteś kolejną wysłanniczką organizacji, z którą przyjdzie mi się mierzyć!"
+
+                faris "Fufu~! Jakże pochopne oskarżenia! Czyżbyś również padł ofiarą knowań tych przeklętych szczurów?"
+
+                luszcz1 "Hmph... Zbyt wiele razy krzyżowali moje plany, bym mógł komukolwiek zaufać."
+
+                faris "Ach, doskonale rozumiem! Faris od dawna toczy z nimi wojnę w cieniu! Ich mroczne intrygi sięgają nawet najgłębszych zakamarków Akihabary!"
+
+                luszcz1 "Zatem oboje jesteśmy pionkami w ich chorej grze... Cóż za parszywy obrót wydarzeń."
+
+                faris "Nyan~! Lecz niech cię to nie zwiedzie, tajemniczy wojowniku! Kocia księżniczka nigdy nie ugina karku przed Organizacją!"
+
+                luszcz1 "Być może... Lecz zanim poznam prawdę o twoich zamiarach, muszę przekonać się, ile warte są twoje umiejętności."
+
+                faris "Ohohoho~! Czyżbyś rzucał wyzwanie Faris Nyannyan?! Niechaj więc przemówią nasze ostrza!"
+
+                luszcz1 "Przygotuj się. Nie zamierzam okazać ci litości."
+
+                faris "Fufu~! Niechaj pradawne moce kociej galaktyki rozświetlą tę arenę! Nyan!"
+
+            else:
+                if przebranie == 2:
+                    luszcz2 "Kolejna pokojówka!? Czuję się jak pyra w stoku pokojówek!"
+
+                    faris ""
+                    faris "NANI?! Czyżbyś był... pradawnym ziemniaczkiem?!"
+                    faris "Ach, teraz rozumiem! To musi być jedna z tajnych technik Organizacji! Ziemniaczana infiltracja!"
+
+                    luszcz2 "..."
+                    
+                    faris "Fufu~! Nie musisz nic mówić! Faris zna twoją tajemnicę! Skrywasz się pod postacią niewinnej bulwy, by siać chaos wśród ludzi!"
+                    faris "Lecz nie oszukasz kociej księżniczki! Twoje ziemniaczane imperium kończy się tutaj! NYAN~!"
+
+                else:
+                    show luszcz maid at ukłon
+
+                    luszcz3 "Ohhh, witam kolejną szanowną pokojówkę. Mam nadzieję, że dzięki temu pojedynkowi będziemy obie wstanie wiele się nauczyć!"
+
+                    faris "Oho? Kolejna pokojówka? I to jaka profesjonalna! Nawet ukłon masz opanowany do perfekcji, nyan..."
+                    faris "Faris zaczynają już denerwować wasze nienagane miauniery!"
+                    faris "Zobaczmy ile zostanie z tej fasady jak już cię pokonam! Nyan!"
+            
+            jump speedfight41
+
+        label wygranko_speedfight41:
+            $ faris_sf = 1
+            play music "audio/music/turniej.mp3"
+            scene bg bal15 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show faris neutral at right
+
+            if przebranie == 1:
+                luszcz1 "Fuhahahaha! Wygląda na to, że tym razem zwycięstwo należy do mnie! Czyżbyś nie doceniła potęgi szalonego naukowca?!"
+
+                faris "N-NANI?! Niemożliwe! Jakim cudem moje kocie moce okazały się niewystarczające?!"
+
+                luszcz1 "To oczywiste! Wszystko było częścią mojego genialnego planu! Przewidziałem każdy twój ruch!"
+
+                faris "Tch... A więc tak wygląda prawdziwa moc szalonego naukowca... Faris będzie musiała zrewidować swoje dotychczasowe teorie!"
+
+                luszcz1 "Fuhahaha! Zapamiętaj tę porażkę! To dopiero początek moich eksperymentów!"
+
+                faris "Nie ciesz się przedwcześnie, Hououin Kyouma! Kocia księżniczka jeszcze powróci! Nyan!"
+
+                faris "Jednakże... muszę przyznać, że twoje zdolności zasługują na pewne uznanie, Hououin Kyouma!"
+
+                luszcz1 "Oho? Czyżby dumna kocia księżniczka właśnie oddała mi hołd?"
+
+                faris "Nie wyciągaj pochopnych wniosków! Faris ma dla ciebie specjalną nagrodę za ten niezwykły pojedynek!"
+                faris "Oto zgrzewka legendarnego Dr Peppera! Nektar geniuszy i boski napój dla prawdziwych naukowców! Nyan~!"
+
+                luszcz1 "Fuhahaha! Doskonały wybór! Najwyraźniej posiadasz nie tylko kocią magię, ale i wybitny gust!"
+
+                faris "Fufu~! Niechaj ten napój przypomina ci o naszej rywalizacji! Jeszcze się spotkamy, szalony naukowcze!"
+
+                hide faris
+
+                $ drpepper += 6
+                "{i}*DrPepper x 6 został dodany do ekwipunku*{/i}"
+            
+            else:
+                if przebranie == 2:
+                    faris "N-NANI?! Faris naprawdę przegrała z... ziemniaczkiem?!"
+                    faris "Niepojęte! A więc pradawna ziemniaczana moc była znacznie potężniejsza, niż przypuszczałam!"
+
+                    luszcz2 "Hehehe..."
+
+                    faris "Fufu~! Muszę przyznać, że jesteś naprawdę niezwykłym przeciwnikiem! Faris jeszcze nigdy nie spotkała kogoś takiego jak ty!"
+                    faris "Ale to jeszcze nie koniec! Kocia księżniczka nie zapomina o swoich porażkach! Jeszcze się spotkamy, nyan!"
+
+                    hide faris
+
+                    luszcz2 "..."
+
+                else:
+                    luszcz3 "Och, cóż za pojedynek! Dziękuję ci za ten niezwykły pojedynek i mam nadzieję, że nie uraziłam cię swoją skromną osobą."
+
+                    faris "N-NANI?! Jak to możliwe?! Faris Nyannyan... pokonana przez pokojówkę?!"
+
+                    luszcz3 "Hehe~! Wygląda na to, że moje pokojówkowe szkolenie nie poszło na marne."
+
+                    faris "Tch... Nie ciesz się tak! To z pewnością podstęp Organizacji! Ich wpływy sięgają nawet wyników turnieju!"
+                    faris "Nyan... Jeszcze się spotkamy, pokojówko! Faris nie zapomni tej porażki!"
+
+                    luszcz3 "Będę z niecierpliwością wyczekiwać naszego kolejnego spotkania. Dziękuję za pojedynek!"
+
+                    hide faris
+
+                    luszcz3 "…"
+
+            jump after_speedfight41
+
+        label przegranko_speedfight41:
+            play music "audio/music/turniej.mp3"
+            scene bg bal15 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show faris neutral at right
+
+            if przebranie == 1:
+                faris "Fufu~! Wygląda na to, że tym razem kocia księżniczka okazała się górą! Nyan~!"
+
+                luszcz1 "N-NANI?! Niemożliwe! Jakim cudem mój genialny plan zakończył się porażką?!"
+
+                faris "Ehehe~! Nawet szalony naukowiec nie jest w stanie przewidzieć wszystkich ruchów Faris!"
+
+                luszcz1 "Tch... A więc Organizacja posunęła się dalej, niż przypuszczałem... Czyżbyś była ich tajną bronią?!"
+
+                faris "Fufu~! Faris nie ma nic wspólnego z żadną Organizacją! Ale muszę przyznać, że jesteś naprawdę interesującym przeciwnikiem!"
+
+                luszcz1 "Heh... Nie myśl, że to koniec! Następnym razem to ja zwyciężę!"
+
+                faris "Faris będzie czekać! A na pocieszenie... może zgrzewka Dr Peppera? Nyan~!"
+
+                luszcz1 "Dr Pepper?! Hmph... Wygląda na to, że jednak posiadasz odrobinę naukowego gustu..."
+
+                $ drpepper += 6
+                "{i}*DrPepper x 6 został dodany do ekwipunku*{/i}"
+
+                faris "Do zomiauczenia, szalony naukowcze! Nyan~!"
+
+                hide faris 
+
+                luszcz1 "..."
+            
+            else:
+                if przebranie == 2:
+                    faris "Fufu~! Wygląda na to, że Faris jednak miała rację! Nawet pradawny ziemniaczek nie jest w stanie pokonać kociej księżniczki!"
+
+                    luszcz2 "..."
+
+                    faris "N-NANI?! Czyżbyś nie zamierzał nawet skomentować swojej porażki?!"
+
+                    luszcz2 "..."
+
+                    faris "Ach, rozumiem! Godność pradawnej bulwy nie pozwala ci przyznać się do porażki! Fufu~!"
+
+                    luszcz2 "..."
+
+                    faris "To był naprawdę niezwykły pojedynek! Faris z pewnością jeszcze długo będzie wspominać spotkanie z tak tajemniczym przeciwnikiem!"
+
+                    faris "Do zomiauczenia! Nyan~!"
+
+                    hide faris 
+
+                    luszcz2 "..."
                 
+                else:
+                    faris "Fufu~! I to się nazywa zwycięstwo! Mam nadzieję, że teraz już rozumiesz, że z Faris nie ma żartów! Nyan~!"
+
+                    luszcz3 "Och, muszę przyznać, że nie doceniłam twoich umiejętności. Dziękuję za ten wspaniały pokaz, który tu urządziłaś!"
+
+                    faris "Heh! Przynajmniej potrafisz pogodzić się z porażką. Chociaż te twoje przesadnie uprzejme teksty nadal mnie irytują!"
+
+                    luszcz3 "Ara ara~! Czyżby moja uprzejmość była aż tak nieznośna?"
+
+                    faris "Nie próbuj mnie teraz prowokować! Tch... Następnym razem też cię pokonam! Nyan!"
+
+                    luszcz3 "W takim razie będę musiała lepiej przygotować się na nasze kolejne spotkanie. Do zobaczenia panienko Faris NyanNyan!"
+
+                    hide faris 
+
+                    luszcz3 "..."
+
+            jump after_speedfight41
+
+        label after_speedfight41:
+            luszcz "(Sprawdźmy jak wygląda tabela turniejowa...)"
+
+            if ram_sf == 1:
+                if rem_sf == 1:
+                    if faris_sf == 1:
+                        # Luszcz1, Faris2
+                        if przebranie == 1:
+                            show turniej81
+                        else:
+                            if przebranie == 2:
+                                show turniej82
+                            
+                            else:
+                                show turniej83
+                    else:
+                        # Faris1, Luszcz2
+                        if przebranie == 1:
+                            show turniej91
+                        else:
+                            if przebranie == 2:
+                                show turniej92
+                            
+                            else:
+                                show turniej93
+
+                else:
+                    if faris_sf == 1:
+                        # Luszcz1, Faris2
+                        if przebranie == 1:
+                            show turniej101
+                        else:
+                            if przebranie == 2:
+                                show turniej102
+                            
+                            else:
+                                show turniej103
+                    else:
+                        # Faris1, luszcz-ram-rem
+                        if przebranie == 1:
+                            show turniej111
+                        else:
+                            if przebranie == 2:
+                                show turniej112
+                            
+                            else:
+                                show turniej113
+                    
+
+            else:
+                if rem_sf == 1:
+                    if faris_sf == 1:
+                        # Luszcz-faris-ram
+                        if przebranie == 1:
+                            show turniej121
+                        else:
+                            if przebranie == 2:
+                                show turniej122
+                            
+                            else:
+                                show turniej123
+                    else:
+                        # Faris1, Ram2
+                        if przebranie == 1:
+                            show turniej131
+                        else:
+                            if przebranie == 2:
+                                show turniej132
+                            
+                            else:
+                                show turniej133
+
+                else:
+                    if faris_sf == 1:
+                        # Faris1, Ram2
+                        if przebranie == 1:
+                            show turniej141
+                        else:
+                            if przebranie == 2:
+                                show turniej142
+                            
+                            else:
+                                show turniej143
+                    else:
+                        # Faris1, Ram2
+                        if przebranie == 1:
+                            show turniej151
+                        else:
+                            if przebranie == 2:
+                                show turniej152
+                            
+                            else:
+                                show turniej153
+            
+            if ram_sf == 1 and rem_sf == 1 and faris_sf == 1 or ram_sf == 1 and rem_sf == 1 and faris_sf == 0 or ram_sf == 1 and rem_sf == 0 and faris_sf == 1:
+                luszcz "(No i sigma, dostałem sie do półfinału!)"
+                luszcz "(Pójdę spytać burmistrza, gdzie będę walczył)"
+
+            if ram_sf == 0 and rem_sf == 1 and faris_sf == 0 or ram_sf == 0 and rem_sf == 0 and faris_sf == 1 or ram_sf == 0 and rem_sf == 0 and faris_sf == 0:
+                luszcz "(…)"
+                luszcz "(Siara i chipsy)"
+                luszcz "(Cid mnie chyba za to zabije)"
+
+                show eminem neutral at right
+
+                cid "Coś ty odjebał!?"
+                cid "Miałeś ukrywać swoją siłę, ale nie aż tak!"
+
+                if przebranie == 1:
+                    luszcz1 "Eeee, eee wszystko to było zgodnie z planem!"
+
+                    cid "Gówno, a nie planem!"
+                    cid "Mam cię dość łuszczu!"
+                    cid "Zdejmuj ten kostium w tej chwili!"
+
+                    luszcz1 "Eee y eee…"
+
+                if przebranie == 2:
+                    luszcz2 "eee Ziemniak!"
+
+                    cid "Ja ci kurcze dam ziemniak!"
+                    cid "Zdejmuj ten kostium w tej chwili!"
+
+                    luszcz2 "Eee y eee…"
+
+                if przebranie == 3:
+                    luszcz3 "Panienka Kunegunda starała się z całych sił, lecz niestety to nie wystarczyło."
+
+                    cid "Kobiety głosu nie mają!"
+                    cid "Zdejmuj ten kostium w tej chwili!"
+
+                    luszcz2 "Eee y eee…"
+
+                cid "Teraz!"
+
+                scene bg black with fade
+                scene bg bal15 with fade
+
+                show luszcz bal at left
+                show eminem neutral at right
+
+                cid "Zawiodłem się na tobie!"
+
+                hide eminem
                 
+                luszcz "…"
+                luszcz "pójdę lepiej już stąd…"
+
+            if ram_sf == 0 and rem_sf == 1 and faris_sf == 1 or ram_sf == 1 and rem_sf == 0 and faris_sf == 0:
+                luszcz "(Eeeeee i co teraz?)"
+                luszcz "(…)"
+                luszcz "(Pójdę chyba spytać burmistrza co teraz)"
+
 
 
 

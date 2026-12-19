@@ -171,6 +171,8 @@ label postacie:
 
     define diddy = Character("Diddy", color="#41301e")
 
+    define faris = Character("Faris NyanNyan", color="#DFA09A")
+
     define tentacle = Character("Hentai Tentakle potwór", color="#db5555")
 
     define toxic = Character("Toxic Pea", color="#7ec753")
