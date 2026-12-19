@@ -1990,6 +1990,142 @@ screen ram_speedstats():
 
                 text "[ram_shp_now]/[ram_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
 
+screen rem_speedstats():
+    fixed:
+        xpos 0.89
+        ypos 0.695
+        xanchor 0.5
+
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value rem_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[rem_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value rem_shp_now range rem_shp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if rem_shp_now/rem_shp > 0.5 else
+                        "#ffcc00" if rem_shp_now/rem_shp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[rem_shp_now]/[rem_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+screen faris_speedstats():
+    fixed:
+        xpos 0.89
+        ypos 0.695
+        xanchor 0.5
+
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value faris_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[faris_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value faris_shp_now range faris_shp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if faris_shp_now/faris_shp > 0.5 else
+                        "#ffcc00" if faris_shp_now/faris_shp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[faris_shp_now]/[faris_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+screen tanya_speedstats():
+    fixed:
+        xpos 0.89
+        ypos 0.695
+        xanchor 0.5
+
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value tanya_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[tanya_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value tanya_shp_now range tanya_shp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if tanya_shp_now/tanya_shp > 0.5 else
+                        "#ffcc00" if tanya_shp_now/tanya_shp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[tanya_shp_now]/[tanya_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+screen ola_speedstats():
+    fixed:
+        xpos 0.89
+        ypos 0.695
+        xanchor 0.5
+
+        vbox:
+            spacing 6
+            xalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value ola_mana range 10 xsize 240 ysize 20:
+                    left_bar Solid("#4e077e")
+
+                text "[ola_mana]/10" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
+            fixed:
+                xalign 0.5
+                xsize 240
+                ysize 20
+
+                bar value ola_shp_now range ola_shp xsize 240 ysize 20:
+                    left_bar Solid(
+                        "#00cc00" if ola_shp_now/ola_shp > 0.5 else
+                        "#ffcc00" if ola_shp_now/ola_shp > 0.2 else
+                        "#ff0000"
+                    )
+
+                text "[ola_shp_now]/[ola_shp]" size 16 color "#ffffff" outlines [(1, "#00000080", 0, 0)] xalign 0.5 yalign 0.5
+
 
 
 

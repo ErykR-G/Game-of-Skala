@@ -164,13 +164,13 @@ label speedfight11:
         show screen luszcz_karty_screen
 
         if luszcz_hp_now <= 0:
-            hide screen ram_speedstats
+            hide screen akane_speedstats
             hide screen luszcz3_speedstats
             hide screen luszcz_karty_screen
             jump przegranko_speedfight11
         
         if akane_shp_now <= 0:
-            hide screen ram_speedstats
+            hide screen akane_speedstats
             hide screen luszcz3_speedstats
             hide screen luszcz_karty_screen
             jump wygranko_speedfight11
@@ -1805,13 +1805,13 @@ label speedfight11:
 
     label end_speedfight11:
         if luszcz_hp_now <= 0:
-            hide screen ram_speedstats
+            hide screen akane_speedstats
             hide screen luszcz3_speedstats
             hide screen luszcz_karty_screen
             jump przegranko_speedfight11
         
         if akane_shp_now <= 0:
-            hide screen ram_speedstats
+            hide screen akane_speedstats
             hide screen luszcz3_speedstats
             hide screen luszcz_karty_screen
             jump wygranko_speedfight11

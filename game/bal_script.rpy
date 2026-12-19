@@ -50,6 +50,12 @@ default luszcz_kolano = 0
 default luszcz_brzuch = 0
 default luszcz_potylice = 0
 
+default ram_sf = 0
+default rem_sf = 0
+default faris_sf = 0
+default tanya_sf = 0
+default ola_sf = 0
+
 label bal:
     label bal1:
         $ zapro = 1
@@ -7376,7 +7382,10 @@ label bal:
         burmistrz "Przypominam, że awansuje do kolejnego etapu wyłącznie 1 i 2 miejsce w grupie!"
         burmistrz "A teraz, bez zbędnego przedłużania, przejdźmy do najważniejszej części czyli losowania!"
 
-        luszcz "(Oby tylko nie trafić na Hanibala...)"
+        if tanya_znana == 1:
+            luszcz "(Oby tylko nie trafić na Hanibala...)"
+        else:
+            luszcz "(Oby tylko nie trafić na tą typiare co nie lubi konwencji genewskiej...)"
 
         burmistrz "A tylko jakby co ja już was wylosowałem więc tylko pokażę wam grupy"
 
@@ -7453,6 +7462,7 @@ label bal:
 
 
         label wygranko_speedfight21:
+            $ ram_sf = 1
             play music "audio/music/turniej.mp3"
             scene bg bal13 with fade
             if przebranie == 1:
@@ -7489,6 +7499,9 @@ label bal:
 
 
             luszcz "(EZZZZZZZZZZZZZZZZZZZZZ)"
+            luszcz "(Dobrze zacząłem, teraz tylko utrzymać poziom!)"
+
+            jump after_speedfight21
 
 
         label przegranko_speedfight21:
@@ -7525,11 +7538,56 @@ label bal:
                 else:
                     luszcz2 "…"
 
-
             luszcz "(Kurwa przegrałem…)"
+            luszcz "(Trudno, jeśli wygram kolejne 2 walki to mam jeszcze szanse dostać się do kolejnej rundy, więc muszę się postarać!)"
+
+            jump after_speedfight21
+
+
+        label after_speedfight21:
+            luszcz "(Następną walke mam z Rem...)"
+            luszcz "(Powinienem udać się na odpowiednią arenę)"
+
+            scene bg bal14 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show rem neutral at right
+
+            ""
+
+            if przebranie == 3:
+                luszcz3 "Witaj panienko Rem, mam nadzieję, że nasz pojedynek będzie również wspaniały jak ten, który stoczyłam z Pani siostrą!"
+
+                rem "Bardzo się zaskoczyłam kiedy dowiedziałam się, ze panienka bierze udział w turnieju."
+                rem "Mam nadzieję, że stoczymy wyrównany pojedynek!"
+            
+            else:
+                if przebranie == 1:
+                    luszcz1 "Mwuaahhha, a więc to Ciebie organizacja wystawiła do walki ze mną!"
+                    luszcz1 "Spodziewałem się kogoś bardziej muskularnego!"
+
+                    if ram_sf == 1:
+                        rem "Pomszczę porażkę mojej siostrzyczki! Nie zamierzam pozwolić, byś potraktował tę walkę równie lekko!"
+                    else:
+                        rem "Przegrałeś z moją wspaniałą siostrzyczką, więc przestań się wygłupiać, a zacznij szykować się na porażkę!"
 
                 
+                else:
+                    luszcz2 "Wygląda na to, że jesteś moją kolejną przeciwniczką"
 
+                    if ram_sf == 1:
+                        rem "Pomszczę porażkę mojej siostrzyczki! Nie zamierzam pozwolić, byś potraktował tę walkę równie lekko!"
+
+                    else:
+                        rem "Słyszałam od siostrzyczki, że wcale nie jesteś wyjatkowy, więc szykuj się na porażkę!"
+            
+            jump speedfight31
 
                 
                 
