@@ -108,6 +108,8 @@ label postacie:
 
     define rand = Character("Ktoś z widowni", color="#8a8a8a")
 
+    define ola = Character("Ola", color="#f80088")
+
     define pies = Character("Raphtalia", color="#d87829")
 
     define golem = Character("Golem", color="#858281")

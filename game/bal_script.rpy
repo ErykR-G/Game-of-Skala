@@ -30,6 +30,13 @@ default eksmisja = -1
 
 define fastfade = Fade(0.35, 0.0, 0.35)
 
+transform emerge_from_ground:
+    xalign 1.0
+    yalign 1.0
+    yoffset 441
+
+    linear 1.5 yoffset 0
+
 default putinp = 0
 default kalachp = 0
 default maciakp = 0
@@ -8715,7 +8722,7 @@ label bal:
                             if przebranie == 1:
                                 show luszcz okabe at slightleft
                             else:
-                                if przebranie == 1:
+                                if przebranie == 2:
                                     show luszcz ziemniak at slightleft
                                 else:
                                     show luszcz maid at slightleft
@@ -8806,7 +8813,7 @@ label bal:
                                 if przebranie == 1:
                                     show luszcz okabe at slightleft
                                 else:
-                                    if przebranie == 1:
+                                    if przebranie == 2:
                                         show luszcz ziemniak at slightleft
                                     else:
                                         show luszcz maid at slightleft
@@ -8947,7 +8954,305 @@ label bal:
 
             ""
 
-        label jeden_odpadasz:
+            if przebranie == 1:
+                tanya "Ehhhh, miałam nadzieję, że nie będe musiała, cię już widzieć..."
+
+                luszcz1 "Mwuaahahah! Nie doceniasz mojej potęgi!"
+
+                tanya "Ehhh no i znowu zaczyna..."
+                tanya "Pozbędę się ciebie doktorku raz a dobrze!"
+
+            else:
+                if przebranie == 2:
+                    tanya "Ziemniak!? Nie spodziewałam się, że tak daleko zajdziesz..."
+
+                    luszcz4 "Dobra skalna ziemia, dobry ziemniak, jak to mówił mój dziadek!"
+
+                    tanya "..."
+                    tanya "Nadal mi się nie podobasz, ale dam Ci szanse przekonać mnie do siebie w walce!"
+                    tanya "Niech zwycięży silniejszy!"
+
+                else:
+                    tanya "Ohhh..."
+
+                    luszcz3 "Dzień dobry panienko Tanyo! Mam nadzieję, że stoczymy tutaj wspaniały pojedynek."
+
+                    tanya "Ohhhh, eee tak"
+                    tanya "Stoczmy dobry pojedynek..."
+
+            jump speedfight51
+
+        label wygranko_speedfight51:
+            $ timer += 15
+            play music "audio/music/turniej.mp3"
+            scene bg bal16 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show tanya neutral at right
+
+            if przebranie == 1:
+                luszcz1 "Mwuahahaha, nic nie pokona czystej siły ludzkiej schizofrenii!"
+
+                tanya "..."
+                tanya "Jak ja cie kurwa nienawidzę!"
+
+                hide tanya
+
+                luszcz1 "..."
+                luszcz1 "Mwuahahaha!"
+            else:
+                if przebranie == 2:
+                    tanya "Ehhh, muszę jednak przyznać, że twardy z ciebie ziemniak do zgryzienia!"
+
+                    luszcz4 "..."
+
+                    tanya "Wiesz co? Dam ci mały upominek na przyszłość!"
+
+                    $ granat += 3
+                    "{i}*Granat x 3 został dodany do ekwipunku*{/i}"
+
+                    tanya "Ja mam ich, aż w nadmiarze. Powodzenia w finale!"
+
+                    hide tanya
+
+                    luszcz4 "..."
+                    luszcz4 "Jednak nie jest taka zła..."
+                    luszcz4 "..."
+                else:
+                    luszcz3 "Dziękuję za pojedynek, panienko Tanyo. Mam nadzieję, że kiedyś jeszcze razem zawalczymy!"
+
+                    tanya "Ee e tak, wzajemnie"
+
+                    hide tanya 
+
+                    luszcz3 "..."
+                    luszcz "(EZZZZZ WYGRAŁEM!!!)"
+
+            luszcz "(Ciekawe z kim zawalczę w finale...)"
+
+            if ram_sf == 1:
+                if rem_sf == 1:
+                    if faris_sf == 1:
+                        # Luszcz1, Faris2
+                        if przebranie == 1:
+                            show turniej181
+                        else:
+                            if przebranie == 2:
+                                show turniej182
+                            
+                            else:
+                                show turniej183
+                    else:
+                        # Faris1, Luszcz2
+                        if przebranie == 1:
+                            show turniej191
+                        else:
+                            if przebranie == 2:
+                                show turniej192
+                            
+                            else:
+                                show turniej193
+
+                else:
+                    if faris_sf == 1:
+                        # Luszcz1, Faris2
+                        if przebranie == 1:
+                            show turniej201
+                        else:
+                            if przebranie == 2:
+                                show turniej202
+                            
+                            else:
+                                show turniej203
+                    else:
+                        # Faris1, luszcz-ram-rem
+                        if przebranie == 1:
+                            show turniej211
+                        else:
+                            if przebranie == 2:
+                                show turniej212
+                            
+                            else:
+                                show turniej213        
+
+            else:
+                if rem_sf == 1:
+                    if faris_sf == 1:
+                        # Luszcz-faris-ram
+                        if przebranie == 1:
+                            show turniej221
+                        else:
+                            if przebranie == 2:
+                                show turniej222
+                            
+                            else:
+                                show turniej223
+
+            luszcz "(Prawa ręka NPPB wygrała z Faris!!!)"
+            luszcz "(Kurcze, teraz to jej się jeszcze bardziej obawiam...)"
+            luszcz "(Pójdę od razu na arenę, by ją sprawdzić przed walką)"
+
+            if ram_sf == 1:
+                if rem_sf == 1:
+                    if faris_sf == 1:
+                        # Luszcz1, Faris2
+                        if przebranie == 1:
+                            hide turniej181
+                        else:
+                            if przebranie == 2:
+                                hide turniej182
+                            
+                            else:
+                                hide turniej183
+                    else:
+                        # Faris1, Luszcz2
+                        if przebranie == 1:
+                            hide turniej191
+                        else:
+                            if przebranie == 2:
+                                hide turniej192
+                            
+                            else:
+                                hide turniej193
+
+                else:
+                    if faris_sf == 1:
+                        # Luszcz1, Faris2
+                        if przebranie == 1:
+                            hide turniej201
+                        else:
+                            if przebranie == 2:
+                                hide turniej202
+                            
+                            else:
+                                hide turniej203
+                    else:
+                        # Faris1, luszcz-ram-rem
+                        if przebranie == 1:
+                            hide turniej211
+                        else:
+                            if przebranie == 2:
+                                hide turniej212
+                            
+                            else:
+                                hide turniej213        
+
+            else:
+                if rem_sf == 1:
+                    if faris_sf == 1:
+                        # Luszcz-faris-ram
+                        if przebranie == 1:
+                            hide turniej221
+                        else:
+                            if przebranie == 2:
+                                hide turniej222
+                            
+                            else:
+                                hide turniej223
+
+            jump ola_sfight
+
+        label przegranko_speedfight51:
+            $ timer += 15
+            play music "audio/music/turniej.mp3"
+            scene bg bal16 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show tanya neutral at right
+
+            if przebranie == 1:
+                tanya "CO?! TO BYŁO WSZYSTKO, NA CO CIĘ STAĆ?!"
+                tanya "żałosne"
+
+                hide tanya 
+                luszcz1 "..."
+            else:
+                if przebranie == 2:
+                    tanya "No, nie powiem, okazałeś się trudniejszym przeciwnikiem niż myślałam!"
+                    tanya "Lecz i tak zwycięstwo przypadło mnie!"
+
+                    luszcz4 "..."
+
+                    tanya "Ale, wiesz co? Dam ci mały upominek za tę walkę!"
+
+                    $ granat += 3
+                    "{i}*Granat x 3 został dodany do ekwipunku*{/i}"
+
+                    tanya "Dobra to ja się zbieram, może kiedyś się jeszcze spotkamy!"
+
+                    hide tanya
+
+                    luszcz4 "..."
+
+                else:
+                    luszcz3 "Dziękuję za pojedynek, panienko Tanyo. Mam nadzieję, że kiedyś jeszcze razem zawalczymy!"
+
+                    tanya "Ee e tak, wzajemnie"
+
+                    hide tanya 
+
+                    luszcz3 "..."
+
+            luszcz "(Przewaliłem...)"
+            luszcz "(Cid mnie chyba za to zabije)"
+
+            show eminem neutral at right
+
+            cid "Coś ty odjebał!?"
+            cid "Miałeś ukrywać swoją siłę, ale nie aż tak!"
+
+            if przebranie == 1:
+                luszcz1 "Eeee, eee wszystko to było zgodnie z planem!"
+
+                cid "Gówno, a nie planem!"
+                cid "Mam cię dość łuszczu!"
+                cid "Zdejmuj ten kostium w tej chwili!"
+
+                luszcz1 "Eee y eee…"
+
+            if przebranie == 2:
+                luszcz4 "eee Ziemniak!"
+
+                cid "Ja ci kurcze dam ziemniak!"
+                cid "Zdejmuj ten kostium w tej chwili!"
+
+                luszcz4 "Eee y eee…"
+
+            if przebranie == 3:
+                luszcz3 "Panienka Kunegunda starała się z całych sił, lecz niestety to nie wystarczyło."
+
+                cid "Kobiety głosu nie mają!"
+                cid "Zdejmuj ten kostium w tej chwili!"
+
+                luszcz4 "Eee y eee…"
+
+            cid "Teraz!"
+
+            scene bg black with fade
+            scene bg bal16 with fade
+
+            show luszcz bal at left
+            show eminem neutral at right
+
+            cid "Zawiodłem się na tobie!"
+
+            hide eminem
+            
+            luszcz "…"
+            luszcz "pójdę lepiej już stąd…"
+
             scene bg bal7 with fade
             play music "audio/music/bal.mp3"
             $ renpy.music.set_volume(0.75, delay=0.3)
@@ -8955,9 +9260,73 @@ label bal:
 
             luszcz "emmm co, by tu teraz..."
 
-
                 
-                
+        label ola_sfight:
+            scene bg bal17 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
 
+            ""
+
+            if przebranie == 1:
+                luszcz1 "Okej, chyba jeszcze mój przeciwnik nie przybył..."
+
+            else:
+                if przebranie == 2:
+                    luszcz4 "Okej, chyba jeszcze mój przeciwnik nie przybył..."
+
+                else:
+                    luszcz3 "Okej, chyba jeszcze mój przeciwnik nie przybył..."
+
+            nikt "Już jestem!"
+
+            if przebranie == 1:
+                luszcz1 "...?"
+                luszcz1 "Kto to powiedział?"
+
+            else:
+                if przebranie == 2:
+                    luszcz4 "...?"
+                    luszcz4 "Kto to powiedział?"
+
+                else:
+                    luszcz3 "...?"
+                    luszcz3 "Kto to powiedział?"
+            
+            nikt "Ja!"
+
+            show ola neutral at emerge_from_ground
+
+            pause 1.5
+
+            if przebranie == 1:
+                luszcz1 "...!?"
+                luszcz1 "To ty jesteś tą całą Prawą ręką NBP?"
+
+            else:
+                if przebranie == 2:
+                    luszcz4 "...!?"
+                    luszcz4 "To ty jesteś tą całą Prawą ręką NBP?"
+
+                else:
+                    luszcz3 "...!?"
+                    luszcz3 "To ty jesteś tą całą Prawą ręką NBP?"
+            
+            nikt "Tak, to ja jestem prawą ręką Najwyższej Przywódczyni Powstania Bibliotecznego!"
+            ola "Ale możesz mi mówić po prostu Ola."
+
+        
+        label jeden_odpadasz:
+            scene bg bal7 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.75, delay=0.3)
+            show luszcz bal at center
+
+            luszcz "emmm co, by tu teraz..."
 
 
