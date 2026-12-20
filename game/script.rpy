@@ -40,7 +40,7 @@ label postacie:
     define nikt = Character("???", color="#6a6a6e")
 
     define luszcz1 = Character("Jaciem Czułsz", color="#1d0cbb")
-    define luszcz2 = Character("Ziemniak", color="#1d0cbb")
+    define luszcz4 = Character("Ziemniak", color="#1d0cbb")
     define luszcz3 = Character("Pokojówka Kunegunda", color="#1d0cbb")
 
     define luszcz = Character("Łuszcz", color="#1d0cbb")

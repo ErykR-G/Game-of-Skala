@@ -2223,10 +2223,13 @@ label speedfight41:
                                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris68_speedfight41:
@@ -2919,10 +2922,13 @@ label speedfight41:
                                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris32_speedfight41:
@@ -3330,10 +3336,13 @@ label speedfight41:
                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris7_speedfight41:
@@ -3740,10 +3749,13 @@ label speedfight41:
                                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris27_speedfight41:
@@ -4153,10 +4165,13 @@ label speedfight41:
                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris5_speedfight41:
@@ -4565,10 +4580,13 @@ label speedfight41:
                                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris9_speedfight41:
@@ -4972,10 +4990,13 @@ label speedfight41:
                     jump start_speedfight41
                 
                 else:
-                    if faris_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if faris_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if faris_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ faris_karty -= 1
                         label los_faris3_speedfight41:

@@ -2223,10 +2223,13 @@ label speedfight21:
                                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram68_speedfight21:
@@ -2919,10 +2922,13 @@ label speedfight21:
                                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram32_speedfight21:
@@ -3330,10 +3336,13 @@ label speedfight21:
                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram7_speedfight21:
@@ -3740,10 +3749,13 @@ label speedfight21:
                                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram27_speedfight21:
@@ -4153,10 +4165,13 @@ label speedfight21:
                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram5_speedfight21:
@@ -4565,10 +4580,13 @@ label speedfight21:
                                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram9_speedfight21:
@@ -4972,10 +4990,13 @@ label speedfight21:
                     jump start_speedfight21
                 
                 else:
-                    if ram_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if ram_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if ram_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ ram_karty -= 1
                         label los_ram3_speedfight21:

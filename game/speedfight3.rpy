@@ -2223,10 +2223,13 @@ label speedfight31:
                                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem68_speedfight31:
@@ -2919,10 +2922,13 @@ label speedfight31:
                                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem32_speedfight31:
@@ -3330,10 +3336,13 @@ label speedfight31:
                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem7_speedfight31:
@@ -3740,10 +3749,13 @@ label speedfight31:
                                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem27_speedfight31:
@@ -4153,10 +4165,13 @@ label speedfight31:
                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem5_speedfight31:
@@ -4565,10 +4580,13 @@ label speedfight31:
                                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem9_speedfight31:
@@ -4972,10 +4990,13 @@ label speedfight31:
                     jump start_speedfight31
                 
                 else:
-                    if rem_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if rem_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if rem_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ rem_karty -= 1
                         label los_rem3_speedfight31:

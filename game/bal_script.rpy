@@ -7131,43 +7131,43 @@ label bal:
 
         else:
             if przebranie == 2:
-                luszcz2 "Jestem Ziemniakiem!"
+                luszcz4 "Jestem Ziemniakiem!"
 
                 tanya "Ziemniakiem?"
 
-                luszcz2 "TAK, jestem ziemniakiem z pola grzegrzóła"
+                luszcz4 "TAK, jestem ziemniakiem z pola grzegrzóła"
 
                 tanya "..."
 
-                luszcz2 "No wiesz, tego grzegrzóła co przy jeziorze mieszka!"
+                luszcz4 "No wiesz, tego grzegrzóła co przy jeziorze mieszka!"
 
                 tanya "..."
                 tanya "Nie wiem kim jest grzegrzół, ale wiedz, że ja na froncie to zjadałam ziemniaki!"
 
                 hide tanya 
-                luszcz2 "..."
+                luszcz4 "..."
 
                 burmistrz "Ekheem, potrzebujesz tu czegoś... ziemniaku?"
 
                 show luszcz ziemniak at center
 
-                luszcz2 "Chciałem się zapisać na turniej!"
+                luszcz4 "Chciałem się zapisać na turniej!"
 
                 burmistrz "Emmm, na turniej? Przecież jesteś ziemniakiem!"
 
-                luszcz2 "Uważasz, że jak jest się ziemniakiem to nie można brac udziału w walkach!? Hmmmm?"
+                luszcz4 "Uważasz, że jak jest się ziemniakiem to nie można brac udziału w walkach!? Hmmmm?"
 
                 burmistrz "Nie! nie o to mi cho..."
 
-                luszcz2 "Jest pan risistą, który dyskryminuje ziemniaki Panie Burmistrzu!?"
+                luszcz4 "Jest pan risistą, który dyskryminuje ziemniaki Panie Burmistrzu!?"
 
                 burmistrz "Nie! Nie! Już cię wpisuje szanowny Panie Ziemniaku"
 
-                luszcz2 "No i tak powinno być!"
+                luszcz4 "No i tak powinno być!"
 
                 burmistrz "Najmocniej Pana przepraszam, jeszcze raz..."
 
-                luszcz2 "Skoro formalności załatwione to ja pana już zostawię."
+                luszcz4 "Skoro formalności załatwione to ja pana już zostawię."
 
                 burmistrz "..."
 
@@ -7276,11 +7276,11 @@ label bal:
                 if raem_wu == 1:
                     luszcz "(O boże, tylko nie one)"
 
-                luszcz2 "Ziemniak"
+                luszcz4 "Ziemniak"
 
                 rem "Ziemniak?"
 
-                luszcz2 "Ziemniak!"
+                luszcz4 "Ziemniak!"
 
                 rem "..."
                 ram "Rem, Rem mam złe przeczucie, chodźmy już stąd"
@@ -7290,8 +7290,8 @@ label bal:
                 hide rem 
                 hide ram
 
-                luszcz2 "..."
-                luszcz2 "Ziemniak..."
+                luszcz4 "..."
+                luszcz4 "Ziemniak..."
 
             else:
                 rem "Hmmmm?"
@@ -7440,7 +7440,7 @@ label bal:
             if przebranie == 2:
                 ram "…"
 
-                luszcz2 "…"
+                luszcz4 "…"
 
                 ram "…"
 
@@ -7495,7 +7495,7 @@ label bal:
                 if przebranie == 1:
                     luszcz1 "…"
                 else:
-                    luszcz2 "…"
+                    luszcz4 "…"
 
 
             luszcz "(EZZZZZZZZZZZZZZZZZZZZZ)"
@@ -7536,7 +7536,7 @@ label bal:
                 if przebranie == 1:
                     luszcz1 "…"
                 else:
-                    luszcz2 "…"
+                    luszcz4 "…"
 
             luszcz "(Kurwa przegrałem…)"
             luszcz "(Trudno, jeśli wygram kolejne 2 walki to mam jeszcze szanse dostać się do kolejnej rundy, więc muszę się postarać!)"
@@ -7621,7 +7621,7 @@ label bal:
 
                 
                 else:
-                    luszcz2 "Wygląda na to, że jesteś moją kolejną przeciwniczką"
+                    luszcz4 "Wygląda na to, że jesteś moją kolejną przeciwniczką"
 
                     if ram_sf == 1:
                         rem "Pomszczę porażkę mojej siostrzyczki! Nie zamierzam pozwolić, byś potraktował tę walkę równie lekko!"
@@ -7664,7 +7664,7 @@ label bal:
                 if przebranie == 1:
                     luszcz1 "…"
                 else:
-                    luszcz2 "…"
+                    luszcz4 "…"
 
 
             luszcz "(EZZZZZZZZZZZZZZZZZZZZZ)"
@@ -7706,7 +7706,7 @@ label bal:
                 if przebranie == 1:
                     luszcz1 "…"
                 else:
-                    luszcz2 "…"
+                    luszcz4 "…"
 
             luszcz "(Kurwa przegrałem…)"
 
@@ -7837,13 +7837,12 @@ label bal:
 
             else:
                 if przebranie == 2:
-                    luszcz2 "Kolejna pokojówka!? Czuję się jak pyra w stoku pokojówek!"
+                    luszcz4 "Kolejna pokojówka!? Czuję się jak pyra w stoku pokojówek!"
 
-                    faris ""
                     faris "NANI?! Czyżbyś był... pradawnym ziemniaczkiem?!"
                     faris "Ach, teraz rozumiem! To musi być jedna z tajnych technik Organizacji! Ziemniaczana infiltracja!"
 
-                    luszcz2 "..."
+                    luszcz4 "..."
                     
                     faris "Fufu~! Nie musisz nic mówić! Faris zna twoją tajemnicę! Skrywasz się pod postacią niewinnej bulwy, by siać chaos wśród ludzi!"
                     faris "Lecz nie oszukasz kociej księżniczki! Twoje ziemniaczane imperium kończy się tutaj! NYAN~!"
@@ -7907,14 +7906,14 @@ label bal:
                     faris "N-NANI?! Faris naprawdę przegrała z... ziemniaczkiem?!"
                     faris "Niepojęte! A więc pradawna ziemniaczana moc była znacznie potężniejsza, niż przypuszczałam!"
 
-                    luszcz2 "Hehehe..."
+                    luszcz4 "Hehehe..."
 
                     faris "Fufu~! Muszę przyznać, że jesteś naprawdę niezwykłym przeciwnikiem! Faris jeszcze nigdy nie spotkała kogoś takiego jak ty!"
                     faris "Ale to jeszcze nie koniec! Kocia księżniczka nie zapomina o swoich porażkach! Jeszcze się spotkamy, nyan!"
 
                     hide faris
 
-                    luszcz2 "..."
+                    luszcz4 "..."
 
                 else:
                     luszcz3 "Och, cóż za pojedynek! Dziękuję ci za ten niezwykły pojedynek i mam nadzieję, że nie uraziłam cię swoją skromną osobą."
@@ -7977,15 +7976,15 @@ label bal:
                 if przebranie == 2:
                     faris "Fufu~! Wygląda na to, że Faris jednak miała rację! Nawet pradawny ziemniaczek nie jest w stanie pokonać kociej księżniczki!"
 
-                    luszcz2 "..."
+                    luszcz4 "..."
 
                     faris "N-NANI?! Czyżbyś nie zamierzał nawet skomentować swojej porażki?!"
 
-                    luszcz2 "..."
+                    luszcz4 "..."
 
                     faris "Ach, rozumiem! Godność pradawnej bulwy nie pozwala ci przyznać się do porażki! Fufu~!"
 
-                    luszcz2 "..."
+                    luszcz4 "..."
 
                     faris "To był naprawdę niezwykły pojedynek! Faris z pewnością jeszcze długo będzie wspominać spotkanie z tak tajemniczym przeciwnikiem!"
 
@@ -7993,7 +7992,7 @@ label bal:
 
                     hide faris 
 
-                    luszcz2 "..."
+                    luszcz4 "..."
                 
                 else:
                     faris "Fufu~! I to się nazywa zwycięstwo! Mam nadzieję, że teraz już rozumiesz, że z Faris nie ma żartów! Nyan~!"
@@ -8112,10 +8111,192 @@ label bal:
                 luszcz "(No i sigma, dostałem sie do półfinału!)"
                 luszcz "(Pójdę spytać burmistrza, gdzie będę walczył)"
 
+                if ram_sf == 1:
+                    if rem_sf == 1:
+                        if faris_sf == 1:
+                            # Luszcz1, Faris2
+                            if przebranie == 1:
+                                hide turniej81
+                            else:
+                                if przebranie == 2:
+                                    hide turniej82
+                                
+                                else:
+                                    hide turniej83
+                        else:
+                            # Faris1, Luszcz2
+                            if przebranie == 1:
+                                hide turniej91
+                            else:
+                                if przebranie == 2:
+                                    hide turniej92
+                                
+                                else:
+                                    hide turniej93
+
+                    else:
+                        if faris_sf == 1:
+                            # Luszcz1, Faris2
+                            if przebranie == 1:
+                                hide turniej101
+                            else:
+                                if przebranie == 2:
+                                    hide turniej102
+                                
+                                else:
+                                    hide turniej103
+                        else:
+                            # Faris1, luszcz-ram-rem
+                            if przebranie == 1:
+                                hide turniej111
+                            else:
+                                if przebranie == 2:
+                                    hide turniej112
+                                
+                                else:
+                                    hide turniej113
+                        
+
+                else:
+                    if rem_sf == 1:
+                        if faris_sf == 1:
+                            # Luszcz-faris-ram
+                            if przebranie == 1:
+                                hide turniej121
+                            else:
+                                if przebranie == 2:
+                                    hide turniej122
+                                
+                                else:
+                                    hide turniej123
+                        else:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej131
+                            else:
+                                if przebranie == 2:
+                                    hide turniej132
+                                
+                                else:
+                                    hide turniej133
+
+                    else:
+                        if faris_sf == 1:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej141
+                            else:
+                                if przebranie == 2:
+                                    hide turniej142
+                                
+                                else:
+                                    hide turniej143
+                        else:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej151
+                            else:
+                                if przebranie == 2:
+                                    hide turniej152
+                                
+                                else:
+                                    hide turniej153
+
             if ram_sf == 0 and rem_sf == 1 and faris_sf == 0 or ram_sf == 0 and rem_sf == 0 and faris_sf == 1 or ram_sf == 0 and rem_sf == 0 and faris_sf == 0:
                 luszcz "(…)"
                 luszcz "(Siara i chipsy)"
                 luszcz "(Cid mnie chyba za to zabije)"
+
+                if ram_sf == 1:
+                    if rem_sf == 1:
+                        if faris_sf == 1:
+                            # Luszcz1, Faris2
+                            if przebranie == 1:
+                                hide turniej81
+                            else:
+                                if przebranie == 2:
+                                    hide turniej82
+                                
+                                else:
+                                    hide turniej83
+                        else:
+                            # Faris1, Luszcz2
+                            if przebranie == 1:
+                                hide turniej91
+                            else:
+                                if przebranie == 2:
+                                    hide turniej92
+                                
+                                else:
+                                    hide turniej93
+
+                    else:
+                        if faris_sf == 1:
+                            # Luszcz1, Faris2
+                            if przebranie == 1:
+                                hide turniej101
+                            else:
+                                if przebranie == 2:
+                                    hide turniej102
+                                
+                                else:
+                                    hide turniej103
+                        else:
+                            # Faris1, luszcz-ram-rem
+                            if przebranie == 1:
+                                hide turniej111
+                            else:
+                                if przebranie == 2:
+                                    hide turniej112
+                                
+                                else:
+                                    hide turniej113
+                        
+
+                else:
+                    if rem_sf == 1:
+                        if faris_sf == 1:
+                            # Luszcz-faris-ram
+                            if przebranie == 1:
+                                hide turniej121
+                            else:
+                                if przebranie == 2:
+                                    hide turniej122
+                                
+                                else:
+                                    hide turniej123
+                        else:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej131
+                            else:
+                                if przebranie == 2:
+                                    hide turniej132
+                                
+                                else:
+                                    hide turniej133
+
+                    else:
+                        if faris_sf == 1:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej141
+                            else:
+                                if przebranie == 2:
+                                    hide turniej142
+                                
+                                else:
+                                    hide turniej143
+                        else:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej151
+                            else:
+                                if przebranie == 2:
+                                    hide turniej152
+                                
+                                else:
+                                    hide turniej153
 
                 show eminem neutral at right
 
@@ -8132,12 +8313,12 @@ label bal:
                     luszcz1 "Eee y eee…"
 
                 if przebranie == 2:
-                    luszcz2 "eee Ziemniak!"
+                    luszcz4 "eee Ziemniak!"
 
                     cid "Ja ci kurcze dam ziemniak!"
                     cid "Zdejmuj ten kostium w tej chwili!"
 
-                    luszcz2 "Eee y eee…"
+                    luszcz4 "Eee y eee…"
 
                 if przebranie == 3:
                     luszcz3 "Panienka Kunegunda starała się z całych sił, lecz niestety to nie wystarczyło."
@@ -8145,7 +8326,7 @@ label bal:
                     cid "Kobiety głosu nie mają!"
                     cid "Zdejmuj ten kostium w tej chwili!"
 
-                    luszcz2 "Eee y eee…"
+                    luszcz4 "Eee y eee…"
 
                 cid "Teraz!"
 
@@ -8166,6 +8347,97 @@ label bal:
                 luszcz "(Eeeeee i co teraz?)"
                 luszcz "(…)"
                 luszcz "(Pójdę chyba spytać burmistrza co teraz)"
+
+                if ram_sf == 1:
+                    if rem_sf == 1:
+                        if faris_sf == 1:
+                            # Luszcz1, Faris2
+                            if przebranie == 1:
+                                hide turniej81
+                            else:
+                                if przebranie == 2:
+                                    hide turniej82
+                                
+                                else:
+                                    hide turniej83
+                        else:
+                            # Faris1, Luszcz2
+                            if przebranie == 1:
+                                hide turniej91
+                            else:
+                                if przebranie == 2:
+                                    hide turniej92
+                                
+                                else:
+                                    hide turniej93
+
+                    else:
+                        if faris_sf == 1:
+                            # Luszcz1, Faris2
+                            if przebranie == 1:
+                                hide turniej101
+                            else:
+                                if przebranie == 2:
+                                    hide turniej102
+                                
+                                else:
+                                    hide turniej103
+                        else:
+                            # Faris1, luszcz-ram-rem
+                            if przebranie == 1:
+                                hide turniej111
+                            else:
+                                if przebranie == 2:
+                                    hide turniej112
+                                
+                                else:
+                                    hide turniej113
+                        
+
+                else:
+                    if rem_sf == 1:
+                        if faris_sf == 1:
+                            # Luszcz-faris-ram
+                            if przebranie == 1:
+                                hide turniej121
+                            else:
+                                if przebranie == 2:
+                                    hide turniej122
+                                
+                                else:
+                                    hide turniej123
+                        else:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej131
+                            else:
+                                if przebranie == 2:
+                                    hide turniej132
+                                
+                                else:
+                                    hide turniej133
+
+                    else:
+                        if faris_sf == 1:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej141
+                            else:
+                                if przebranie == 2:
+                                    hide turniej142
+                                
+                                else:
+                                    hide turniej143
+                        else:
+                            # Faris1, Ram2
+                            if przebranie == 1:
+                                hide turniej151
+                            else:
+                                if przebranie == 2:
+                                    hide turniej152
+                                
+                                else:
+                                    hide turniej153
 
 
 

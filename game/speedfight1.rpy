@@ -2223,10 +2223,13 @@ label speedfight11:
                                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane68_speedfight11:
@@ -2919,10 +2922,13 @@ label speedfight11:
                                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane32_speedfight11:
@@ -3330,10 +3336,13 @@ label speedfight11:
                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane7_speedfight11:
@@ -3740,10 +3749,13 @@ label speedfight11:
                                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane27_speedfight11:
@@ -4153,10 +4165,13 @@ label speedfight11:
                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane5_speedfight11:
@@ -4565,10 +4580,13 @@ label speedfight11:
                                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane9_speedfight11:
@@ -4972,10 +4990,13 @@ label speedfight11:
                     jump start_speedfight11
                 
                 else:
-                    if akane_zrodelko == 1:
-                        $ kostka = renpy.random.randint(1, 4)
+                    if akane_drill == 1:
+                        $ kostka = renpy.random.randint(1, 5)
                     else:
-                        $ kostka = renpy.random.randint(1, 3)
+                        if akane_zrodelko == 1:
+                            $ kostka = renpy.random.randint(1, 4)
+                        else:
+                            $ kostka = renpy.random.randint(1, 3)
                     if kostka == 1:
                         $ akane_karty -= 1
                         label los_akane3_speedfight11:
