@@ -50,6 +50,10 @@ default luszcz_kolano = 0
 default luszcz_brzuch = 0
 default luszcz_potylice = 0
 
+default koscik1 = 0
+default koscik2 = 0
+default koscik3 = 0
+
 default ram_sf = 0
 default rem_sf = 0
 default faris_sf = 0
@@ -7859,6 +7863,7 @@ label bal:
             jump speedfight41
 
         label wygranko_speedfight41:
+            $ timer += 15
             $ faris_sf = 1
             play music "audio/music/turniej.mp3"
             scene bg bal15 with fade
@@ -7934,6 +7939,7 @@ label bal:
             jump after_speedfight41
 
         label przegranko_speedfight41:
+            $ timer += 15
             play music "audio/music/turniej.mp3"
             scene bg bal15 with fade
             if przebranie == 1:
@@ -8109,7 +8115,8 @@ label bal:
             
             if ram_sf == 1 and rem_sf == 1 and faris_sf == 1 or ram_sf == 1 and rem_sf == 1 and faris_sf == 0 or ram_sf == 1 and rem_sf == 0 and faris_sf == 1:
                 luszcz "(No i sigma, dostałem sie do półfinału!)"
-                luszcz "(Pójdę spytać burmistrza, gdzie będę walczył)"
+                luszcz "(Pójdę już na arenę gdzie będę walczył)"
+                
 
                 if ram_sf == 1:
                     if rem_sf == 1:
@@ -8201,6 +8208,8 @@ label bal:
                                 
                                 else:
                                     hide turniej153
+
+                jump tanya_sfight
 
             if ram_sf == 0 and rem_sf == 1 and faris_sf == 0 or ram_sf == 0 and rem_sf == 0 and faris_sf == 1 or ram_sf == 0 and rem_sf == 0 and faris_sf == 0:
                 luszcz "(…)"
@@ -8343,6 +8352,8 @@ label bal:
                 luszcz "…"
                 luszcz "pójdę lepiej już stąd…"
 
+                jump jeden_odpadasz
+
             if ram_sf == 0 and rem_sf == 1 and faris_sf == 1 or ram_sf == 1 and rem_sf == 0 and faris_sf == 0:
                 luszcz "(Eeeeee i co teraz?)"
                 luszcz "(…)"
@@ -8439,7 +8450,513 @@ label bal:
                                 else:
                                     hide turniej153
 
+                $ renpy.music.set_volume(1.0, delay=0.3)
+                scene bg bal11 with fade
+                if przebranie == 1:
+                    show luszcz okabe at left
+                else:
+                    if przebranie == 2:
+                        show luszcz ziemniak at left       
+                    else:
+                        show luszcz maid at left
 
+                show burmistrz neutral at right
+
+                if ram_sf == 0 and rem_sf == 1 and faris_sf == 1:
+                    show faris neutral right at slightright
+                    show ram neutral at center
+                    
+                    faris "I co teraz, burmistrzu?! Chyba nie zamierzasz zostawić nas z takim wynikiem?!"
+
+                    ram "To twój turniej, więc chyba powinieneś wiedzieć, jak rozwiązuje się takie sytuacje!"
+
+                    burmistrz "Eeee..."
+
+                    faris "No powiedz, że coś! Nyan!"
+
+                    ram "Naprawdę nie przygotowałeś żadnego regulaminu na wypadek remisu?!"
+
+                    burmistrz "Eeeee, już wiem!"
+                    burmistrz "Rzućcie kością o to kto przechodzi!"
+
+                    faris "Hmph! Niech będzie! Faris pokaże wam, jak wygląda prawdziwe szczęście! Nyan!"
+
+                    ram "Zobaczymy. Nie zamierzam oddać awansu bez walki."
+
+                    burmistrz "Wspaniale! W takim razie proszę całą trójkę o podejście. Zaraz przygotujemy kości!"
+
+                    luszcz "(Ech... zawsze te głupie kosći...)"
+
+                    burmistrz "Trzymajcie kości i niech każdy rzuci na trzy!"
+
+                    "{i}*Burmistrz wręczył kości całej trójce*{b}"
+
+                    burmistrz "RAZ... DWA... TRZY, CZTERY!"
+
+                    play sound "audio/dice.mp3"
+
+                    label loskosc1:
+                        $ koscik1 = renpy.random.randint(1, 6)
+                        if koscik1 > 2:
+                            label loskosc2:
+                                $ koscik2 = renpy.random.randint(1, 5)
+                                if 1 < koscik2 < koscik1:
+                                    label loskosc3:
+                                        $ koscik3 = renpy.random.randint(1, 4)
+
+                                        if koscik3 < koscik2:
+                                            jump after_loskosc1
+                                        else:
+                                            jump loskosc3
+                                else:
+                                    jump loskosc2
+                        else:
+                            jump loskosc1
+                    
+                    label after_loskosc1:
+                        ram "Mnie wypadła [koscik3]..."
+
+                        faris "Faris wyrzuciła [koscik2]! Nyan!"
+
+                        if przebranie == 1:
+                            luszcz1 "Mwuahaha, a mi wypadła [koscik1]!"
+
+                            burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Ram, następnie Faris, a najwyższy wynik uzyskał Jaciem Czułsz!"
+
+                            ram "Co?! To jakiś żart?!"
+
+                            faris "N-NANI?! Faris przegrywa z Jaciemiem Czułszem?!"
+
+                            show faris neutral
+
+                            faris "Jednak twoja potęga jest naprawdę przeogromna! Nyan!"
+
+                            luszcz1 "Mwuahahaha, wszystko tak jak zaplanowałem!"
+
+                            show faris neutral right
+
+                            burmistrz "W takim razie Ram odpada z turnieju, natomiast Faris i Jaciem Czułsz przechodzą do następnego etapu!"
+
+                            ram "Tch... Niech wam będzie. Jeszcze nie powiedziałam ostatniego słowa!"
+
+                            hide ram
+                            show faris neutral right at center
+
+                            show turniej161
+
+                            burmistrz "Jaciem Czułsz zawalczy teraz z Tanyą na arenię 2, a Faris NyanNyan stoczy pojedynek z Prawą ręką NPPB na arenie 1!"
+
+                            hide turniej161
+                            show faris neutral
+
+                            faris "Fufu~! W takim razie Faris będzie na ciebie czekać w wielkim finale! Nyan~!"
+
+                            hide faris 
+
+                            luszcz1 "..."
+
+                        else:
+                            if przebranie == 2:
+                                luszcz4 "[koscik1]..."
+
+                                burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Ram, następnie Faris, a najwyższy wynik uzyskał Ziemniak!"
+
+                                ram "Co?! To jakiś żart?!"
+
+                                faris "N-NANI?! Faris przegrywa z pyrką?!"
+
+                                show faris neutral
+
+                                faris "N-NANI?! Czyżby ziemniaczana moc była aż tak potężna?! Faris nie może tego lekceważyć! Nyan!"
+
+                                luszcz4 "..."
+
+                                show faris neutral right
+
+                                burmistrz "W takim razie Ram odpada z turnieju, natomiast Faris i Ziemniak przechodzą do następnego etapu!"
+
+                                ram "Tch... Niech wam będzie. Jeszcze nie powiedziałam ostatniego słowa!"
+
+                                hide ram
+                                show faris neutral right at center
+
+                                show turniej162
+
+                                burmistrz "Ziemniak zawalczy teraz z Tanyą na arenię 2, a Faris NyanNyan stoczy pojedynek z Prawą ręką NPPB na arenie 1!"
+
+                                hide turniej162
+                                show faris neutral
+
+                                faris "Fufu~! W takim razie Faris będzie na ciebie czekać w wielkim finale! Nyan~!"
+
+                                hide faris 
+
+                                luszcz4 "..."
+
+                            else:
+                                luszcz3 "Na mojej kostce znajduje się liczba [koscik1]."
+
+                                burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Ram, następnie Faris, a najwyższy wynik uzyskał panienka Kunegunda!"
+
+                                ram "Co?! To jakiś żart?!"
+
+                                faris "N-NANI?! Faris przegrywa z tą sztywną pokojówką?!"
+
+                                luszcz3 "Przepraszam jeśli panienkę uraziłam, lecz nie miałam bezpośredniego wpływu na to co wypadnie na kostce."
+
+                                burmistrz "W takim razie Ram odpada z turnieju, natomiast Faris i panienka Kunegunda przechodzą do następnego etapu!"
+
+                                ram "Tch... Niech wam będzie. Jeszcze nie powiedziałam ostatniego słowa!"
+
+                                hide ram
+                                show faris neutral right at center
+                                show turniej163
+
+                                burmistrz "Panienka Kunegunda zawalczy teraz z Tanyą na arenię 2, a Faris NyanNyan stoczy pojedynek z Prawą ręką NPPB na arenie 1!"
+
+                                hide turniej163
+                                show faris neutral
+
+                                faris "Gghhhh! W takim razie Faris będzie na ciebie czekać w wielkim finale! Nyan~!"
+
+                                hide faris 
+
+                                luszcz3 "..."
+                        
+                        luszcz "(Ja również powinienem udać się na arenę...)"
+                        jump tanya_sfight
+
+                if ram_sf == 1 and rem_sf == 0 and faris_sf == 0:
+                    show rem neutral right at slightright
+                    show ram neutral at center
+
+                    rem "I co teraz, burmistrzu?! Chyba nie zamierzasz zostawić nas z takim wynikiem?!"
+
+                    ram "To twój turniej, więc chyba powinieneś wiedzieć, jak rozwiązuje się takie sytuacje!"
+
+                    burmistrz "Eeee..."
+
+                    rem "No proszę, niech pan coś powie!"
+
+                    ram "Naprawdę nie przygotowałeś żadnego regulaminu na wypadek remisu?!"
+
+                    burmistrz "Eeeee, już wiem!"
+                    burmistrz "Rzućcie kością o to, kto zajmie drugie miejsce!"
+
+                    rem "Siostrzyczko, siostrzyczko dasz radę! Wierzę w Ciebie!"
+
+                    ram "Hmmmm. To jasne, że dam radę!"
+
+                    burmistrz "Wspaniale! W takim razie proszę całą trójkę o podejście. Zaraz przygotujemy kości!"
+
+                    luszcz "(Ech... zawsze te głupie kości...)"
+
+                    burmistrz "Trzymajcie kości i niech każdy rzuci na trzy!"
+
+                    "{i}*Burmistrz wręczył kości całej trójce*{/i}"
+
+                    burmistrz "RAZ... DWA... TRZY, CZTERY!"
+
+                    play sound "audio/dice.mp3"
+
+                    label loskosc4:
+                        $ koscik1 = renpy.random.randint(1, 6)
+                        if koscik1 > 2:
+                            label loskosc5:
+                                $ koscik2 = renpy.random.randint(1, 5)
+                                if 1 < koscik2 < koscik1:
+                                    label loskosc6:
+                                        $ koscik3 = renpy.random.randint(1, 4)
+
+                                        if koscik3 < koscik2:
+                                            jump after_loskosc4
+                                        else:
+                                            jump loskosc6
+                                else:
+                                    jump loskosc5
+                        else:
+                            jump loskosc4
+                    
+                    label after_loskosc4:
+                        $ kostka = renpy.random.randint(1, 3)
+                        if kostka == 1:
+                            ram "Mnie wypadła [koscik1]."
+
+                            rem "Rem wyrzuciła [koscik2]!"
+
+                            if przebranie == 1:
+                                luszcz1 "Mwuahaha, a mi wypadła [koscik3]..."
+
+                                burmistrz "A więc mamy wyniki! Najmniej oczek wyrzucił Jaciem Czułsz, następnie Rem, a najwyższy wynik uzyskała Ram!"
+                            else:
+                                if przebranie == 2:
+                                    luszcz4 "[koscik3]..."
+
+                                    burmistrz "A więc mamy wyniki! Najmniej oczek wyrzucił Ziemniak, następnie Rem, a najwyższy wynik uzyskała Ram!"
+                                else:
+                                    luszcz3 "Na mojej kostce znajduje się liczba [koscik3]."
+
+                                    burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła panienka Kunegunda, następnie Rem, a najwyższy wynik uzyskała Ram!"
+                            
+                            rem "Brawo siostrzyczko! Zwyciężyłaś!"
+
+                            ram "Hee, mówiłam, że wygram"
+
+                            luszcz "(Kurde przegrałem...)"
+                            luszcz "(Ehhh lepiej już stąd pójdę zanim ktoś mnie rozpozna...)"
+
+                            stop music
+                            scene bg bal10 with fade
+                            play music "audio/music/bal.mp3"
+                            $ renpy.music.set_volume(0.25, delay=0.3)
+
+                            if przebranie == 1:
+                                show luszcz okabe at slightleft
+                            else:
+                                if przebranie == 1:
+                                    show luszcz ziemniak at slightleft
+                                else:
+                                    show luszcz maid at slightleft
+
+                            luszcz "(Cid mnie chyba za to zabije)"
+
+                            show eminem neutral at slightright
+
+                            cid "Coś ty odjebał!?"
+                            cid "Miałeś ukrywać swoją siłę, ale nie aż tak!"
+
+                            if przebranie == 1:
+                                luszcz1 "Eeee, eee wszystko to było zgodnie z planem!"
+
+                                cid "Gówno, a nie planem!"
+                                cid "Mam cię dość łuszczu!"
+                                cid "Zdejmuj ten kostium w tej chwili!"
+
+                                luszcz1 "Eee y eee…"
+
+                            if przebranie == 2:
+                                luszcz4 "eee Ziemniak!"
+
+                                cid "Ja ci kurcze dam ziemniak!"
+                                cid "Zdejmuj ten kostium w tej chwili!"
+
+                                luszcz4 "Eee y eee…"
+
+                            if przebranie == 3:
+                                luszcz3 "Panienka Kunegunda starała się z całych sił, lecz niestety to nie wystarczyło."
+
+                                cid "Kobiety głosu nie mają!"
+                                cid "Zdejmuj ten kostium w tej chwili!"
+
+                                luszcz4 "Eee y eee…"
+
+                            cid "Teraz!"
+
+                            scene bg black with fade
+                            scene bg bal10 with fade
+
+                            show luszcz bal at slightleft
+                            show eminem neutral at slightright
+
+                            cid "Zawiodłem się na tobie!"
+
+                            hide eminem
+                            
+                            luszcz "…"
+                            luszcz "pójdę lepiej już stąd…"
+
+                            jump jeden_odpadasz
+                        
+                        else:
+                            if kostka == 2:
+                                ram "Mnie wypadła [koscik3]."
+
+                                rem "Rem wyrzuciła [koscik1]..."
+
+                                if przebranie == 1:
+                                    luszcz1 "Mwuahaha, a mi wypadła [koscik2]..."
+
+                                    burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Ram, następnie Jaciem Czułsz, a najwyższy wynik uzyskała Rem!"
+                                else:
+                                    if przebranie == 2:
+                                        luszcz4 "[koscik2]..."
+
+                                        burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Ram, następnie Ziemniak, a najwyższy wynik uzyskała Rem!"
+                                    else:
+                                        luszcz3 "Na mojej kostce znajduje się liczba [koscik2]."
+
+                                        burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Ram, następnie panienka Kunegunda, a najwyższy wynik uzyskała Rem!"
+                            
+                                rem "O nieee siostrzyczko! To ty miałaś zwyciężyć!"
+
+                                ram "Nie płacz, Rem. Ram doskonale wie, że sobie poradzisz!"
+
+                                rem "Siostrzyczko..."
+
+                                luszcz "(przegrałem...)"
+                                luszcz "(Ehhh lepiej już stąd pójdę zanim ktoś mnie jeszcze rozpozna...)"
+
+                                stop music
+                                scene bg bal10 with fade
+                                play music "audio/music/bal.mp3"
+                                $ renpy.music.set_volume(0.25, delay=0.3)
+
+                                if przebranie == 1:
+                                    show luszcz okabe at slightleft
+                                else:
+                                    if przebranie == 1:
+                                        show luszcz ziemniak at slightleft
+                                    else:
+                                        show luszcz maid at slightleft
+
+                                luszcz "(Cid mnie chyba za to zabije)"
+
+                                show eminem neutral at slightright
+
+                                cid "Coś ty odjebał!?"
+                                cid "Miałeś ukrywać swoją siłę, ale nie aż tak!"
+
+                                if przebranie == 1:
+                                    luszcz1 "Eeee, eee wszystko to było zgodnie z planem!"
+
+                                    cid "Gówno, a nie planem!"
+                                    cid "Mam cię dość łuszczu!"
+                                    cid "Zdejmuj ten kostium w tej chwili!"
+
+                                    luszcz1 "Eee y eee…"
+
+                                if przebranie == 2:
+                                    luszcz4 "eee Ziemniak!"
+
+                                    cid "Ja ci kurcze dam ziemniak!"
+                                    cid "Zdejmuj ten kostium w tej chwili!"
+
+                                    luszcz4 "Eee y eee…"
+
+                                if przebranie == 3:
+                                    luszcz3 "Panienka Kunegunda starała się z całych sił, lecz niestety to nie wystarczyło."
+
+                                    cid "Kobiety głosu nie mają!"
+                                    cid "Zdejmuj ten kostium w tej chwili!"
+
+                                    luszcz4 "Eee y eee…"
+
+                                cid "Teraz!"
+
+                                scene bg black with fade
+                                scene bg bal10 with fade
+
+                                show luszcz bal at slightleft
+                                show eminem neutral at slightright
+
+                                cid "Zawiodłem się na tobie!"
+
+                                hide eminem
+                                
+                                luszcz "…"
+                                luszcz "pójdę lepiej już stąd…"
+
+                                jump jeden_odpadasz
+                        
+                            else:
+                                ram "Mnie wypadła [koscik2]."
+
+                                rem "Rem wyrzuciła [koscik3]!"
+
+                                if przebranie == 1:
+                                    luszcz1 "Mwuahaha, a mi wypadła [koscik1]..."
+
+                                    burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Rem, następnie Ram, a najwyższy wynik uzyskał Jaciem Czułsz!"
+                                else:
+                                    if przebranie == 2:
+                                        luszcz4 "[koscik1]..."
+
+                                        burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Rem, następnie Ram, a najwyższy wynik uzyskał Ziemniak!"
+                                    else:
+                                        luszcz3 "Na mojej kostce znajduje się liczba [koscik1]."
+
+                                        burmistrz "A więc mamy wyniki! Najmniej oczek wyrzuciła Rem, następnie panienka Ram, a najwyższy wynik uzyskał panienka Kunegunda!"
+                            
+                                rem "O nieee siostrzyczko! Przegrałyśmy!"
+
+                                ram "Hyyy, nie płacz, Rem. Ram doskonale wie jak jest potężna!"
+
+                                rem "Siostrzyczko..."
+
+                                hide rem 
+                                hide ram
+
+                                luszcz "(...)"
+
+                                if przebranie == 1:
+                                    luszcz1 "Mwuahahahaha, wszystko tak jak zaplanowałem!"
+
+                                    burmistrz "..."
+
+                                    show turniej171
+
+                                    burmistrz "Zawalczy pan teraz z Tanyą na arenie nr 2..."
+
+                                    hide turniej171
+
+                                    luszcz1 "Mwuahahahah..."
+                                
+                                else:
+                                    if przebranie == 2:
+                                        luszcz4 "Ziemniak!"
+
+                                        burmistrz "..."
+
+                                        show turniej172
+
+                                        burmistrz "Zawalczy pan teraz z Tanyą na arenie nr 2..."
+
+                                        hide turniej172
+
+                                        luszcz4 "Oki doki"
+
+                                    else:
+                                        luszcz3 "Ojejciu, nie spodziewałam się, że uda mi się zwyciężyć."
+
+                                        burmistrz "Gratuluję panienko Kunegundo!"
+
+                                        show turniej173
+
+                                        burmistrz "Zawalczy panienka teraz z Tanyą na arenie nr 2..."
+
+                                        hide turniej173
+
+                                        luszcz3 "Dziękuję Panię burmistrzu."
+                                
+                                jump tanya_sfight
+
+
+        label tanya_sfight:
+            play music "audio/music/turniej.mp3"
+            scene bg bal16 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show tanya neutral at right
+
+            ""
+
+        label jeden_odpadasz:
+            scene bg bal7 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.75, delay=0.3)
+            show luszcz bal at center
+
+            luszcz "emmm co, by tu teraz..."
+
+
+                
+                
 
 
 

@@ -172,6 +172,7 @@ label postacie:
     define diddy = Character("Diddy", color="#41301e")
 
     define faris = Character("Faris NyanNyan", color="#DFA09A")
+    image faris neutral right = Transform("faris neutral", xzoom=-1) 
 
     define tentacle = Character("Hentai Tentakle potwór", color="#db5555")
 
@@ -193,6 +194,7 @@ label postacie:
     define rem = Character("Rem", color="#91C0F9")
     define ram = Character("Ram", color="#FFA7BA")
     image ram neutral right = Transform("ram neutral", xzoom=-1) 
+    image rem neutral right = Transform("rem neutral", xzoom=-1) 
 
     define akane = Character("Akane", color="#0a02eb")
     define shinobu = Character("Shinobu", color="#f7d954")
