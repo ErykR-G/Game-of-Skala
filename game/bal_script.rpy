@@ -7532,10 +7532,10 @@ label bal:
                 luszcz3 "…"
 
             else:
-                rem "…"
-                rem "żałosne"
+                ram "…"
+                ram "żałosne"
 
-                hide rem
+                hide ram
 
                 if przebranie == 1:
                     luszcz1 "…"
@@ -7762,7 +7762,7 @@ label bal:
                         else:
                             show turniej73
 
-            luszcz "(Następną walke mam z niejaką Faris Nyan Nyan...)"
+            luszcz "(Następną walke mam z niejaką Faris NyanNyan...)"
             luszcz "(Powinienem udać się na odpowiednią arenę)"
 
             if ram_sf == 1:
@@ -7888,9 +7888,9 @@ label bal:
 
                 luszcz1 "Fuhahaha! Zapamiętaj tę porażkę! To dopiero początek moich eksperymentów!"
 
-                faris "Nie ciesz się przedwcześnie, Hououin Kyouma! Kocia księżniczka jeszcze powróci! Nyan!"
+                faris "Nie ciesz się przedwcześnie, Jaciemiu Czułszu! Kocia księżniczka jeszcze powróci! Nyan!"
 
-                faris "Jednakże... muszę przyznać, że twoje zdolności zasługują na pewne uznanie, Hououin Kyouma!"
+                faris "Jednakże... muszę przyznać, że twoje zdolności zasługują na pewne uznanie!"
 
                 luszcz1 "Oho? Czyżby dumna kocia księżniczka właśnie oddała mi hołd?"
 
@@ -8493,7 +8493,8 @@ label bal:
 
                     burmistrz "RAZ... DWA... TRZY, CZTERY!"
 
-                    play sound "audio/dice.mp3"
+                    play sound "audio/sfx/dice.mp3"
+                    $ renpy.pause(1.8)
 
                     label loskosc1:
                         $ koscik1 = renpy.random.randint(1, 6)
@@ -8657,7 +8658,8 @@ label bal:
 
                     burmistrz "RAZ... DWA... TRZY, CZTERY!"
 
-                    play sound "audio/dice.mp3"
+                    play sound "audio/sfx/dice.mp3"
+                    $ renpy.pause(1.8)
 
                     label loskosc4:
                         $ koscik1 = renpy.random.randint(1, 6)
@@ -8932,7 +8934,6 @@ label bal:
 
 
         label tanya_sfight:
-            play music "audio/music/turniej.mp3"
             scene bg bal16 with fade
             if przebranie == 1:
                 show luszcz okabe at left
