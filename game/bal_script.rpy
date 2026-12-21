@@ -67,6 +67,16 @@ default faris_sf = 0
 default tanya_sf = 0
 default ola_sf = 0
 
+default gerwazy1 = 0
+default gerwazy2 = 0
+default gerwazy3 = 0
+default gerwazy4 = 0
+default ola1 = 0
+default angelina1 = 0
+default angelina2 = 0
+default angelina3 = 0
+default angelina4 = 0
+
 label bal:
     label bal1:
         $ zapro = 1
@@ -4643,6 +4653,10 @@ label bal:
                 luszcz "(Pójdę zobaczyć do czego potrzebuje mnie tata)"
                 jump btask4
             
+            "{b}Weź udział w turnieju rycerskim{/b}" if 9945 <= timer <= 9960 and btask5 == 0:
+                luszcz "(Ehhh, wezmę udział w tym całym turnieju dla Cida)"
+                jump btask5
+            
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
                 ""
                 jump btask2
@@ -4856,7 +4870,8 @@ label bal:
 
                 luszcz "To w drogę!"
 
-                stop music
+                play music "audio/music/bal.mp3"
+                $ renpy.music.set_volume(0.5, delay=0.3)
                 scene bg black with fade
                 scene bg bal2 with fade 
                 show luszcz bal at center
@@ -4868,8 +4883,6 @@ label bal:
                 luszcz "Tam widzę go!"
 
                 scene bg bal2 with fastfade 
-                play music "audio/music/bal.mp3"
-                $ renpy.music.set_volume(0.5, delay=0.3)
                 $ timer += 15
 
                 show luszcz bal at slightleft
@@ -5291,6 +5304,7 @@ label bal:
                 
                 if timer == 9930:
                     play sound "audio/sfx/door2.mp3"
+                    $ gerwazy1 = 1
                     with hpunch
                     "{i}Nagle usłyszałeś dźwięk otwieranych drzwi i zauważyłeś, że ktoś zszedł do piwnicy{/i}"
                     luszcz "WTF? Ciekawe co jest w piwnicy..."
@@ -5588,6 +5602,7 @@ label bal:
                 
                 if timer == 9930:
                     play sound "audio/sfx/door2.mp3"
+                    $ gerwazy1 = 1
                     with hpunch
                     "{i}Nagle usłyszałeś dźwięk otwieranych drzwi i zauważyłeś, że ktoś zszedł do piwnicy{/i}"
                     luszcz "WTF? Ciekawe co jest w piwnicy..."
@@ -5947,6 +5962,8 @@ label bal:
 
                 luszcz "..."
 
+        $ timer += 15
+
         if traktat == 0:
             tusk "Dobra, skoro to wszystko to chyba nie ma żadnego problemu i można to podpisać"
 
@@ -6021,10 +6038,10 @@ label bal:
         else:
             if traktat == 1:
                 $ eksmisja += 1
-                nawrocki "Nie możemy tego podpisać z takimi rzeczami jakie się tu znajdują!"
+                nawrocki "W każdym razie nie możemy tego podpisać z takimi rzeczami jakie się tu znajdują!"
 
                 tusk "Oj Karolu, Karolu już nie przesadzaj"
-                tusk "Dyplomacja to sztuka konpremisów"
+                tusk "Dyplomacja to sztuka konpromisów"
                 tusk "My coś dajemy od siebie, a w zamian... a w zamian..."
                 tusk "Napewno coś dostaniemy!"
 
@@ -6178,6 +6195,126 @@ label bal:
         $ renpy.music.set_volume(0.75, delay=0.3)
         show luszcz bal at center
 
+        ""
+
+        if timer == 9960:
+            nikt "Ej, ty tutaj?"
+            
+            luszcz "..?"
+
+            show luszcz bal at left
+            show marian neutral at center
+            show michal neutral at right
+
+            marian "Widziałeś może gdzieś Gerwazego?"
+
+            luszcz "Kim jest kurwa Gerwazy!?"
+
+            michal "Nasz ziomek, zgubił się czy coś"
+
+            show marian neutral right
+
+            marian "Nie zgubił się tylko nagle wpadł w szał i zaczął uciekać!"
+
+            michal "Yhy, yhy"
+
+            marian "Grrrr, zabiję cię kiedyś!"
+
+            show marian neutral
+
+            marian "To widziałeś go gdzieś?"
+
+            if gerwazy1 == 1:
+                $ angelina1 = 1
+                $ gerwazy1 = 2
+                
+                luszcz "Eee, nie nie widzia....."
+                luszcz "Choć teraz jak myślę to pamiętam, że ktoś schodził do piwnicy"
+                luszcz "Może to był on..."
+
+                marian "Piwnicy!? Trochę dziwnę, ale nie zaszkodzi sprawdzić!"
+                marian "Ruszaj się Michałek, mamy piwnicę do przeczesania!"
+
+                michal "Nara"
+
+                hide michal
+                hide marian
+                show luszcz bal at center
+
+                luszcz "..."
+                luszcz "ciekawe co się stało z ich kolegą..."
+
+            else:
+                $ angelina1 = 2
+
+                luszcz "Eeee sory ziomuś, ale nie."
+
+                marian "Ahhh nic nie szkodzi..."
+                marian "Ale jeśli go spotkasz to nam powiedz o tym"
+
+                luszcz "Dobrze, przekażę"
+
+                marian "No to my spadamy, ruszaj się Michałek!"
+
+                michal "Nara"
+
+                hide michal
+                hide marian
+                show luszcz bal at center
+
+                luszcz "..."
+                luszcz "ciekawe co się stało z ich kolegą..."
+
+
+        if timer == 9960 and eminem_sojusznik == 1:
+            cid "Łuszczu! Łuszczu!"
+
+            show eminem neutral at slightright
+            show luszcz bal at slightleft
+            cid "Łuszczu jest turniej!"
+
+            luszcz "turniej?"
+            luszcz "jaki turniej?"
+
+            cid "Turniej rycerski!"
+            cid "Na dziedzincu będą walki!"
+
+            luszcz "Fajnie"
+            luszcz "Bierzesz udział?"
+
+            cid "Chciałbym, ale nie mogę się ujawniać z moją potęgą"
+
+            luszcz "A gdybyś był pod przykrywką?"
+
+            cid "Mysłałem o tym"
+            cid "ale moja BRAKUJĄCA RĘKA za bardzo zdradza kim jestem!"
+
+            luszcz "..."
+            luszcz "sory"
+
+            cid "..."
+            cid "Już wiem!"
+            cid "W ramach zadośćuczynienia ty możesz wziąć udział zamiast mnie!"
+
+            luszcz "Emmm po co?"
+            
+            cid "Bo to fajne jest"
+            cid "ekscytujące"
+
+            cid "no zobaczysz no będzie bomba!"
+
+            luszcz "Emmm no nie wiem"
+            luszcz "jeszcze zobaczę"
+
+            cid "Dobra to jak coś to czekam na dziedzińcu!"
+
+            hide eminem
+            show luszcz bal at center
+
+            luszcz "skibidi gyat"
+
+        luszcz "..."
+        jump bal3
 
 
 
@@ -7840,7 +7977,7 @@ label bal:
 
                 luszcz1 "Być może... Lecz zanim poznam prawdę o twoich zamiarach, muszę przekonać się, ile warte są twoje umiejętności."
 
-                faris "Ohohoho~! Czyżbyś rzucał wyzwanie Faris Nyannyan?! Niechaj więc przemówią nasze ostrza!"
+                faris "Ohohoho~! Czyżbyś rzucał wyzwanie Faris NyanNyan?! Niechaj więc przemówią nasze ostrza!"
 
                 luszcz1 "Przygotuj się. Nie zamierzam okazać ci litości."
 
@@ -7910,6 +8047,8 @@ label bal:
 
                 hide faris
 
+                if drpepper == 0:
+                    $ ile_item += 1
                 $ drpepper += 6
                 "{i}*DrPepper x 6 został dodany do ekwipunku*{/i}"
             
@@ -7930,7 +8069,7 @@ label bal:
                 else:
                     luszcz3 "Och, cóż za pojedynek! Dziękuję ci za ten niezwykły pojedynek i mam nadzieję, że nie uraziłam cię swoją skromną osobą."
 
-                    faris "N-NANI?! Jak to możliwe?! Faris Nyannyan... pokonana przez pokojówkę?!"
+                    faris "N-NANI?! Jak to możliwe?! Faris NyanNyan... pokonana przez pokojówkę?!"
 
                     luszcz3 "Hehe~! Wygląda na to, że moje pokojówkowe szkolenie nie poszło na marne."
 
@@ -7976,6 +8115,8 @@ label bal:
 
                 luszcz1 "Dr Pepper?! Hmph... Wygląda na to, że jednak posiadasz odrobinę naukowego gustu..."
 
+                if drpepper == 0:
+                    $ ile_item += 1
                 $ drpepper += 6
                 "{i}*DrPepper x 6 został dodany do ekwipunku*{/i}"
 
@@ -8347,6 +8488,7 @@ label bal:
                 cid "Teraz!"
 
                 scene bg black with fade
+                $ fight_on = 0
                 scene bg bal15 with fade
 
                 show luszcz bal at left
@@ -8762,6 +8904,7 @@ label bal:
                             cid "Teraz!"
 
                             scene bg black with fade
+                            $ fight_on = 0
                             scene bg bal10 with fade
 
                             show luszcz bal at slightleft
@@ -8853,6 +8996,7 @@ label bal:
                                 cid "Teraz!"
 
                                 scene bg black with fade
+                                $ fight_on = 0
                                 scene bg bal10 with fade
 
                                 show luszcz bal at slightleft
@@ -9014,6 +9158,8 @@ label bal:
 
                     tanya "Wiesz co? Dam ci mały upominek na przyszłość!"
 
+                    if granat == 0:
+                        $ ile_item += 1
                     $ granat += 3
                     "{i}*Granat x 3 został dodany do ekwipunku*{/i}"
 
@@ -9187,6 +9333,8 @@ label bal:
 
                     tanya "Ale, wiesz co? Dam ci mały upominek za tę walkę!"
 
+                    if granat == 0:
+                        $ ile_item += 1
                     $ granat += 3
                     "{i}*Granat x 3 został dodany do ekwipunku*{/i}"
 
@@ -9202,6 +9350,34 @@ label bal:
                     tanya "Ee e tak, wzajemnie"
 
                     hide tanya 
+
+                    luszcz3 "..."
+
+                    show ram neutral right at center
+                    show rem neutral at slightleft
+                    rem "Ohhh, tak nam przykro Kunegundo!"
+                    rem "Bardzo Ci kibicowaliśmy z siostrzyczką, prawda?"
+
+                    ram "Me śliczne rączki wpełni były oddane dopingowaniu Ciebie"
+
+                    rem "Ale nie przejmuj się, za rok się uda!"
+                    rem "Mamy dla ciebie prezencik na pocieszenie, byś się tym, aż tak nie przejmowała!"
+
+                    if cake == 0:
+                        $ ile_item += 1
+                    $ cake += 1
+
+                    "{i}*Ciasto Truskawkowe zostało dodane do ekwipunku*{/i}"
+
+                    rem "Upiekliśmy je razem z siostrzyczką przed chwilą!"
+                    rem "Mam nadzieję, ze będzie ci smakować!"
+
+                    luszcz3 "Dziękuję bardzo, napewno skosztuję."
+
+                    rem "To do zobaczenia panienko Kunegundo! Obyśmy się jeszcze spotkały!"
+
+                    hide ram
+                    hide rem
 
                     luszcz3 "..."
 
@@ -9241,6 +9417,7 @@ label bal:
             cid "Teraz!"
 
             scene bg black with fade
+            $ fight_on = 0
             scene bg bal16 with fade
 
             show luszcz bal at left
@@ -9320,6 +9497,552 @@ label bal:
             nikt "Tak, to ja jestem prawą ręką Najwyższej Przywódczyni Powstania Bibliotecznego!"
             ola "Ale możesz mi mówić po prostu Ola."
 
+            if przebranie == 1:
+                luszcz1 "A więc to ty po cichu pociągasz za sznurki NBP!"
+                luszcz1 "Wiedziałem, że powiązania organizacji, aż tak głęboko!"
+                luszcz1 "Fuhahaha! Wygląda na to, że nasz finałowy pojedynek będzie miał znacznie większe znaczenie, niż przypuszczałem!"
+
+                ola "..?"
+
+                luszcz1 "Zamilkłaś!? Spokojnie, po walce wszystko mi wyśpiewasz!"
+
+            else:
+                if przebranie == 2:
+                    luszcz4 "..."
+                    luszcz "(Ola...)"
+                    luszcz "(Brzmi jak imię jakiegoś warzywa...)"
+                    luszcz "(I do tego taka niska...)"
+                    luszcz4 "Emmmm jesteś może jakimś warzywem?"
+
+                    ola "Eeee nieee?"
+
+                    luszcz4 "A to nieważne, nie ma tematu"
+
+                    ola "..."
+
+                    luszcz4 "Walczymy?"
+
+                else:
+                    luszcz3 "W takim razie, bardzo mnie miło ciebie poznać panienko Olu!"
+                    luszcz3 "Ja nazywam się Kunegunda i służę w rezydencji szanownego pana Epsteina."
+                    luszcz3 "Mam nadzieję, że stoczymy spektakularny pojedynek."
+
+                    ola "ohhhh, Kunegunda..."
+
+                    luszcz3 "..?"
+
+                    ola "Ahhh, nie nic nic"
+                    ola "Stoczmy pojedynek!"
+            
+            jump speedfight61
+
+        label wygranko_speedfight61:
+            $ timer += 15
+            play music "audio/music/turniej.mp3"
+            scene bg bal17 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show ola neutral at right
+
+            ""
+
+            show burmistrz neutral zorder 7 at center
+
+            if przebranie == 1:
+                burmistrz "A więc zwycięscą turnieju zostaje Jaciem Czułsz - Szalony Naukowiec!"
+
+                luszcz1 "Mwuahahaha, zwycięstwo jest moje!"
+
+                burmistrz "W ramach nagrody otrzyma on uścick prezesa federacji walk clash royal, czyli mnie!"
+
+                show burmistrz neutral at slightleft
+
+                burmistrz "Gratuluję!"
+
+                show burmistrz neutral at center
+
+                burmistrz "I serdecznie zapraszam wszystkich zebranych na drugą edycje, która odbędzie się pewnie za jakiś rok czy coś!"
+                burmistrz "Można się rozejść!"
+
+                hide burmistrz
+
+            else:
+                if przebranie == 2:
+                    burmistrz "A więc zwycięscą turnieju zostaje Wspaniały Ziemniak!"
+
+                    luszcz4 "Ziemniak!"
+
+                    burmistrz "W ramach nagrody otrzyma on uścick prezesa federacji walk clash royal, czyli mnie!"
+
+                    show burmistrz neutral at slightleft
+
+                    burmistrz "Gratuluję!"
+
+                    show burmistrz neutral at center
+
+                    burmistrz "I serdecznie zapraszam wszystkich zebranych na drugą edycje, która odbędzie się pewnie za jakiś rok czy coś!"
+                    burmistrz "Można się rozejść!"
+
+                    hide burmistrz
+
+                else:
+                    burmistrz "A więc zwycięscą turnieju zostaje Pokójówka Kunegunda!"
+
+                    luszcz1 "Dziękuję serdecznie Burmistrzowi, moim przeciwniką oraz całej publiczności za możliwość bycia w tym miejscu..."
+
+                    burmistrz "W ramach nagrody otrzyma ona uścick prezesa federacji walk clash royal, czyli mnie!"
+
+                    show burmistrz neutral at slightleft
+
+                    burmistrz "Gratuluję!"
+
+                    show burmistrz neutral at center
+
+                    burmistrz "I serdecznie zapraszam wszystkich zebranych na drugą edycje, która odbędzie się pewnie za jakiś rok czy coś!"
+                    burmistrz "Można się rozejść!"
+
+                    hide burmistrz
+            
+            if przebranie == 1:
+                luszcz1 "..."
+
+                ola "Ej mógłbyś ze mną pójść gdzieś na chwilkę?"
+
+                luszcz1 "Ja?"
+
+                ola "tak"
+
+                luszcz1 "..."
+                luszcz1 "no okej"
+            else:
+                if przebranie == 2:
+                    luszcz2 "..."
+
+                    ola "Ej mógłbyś ze mną pójść gdzieś na chwilkę?"
+
+                    luszcz4 "Ja?"
+
+                    ola "tak"
+
+                    luszcz4 "..."
+                    luszcz4 "no okej"
+
+                else:
+                    luszcz3 "..."
+
+                    show ram neutral right at center
+                    show rem neutral at slightleft
+                    rem "Ohhh, zwyciężyłaś Kunegundo!"
+                    rem "Bardzo Ci kibicowaliśmy z siostrzyczką, prawda?"
+
+                    ram "Me śliczne rączki wpełni były oddane dopingowaniu Ciebie"
+
+                    rem "Byłaś wspaniała!"
+                    rem "Zrobiliśmy dla ciebie nawet taki mały prezencik z okazji zwycięstwa w turnieju!"
+
+                    if cake == 0:
+                        $ ile_item += 1
+                    $ cake += 1
+
+                    "{i}*Ciasto Truskawkowe zostało dodane do ekwipunku*{/i}"
+
+                    rem "Upiekliśmy je razem z siostrzyczką przed chwilą!"
+                    rem "Mam nadzieję, ze będzie ci smakować!"
+
+                    luszcz3 "Dziękuję bardzo, napewno skosztuję."
+
+                    rem "To do zobaczenia panienko Kunegundo! Obyśmy się jeszcze spotkały!"
+
+                    hide ram
+                    hide rem
+
+                    ola "..."
+                    ola "Mógłabyś ze mną pójść gdzieś na chwilkę?"
+
+                    luszcz3 "Jeżeli panienka sobie tak życzy."
+            
+            scene bg bal10 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.25, delay=0.3)
+
+            show ola neutral at slightright
+
+            if przebranie == 1:
+                show luszcz okabe at slightleft
+
+                ola "..."
+                ola "Ty nie jesteś Gerwazym prawda?"
+
+                luszcz1 "..."
+
+            else:
+                if przebranie == 1:
+                    show luszcz ziemniak at left
+
+                    ola "..."
+                    ola "Ty nie jesteś Gerwazym prawda?"
+
+                    luszcz4 "..."
+                else:
+                    show luszcz maid at slightleft
+
+                    ola "..."
+                    ola "Ty nie jesteś Gerwazym prawda?"
+
+                    luszcz3 "..."
+            
+            ola "Dołączyłam do tego turnieju, bo zauważyłam, że jeden z uczestników ukrywa się pod fałszywą tożsamością"
+            ola "I wiedziałam, że szansa była niewielka, ale i tak postanowiłam wziąść udział, by sprawdzić czy to niej jest Gerwazy..."
+            ola "Ale ty nie jesteś Gerwazym prawda?"
+            ola "Kim ty jesteś?"
+
+            if przebranie == 1:
+                luszcz1 "Jestem Szalonym Naukowcem, który..."
+
+            else:
+                if przebranie == 1:
+                    luszcz4 "Jam jest Ziemniak z pola Grzegrzóła..."
+
+                else:
+                    luszcz3 "Jestem pokojówką Kunegundą i pracuję w rezydencji szanownego Pana Jeff..."
+
+            ola "..."
+
+            luszcz "(Ehhhh)"
+
+            luszcz "Jestem Maciej Łuszcz i jestem zwykłym Skalaninem"
+            luszcz "Jak dasz mi chwilę prywatności to zdejmę ten głupi kostium!"
+
+            ola "Ahhh, tak już"
+
+            scene bg black with fade
+            $ fight_on = 0
+            scene bg bal10 with fade
+
+            show luszcz bal at slightleft
+            show ola neutral at slightright
+
+            ola "Ohhh, czyli naprawdę nim nie jesteś..."
+            ola "A nie widziałeś go może w takim razie?"
+
+            if gerwazy1 == 1:
+                $ ola1 = 1
+                $ gerwazy1 = 2
+                luszcz "Eee, nie nie widzia....."
+                luszcz "Choć teraz jak myślę to pamiętam, że ktoś schodził do piwnicy"
+                luszcz "Może to był on..."
+
+                ola "Piwnicy? Trochę dziwnę, ale nie zaszkodzi sprawdzić!"
+                ola "Dzięki za info"
+                ola "Aaaaa i jakbyś się coś jeszcze dowiedział o Gerwazym to przekaż to mnie, dobrze?"
+
+                luszcz "Dobrze, przekażę!" 
+                
+            else:
+                if gerwazy1 == 2:
+                    $ ola1 = 2
+                    luszcz "Spotkałem już takich 2 gości i powiedziałem im, że widziałem jak ktoś schodził do piwnicy"
+
+                    ola "Oooo! To pewnie Michałek i Marian byli..."
+                    ola "Pójdę z nimi w takim razie poszukać w piwnicy!"
+                    ola "Dzięki za info"
+                    ola "Aaaaa i jakbyś się coś jeszcze dowiedział o Gerwazym to przekaż to mnie, albo Michał.... albo może jednak lepiej mnie!"
+
+                    luszcz "Dobrze, przekażę!"
+              
+                else:
+                    if gerwazy1 == 0 and angelina1 > 0:
+                        $ ola1 = 2
+                        luszcz "Już mnie o to pytało takich dwóch ziomków, ale niestety nie widziałem Gerwazego nigdzie..."
+
+                        ola "Oooo! To pewnie Michałek i Marian byli..."
+                        ola "No cóż, jak niewidziałeś to nie twoja wina"
+                        ola "..."
+                        ola "To ja już pójdę..."
+                        ola "Aaaaa i jakbyś się coś dowiedział o Gerwazym to przekaż to mnie, albo Michał.... albo może jednak lepiej mnie!"
+
+                        luszcz "Dobrze, przekażę!"
+
+                    else:
+                        $ ola1 = 2
+                        luszcz "Przepraszam, ale niestety nikogo nie widziałem..."
+
+                        ola "..."
+                        ola "No cóż, jak niewidziałeś to nie twoja wina"
+                        ola "To ja już pójdę..."
+                        ola "Aaaaa i jakbyś się coś dowiedział o Gerwazym to przekaż to mnie, dobrze?"
+
+                        luszcz "Dobrze, przekażę!"
+
+            hide ola
+
+            luszcz "..."
+
+            show eminem neutral at slightright
+
+            cid "Łuszczu byłeś wspaniały! Naprawdę wspaniały!"
+            cid "Sam, bym lepiej nie wypadł!"
+
+            luszcz "..."
+
+            cid "Zarobiłem na zakłądach kupe siana i wiesz co? Dam ci nawet w nagrodę trochę!"
+
+            $ money += 1
+            "{i}*do ekwipunku został dodany 1 portfel*{/i}"
+
+            cid "To dla ciebie!"
+            cid "Baw się teraz do woli, tylko wszystkiego nie przepij!"
+
+            hide eminem
+            
+            luszcz "…"
+            luszcz "Ciekawę czy on wie, ze mamy w Skalę taką inflację, że ja za to co najwyżej kebaba kupię..."
+            luszcz "Ehhh, pójdę lepiej już stąd…"
+
+            scene bg bal7 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.75, delay=0.3)
+            show luszcz bal at center
+
+            luszcz "emmm co, by tu teraz..."
+        
+        label przegranko_speedfight61:
+            $ timer += 15
+            play music "audio/music/turniej.mp3"
+            scene bg bal17 with fade
+            if przebranie == 1:
+                show luszcz okabe at left
+            else:
+                if przebranie == 2:
+                    show luszcz ziemniak at left
+                else:
+                    show luszcz maid at left
+
+            show ola neutral at right
+
+            ""
+
+            show burmistrz neutral zorder 7 at center
+            burmistrz "A więc zwycięscą turnieju zostaje Ola - Prawa ręka najwyższej przywódczyni powstania bibliotecznego!"
+
+            ola "..."
+
+            burmistrz "W ramach nagrody otrzyma ona uścick prezesa federacji walk clash royal, czyli mnie!"
+
+            show burmistrz neutral right at slightright
+
+            burmistrz "Gratuluję!"
+
+            show burmistrz neutral right at center
+
+            burmistrz "I serdecznie zapraszam wszystkich zebranych na drugą edycje, która odbędzie się pewnie za jakiś rok czy coś!"
+            burmistrz "Można się rozejść!"
+
+            hide burmistrz
+
+            if przebranie == 1:
+                luszcz1 "..."
+
+                ola "Ej mógłbyś ze mną pójść gdzieś na chwilkę?"
+
+                luszcz1 "Ja?"
+
+                ola "tak"
+
+                luszcz1 "..."
+                luszcz1 "no okej"
+            else:
+                if przebranie == 2:
+                    luszcz2 "..."
+
+                    ola "Ej mógłbyś ze mną pójść gdzieś na chwilkę?"
+
+                    luszcz4 "Ja?"
+
+                    ola "tak"
+
+                    luszcz4 "..."
+                    luszcz4 "no okej"
+
+                else:
+                    luszcz3 "..."
+
+                    show ram neutral right at center
+                    show rem neutral at slightleft
+                    rem "Ohhh, tak nam przykro Kunegundo!"
+                    rem "Bardzo Ci kibicowaliśmy z siostrzyczką, prawda?"
+
+                    ram "Me śliczne rączki wpełni były oddane dopingowaniu Ciebie"
+
+                    rem "Ale nie przejmuj się, za rok się uda!"
+                    rem "Mamy dla ciebie prezencik na pocieszenie, byś się tym, aż tak nie przejmowała!"
+
+                    if cake == 0:
+                        $ ile_item += 1
+                    $ cake += 1
+
+                    "{i}*Ciasto Truskawkowe zostało dodane do ekwipunku*{/i}"
+
+                    rem "Upiekliśmy je razem z siostrzyczką przed chwilą!"
+                    rem "Mam nadzieję, ze będzie ci smakować!"
+
+                    luszcz3 "Dziękuję bardzo, napewno skosztuję."
+
+                    rem "To do zobaczenia panienko Kunegundo! Obyśmy się jeszcze spotkały!"
+
+                    hide ram
+                    hide rem
+
+                    ola "..."
+                    ola "Mógłabyś ze mną pójść gdzieś na chwilkę?"
+
+                    luszcz3 "Jeżeli panienka sobie tak życzy."
+            
+            scene bg bal10 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.25, delay=0.3)
+
+            show ola neutral at slightright
+
+            if przebranie == 1:
+                show luszcz okabe at slightleft
+
+                ola "..."
+                ola "Ty nie jesteś Gerwazym prawda?"
+
+                luszcz1 "..."
+
+            else:
+                if przebranie == 1:
+                    show luszcz ziemniak at left
+
+                    ola "..."
+                    ola "Ty nie jesteś Gerwazym prawda?"
+
+                    luszcz4 "..."
+                else:
+                    show luszcz maid at slightleft
+
+                    ola "..."
+                    ola "Ty nie jesteś Gerwazym prawda?"
+
+                    luszcz3 "..."
+            
+            ola "Dołączyłam do tego turnieju, bo zauważyłam, że jeden z uczestników ukrywa się pod fałszywą tożsamością"
+            ola "I wiedziałam, że szansa była niewielka, ale i tak postanowiłam wziąść udział, by sprawdzić czy to niej jest Gerwazy..."
+            ola "Ale ty nie jesteś Gerwazym prawda?"
+            ola "Kim ty jesteś?"
+
+            if przebranie == 1:
+                luszcz1 "Jestem Szalonym Naukowcem, który..."
+
+            else:
+                if przebranie == 1:
+                    luszcz4 "Jam jest Ziemniak z pola Grzegrzóła..."
+
+                else:
+                    luszcz3 "Jestem pokojówką Kunegundą i pracuję w rezydencji szanownego Pana Jeff..."
+
+            ola "..."
+
+            luszcz "(Ehhhh)"
+
+            luszcz "Jestem Maciej Łuszcz i jestem zwykłym Skalaninem"
+            luszcz "Jak dasz mi chwilę prywatności to zdejmę ten głupi kostium!"
+
+            ola "Ahhh, tak już"
+
+            scene bg black with fade
+            $ fight_on = 0
+            scene bg bal10 with fade
+
+            show luszcz bal at slightleft
+            show ola neutral at slightright
+
+            ola "Ohhh, czyli naprawdę nim nie jesteś..."
+            ola "A nie widziałeś go może w takim razie?"
+
+            if gerwazy1 == 1:
+                $ ola1 = 1
+                $ gerwazy1 = 2
+                luszcz "Eee, nie nie widzia....."
+                luszcz "Choć teraz jak myślę to pamiętam, że ktoś schodził do piwnicy"
+                luszcz "Może to był on..."
+
+                ola "Piwnicy? Trochę dziwnę, ale nie zaszkodzi sprawdzić!"
+                ola "Dzięki za info"
+                ola "Aaaaa i jakbyś się coś jeszcze dowiedział o Gerwazym to przekaż to mnie, dobrze?"
+
+                luszcz "Dobrze, przekażę!" 
+                
+            else:
+                if gerwazy1 == 2:
+                    $ ola1 = 2
+                    luszcz "Spotkałem już takich 2 gości i powiedziałem im, że widziałem jak ktoś schodził do piwnicy"
+
+                    ola "Oooo! To pewnie Michałek i Marian byli..."
+                    ola "Pójdę z nimi w takim razie poszukać w piwnicy!"
+                    ola "Dzięki za info"
+                    ola "Aaaaa i jakbyś się coś jeszcze dowiedział o Gerwazym to przekaż to mnie, albo Michał.... albo może jednak lepiej mnie!"
+
+                    luszcz "Dobrze, przekażę!"
+              
+                else:
+                    if gerwazy1 == 0 and angelina1 > 0:
+                        $ ola1 = 2
+                        luszcz "Już mnie o to pytało takich dwóch ziomków, ale niestety nie widziałem Gerwazego nigdzie..."
+
+                        ola "Oooo! To pewnie Michałek i Marian byli..."
+                        ola "No cóż, jak niewidziałeś to nie twoja wina"
+                        ola "..."
+                        ola "To ja już pójdę..."
+                        ola "Aaaaa i jakbyś się coś dowiedział o Gerwazym to przekaż to mnie, albo Michał.... albo może jednak lepiej mnie!"
+
+                        luszcz "Dobrze, przekażę!"
+
+                    else:
+                        $ ola1 = 2
+                        luszcz "Przepraszam, ale niestety nikogo nie widziałem..."
+
+                        ola "..."
+                        ola "No cóż, jak niewidziałeś to nie twoja wina"
+                        ola "To ja już pójdę..."
+                        ola "Aaaaa i jakbyś się coś dowiedział o Gerwazym to przekaż to mnie, dobrze?"
+
+                        luszcz "Dobrze, przekażę!"
+
+            hide ola
+
+            luszcz "..."
+            luszcz "(Cid mnie chyba zabije za to, że przegrałem w finale...)"
+
+            show eminem neutral at slightright
+
+            cid "Coś ty odjebał!?"
+            cid "Miałeś ukrywać swoją siłę, ale nie aż tak!"
+
+            luszcz "Eee eee eeee, ale..."
+
+            cid "żadne kurwa, ale!"
+            cid "Zawiodłem się na tobie!"
+
+            hide eminem
+            
+            luszcz "…"
+            luszcz "pójdę lepiej już stąd…"
+
+            scene bg bal7 with fade
+            play music "audio/music/bal.mp3"
+            $ renpy.music.set_volume(0.75, delay=0.3)
+            show luszcz bal at center
+
+            luszcz "emmm co, by tu teraz..."
         
         label jeden_odpadasz:
             scene bg bal7 with fade

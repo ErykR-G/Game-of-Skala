@@ -97,6 +97,13 @@ label postacie:
 
     define platon = Character("Platon", color="#5dafe6")
 
+    define marian = Character("Marian", color="#3700ff")
+    define michal = Character("Michałek", color="#8a117a")
+    define ola = Character("Ola", color="#f80088")
+    image marian neutral right = Transform("marian neutral", xzoom=-1) 
+    image michal neutral right = Transform("michal neutral", xzoom=-1) 
+    image ola neutral right = Transform("ola neutral", xzoom=-1) 
+
     define tasma = Character("Taśma", color="#919191")
     image tasma neutral right = Transform("tasma neutral", xzoom=-1) 
     image tasma tasma right = Transform("tasma tasma", xzoom=-1) 
@@ -107,8 +114,6 @@ label postacie:
     image czarodziej neutral2 right = Transform("czarodziej neutral2", xzoom=-1) 
 
     define rand = Character("Ktoś z widowni", color="#8a8a8a")
-
-    define ola = Character("Ola", color="#f80088")
 
     define pies = Character("Raphtalia", color="#d87829")
 
