@@ -10124,10 +10124,14 @@ label bal:
                 luszcz "Pierdolę to wszystko!"
                 luszcz "Jebać Skałe, jebać żyda i jebać wszystkich!"
                 luszcz "jebać, jebać, jebać!"
-                luszcz "Wyjeżdżam z tego pieprzonego kraju i będe"
+                luszcz "Wyjeżdżam do Nowej Zelandii i elo"
 
             "{b}Spotkaj się z handlarzem bronią{/b}":
-                ""
+                luszcz "spokejnie łuszczu, spokojnie"
+                luszcz "dasz rade!"
+                luszcz "wyjdziesz teraz na zewnątrz i spotkasz się z handlarzem bronią, który napewno ciebie nie zabije jak cokolwiek mu si tobie nie spodoba"
+                luszcz "do boju!"
+
 
 
 

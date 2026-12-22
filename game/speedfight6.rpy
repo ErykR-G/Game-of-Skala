@@ -4101,7 +4101,7 @@ label speedfight61:
 
                                         jump start_speedfight61
 
-            if ola_steeeeal == 1 and ola_mana >= 3 and luszcz_mana >= 2:
+            if ola_steeeeal == 1 and ola_mana >= 3 and luszcz_mana >= 4:
                 if ola_mana == 10:
                     $ ola_karty -= 1
                     label los_ola4_speedfight61:

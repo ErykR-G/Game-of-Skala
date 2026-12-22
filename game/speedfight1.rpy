@@ -4101,7 +4101,7 @@ label speedfight11:
 
                                         jump start_speedfight11
 
-            if akane_steeeeal == 1 and akane_mana >= 3 and luszcz_mana >= 2:
+            if akane_steeeeal == 1 and akane_mana >= 3 and luszcz_mana >= 4:
                 if akane_mana == 10:
                     $ akane_karty -= 1
                     label los_akane4_speedfight11:

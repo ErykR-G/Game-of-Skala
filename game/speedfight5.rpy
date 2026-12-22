@@ -4101,7 +4101,7 @@ label speedfight51:
 
                                         jump start_speedfight51
 
-            if tanya_steeeeal == 1 and tanya_mana >= 3 and luszcz_mana >= 2:
+            if tanya_steeeeal == 1 and tanya_mana >= 3 and luszcz_mana >= 4:
                 if tanya_mana == 10:
                     $ tanya_karty -= 1
                     label los_tanya4_speedfight51:

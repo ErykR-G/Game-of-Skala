@@ -4101,7 +4101,7 @@ label speedfight31:
 
                                         jump start_speedfight31
 
-            if rem_steeeeal == 1 and rem_mana >= 3 and luszcz_mana >= 2:
+            if rem_steeeeal == 1 and rem_mana >= 3 and luszcz_mana >= 4:
                 if rem_mana == 10:
                     $ rem_karty -= 1
                     label los_rem4_speedfight31:

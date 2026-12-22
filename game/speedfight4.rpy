@@ -4101,7 +4101,7 @@ label speedfight41:
 
                                         jump start_speedfight41
 
-            if faris_steeeeal == 1 and faris_mana >= 3 and luszcz_mana >= 2:
+            if faris_steeeeal == 1 and faris_mana >= 3 and luszcz_mana >= 4:
                 if faris_mana == 10:
                     $ faris_karty -= 1
                     label los_faris4_speedfight41:
