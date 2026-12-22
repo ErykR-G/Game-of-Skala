@@ -38,7 +38,7 @@ label kibole:
 
         $ mleczarz_social_link = 3
         $ money += 2
-        "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
+        "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
         luszcz "A dziękuję"
 

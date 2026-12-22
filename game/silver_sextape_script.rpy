@@ -470,7 +470,7 @@ label silver_sextape:
         tasma "Oto twoja zapłata. Jestem ci nieskończenie wdzięczna."
 
         $ money += 3
-        "{i}*do ekwipunku zostały dodane 3 portfele*{/i}"
+        "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
         tasma "Dziękuję ci za usługę zarówno jak i za przeżycie, Macieju."
 

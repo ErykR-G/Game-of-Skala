@@ -1,3 +1,5 @@
+default choice_position = 405
+
 init python:
     def get_time(timer):
         day = timer // 1440 + 1

@@ -129,7 +129,7 @@ label zyd:
                 braun "Na te gwałtowne zmiany w systemie płatniczym"
 
                 $ money += 1
-                "{i}*do ekwipunku został dodany 1 portfel*{/i}"
+                "{i}*1 Portfel został dodany do ekwipunku*{/i}"
 
                 luszcz "Dziękuję, nie tszeba było"
                 braun "Cóż, co pan chce kupić?"

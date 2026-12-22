@@ -5120,7 +5120,7 @@ label bal:
                                     tusk "Dobra to masz tu jeden portfel, a drugi dostaniesz po wykonaniu zadania"
 
                                     $ money += 1
-                                    "{i}*do ekwipunku został dodany 1 portfel*{/i}"
+                                    "{i}*1 Portfel został dodany do ekwipunku*{/i}"
 
                                     tusk "Czekam na Ciebie w sali jadalnej Vip"
                                     tusk "Lepiej żebyś przyszedł!"
@@ -5155,7 +5155,7 @@ label bal:
                                     tusk "Masz tu 2 portfele z góry"
 
                                     $ money += 2
-                                    "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
+                                    "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
                                     tusk "A pozostałe 2 dostaniesz po robocie"
                                     tusk "Czekam na Ciebie w sali jadalnej Vip"
@@ -5243,7 +5243,7 @@ label bal:
                                             luszcz "niech będzie"
 
                                             $ money += 2
-                                            "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
+                                            "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
                                             tusk "No to ja idę i pamietaj ty o niczym nie wiesz!"
 
@@ -5418,7 +5418,7 @@ label bal:
                                     tusk "Dobra to masz tu jeden portfel, a drugi dostaniesz po wykonaniu zadania"
 
                                     $ money += 1
-                                    "{i}*do ekwipunku został dodany 1 portfel*{/i}"
+                                    "{i}*1 Portfel został dodany do ekwipunku*{/i}"
 
                                     tusk "Czekam na Ciebie w sali jadalnej Vip"
                                     tusk "Lepiej żebyś przyszedł!"
@@ -5453,7 +5453,7 @@ label bal:
                                     tusk "Masz tu 2 portfele z góry"
 
                                     $ money += 2
-                                    "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
+                                    "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
                                     tusk "A pozostałe 2 dostaniesz po robocie"
                                     tusk "Czekam na Ciebie w sali jadalnej Vip"
@@ -5541,7 +5541,7 @@ label bal:
                                             luszcz "niech będzie"
 
                                             $ money += 2
-                                            "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
+                                            "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
                                             tusk "No to ja idę i pamietaj ty o niczym nie wiesz!"
 
@@ -5572,7 +5572,7 @@ label bal:
 
                     show zyd neutral right at slightright
                     show luszcz bal at slightleft
-                    zyd "Łuszczu jest sprawa!"
+                    zyd "Łuszczu jest problem!"
                     zyd "Potrzebuję twojej pomocy z pewną sprawą"
 
                     luszcz "Jaką sprawą?"
@@ -7048,7 +7048,7 @@ label bal:
 
         "{i}*Przyjemną minutkę później*{/i}"
 
-        $ fight_on = 1
+        $ ekin = 0
         $ luszcz_nic = 2
         if luszcz_klata == 2:
             $ luszcz_klata = 1
@@ -8488,7 +8488,7 @@ label bal:
                 cid "Teraz!"
 
                 scene bg black with fade
-                $ fight_on = 0
+                $ ekin = 1
                 scene bg bal15 with fade
 
                 show luszcz bal at left
@@ -8904,7 +8904,7 @@ label bal:
                             cid "Teraz!"
 
                             scene bg black with fade
-                            $ fight_on = 0
+                            $ ekin = 1
                             scene bg bal10 with fade
 
                             show luszcz bal at slightleft
@@ -8996,7 +8996,7 @@ label bal:
                                 cid "Teraz!"
 
                                 scene bg black with fade
-                                $ fight_on = 0
+                                $ ekin = 1
                                 scene bg bal10 with fade
 
                                 show luszcz bal at slightleft
@@ -9417,7 +9417,7 @@ label bal:
             cid "Teraz!"
 
             scene bg black with fade
-            $ fight_on = 0
+            $ ekin = 1
             scene bg bal16 with fade
 
             show luszcz bal at left
@@ -9722,7 +9722,7 @@ label bal:
             ola "Ahhh, tak już"
 
             scene bg black with fade
-            $ fight_on = 0
+            $ ekin = 1
             scene bg bal10 with fade
 
             show luszcz bal at slightleft
@@ -9794,7 +9794,7 @@ label bal:
             cid "Zarobiłem na zakłądach kupe siana i wiesz co? Dam ci nawet w nagrodę trochę!"
 
             $ money += 1
-            "{i}*do ekwipunku został dodany 1 portfel*{/i}"
+            "{i}*1 Portfel został dodany do ekwipunku*{/i}"
 
             cid "To dla ciebie!"
             cid "Baw się teraz do woli, tylko wszystkiego nie przepij!"
@@ -9959,7 +9959,7 @@ label bal:
             ola "Ahhh, tak już"
 
             scene bg black with fade
-            $ fight_on = 0
+            $ ekin = 1
             scene bg bal10 with fade
 
             show luszcz bal at slightleft
@@ -10051,5 +10051,84 @@ label bal:
             show luszcz bal at center
 
             luszcz "emmm co, by tu teraz..."
+
+    label btask6:
+        # Handel Bronią
+        $ btask6 = 1
+        stop music
+        scene bg black with fade
+        scene bg bal2 with fade
+        $ timer += 15
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.5, delay=0.3)
+        show luszcz bal at slightleft
+
+        luszcz "Dobra, tutaj mieliśmy się spotkać"
+        luszcz "Tylko gdzie jest żyd?"
+        luszcz "..."
+        luszcz "Mam pomysł..."
+        luszcz "Zobaczmy co mam w portfelu..."
+
+        play sound "audio/sfx/coins.mp3"
+
+        luszcz "Ohhhh nieeee, moje drobne wypadły z porfela..."
+
+        show zyd monety at center
+
+        zyd "Wooof, wooof!"
+        zyd "Mniam, mniam, niaam niam"
+        
+        show zyd neutral right at slightright
+
+        zyd "Ohhh, pychotka!"
+
+        luszcz "..."
+
+        zyd "O cześć Łuszczu, jednak przyszedłeś!"
+        zyd "Myślałem, że się obrazisz jak małe palestińskie dziecko po wymordowaniu mu rodziców"
+
+        luszcz "..."
+        luszcz "nie jestem dzieckiem!"
+
+        zyd "Tak, tak, wiem, wiem"
+        zyd "Nie mamy teraz czasu na kłótnię!"
+        zyd "Za minutę przed budynkiem pojawi się sprzedawca broni z którym dobijesz deala"
+
+        luszcz "za minute!?"
+
+        show zyd neutral right at center
+
+        zyd "Masz tutaj 20 tysięcy portfeli zaliczki w gotówce i weź tą słuchawkę"
+
+        $ money += 20000
+        "{i}*20.000 Portfeli zostało dodane do ekwipunku*{/i}"
+
+        luszcz "i, iilee..?"
+
+        show zyd neutral right at slightright
+
+        zyd "będę ci wydawał przez nią polecenia"
+        zyd "Liczę na ciebie Łuszczu!"
+
+        hide zyd 
+        show luszcz neutral at center
+
+        luszcz "..."
+        luszcz "I co teraz, co teraz, co teraz!?"
+        luszcz "Muszę się spotkać z handarzem bronią, muszę się spotkać z handarzem bronią, muszę się spotkać z handarzem bronią!"
+        luszcz "chyba że..."
+        luszcz "mam przy sobie 20.000 portfeli..."
+
+        menu:
+            "{b}Ucieknij z pieniędzmi{/b}":
+                luszcz "Pierdolę to wszystko!"
+                luszcz "Jebać Skałe, jebać żyda i jebać wszystkich!"
+                luszcz "jebać, jebać, jebać!"
+                luszcz "Wyjeżdżam z tego pieprzonego kraju i będe"
+
+            "{b}Spotkaj się z handlarzem bronią{/b}":
+                ""
+
+
 
 

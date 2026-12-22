@@ -871,7 +871,7 @@ label jezioro:
 
         $ fight181_przegranko = 0
         $ money += 2
-        "{i}*do ekwipunku zostały dodane 2 portfele*{/i}"
+        "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
 
         luszcz "Okay big guy"
 

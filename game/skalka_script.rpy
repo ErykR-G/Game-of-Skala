@@ -39,7 +39,32 @@ label skalka:
         if gotka_social_link > 10 or gotka_social_link < 10:
             jump gotka6
         else:
-            "SECRET ENDING"
+            $ ekin = 0
+            hide screen clock
+            stop music
+            scene bg black with fade
+            $ renpy.pause(0.5)
+            scene deadend1 with fade
+            play music "audio/music/deadend.mp3"
+            $ renpy.pause(2.0)
+            $ choice_position = 550
+            menu:
+                "{b}Wczytaj punkt kontrolny{/b}":
+                    scene bg black with fade
+                    $ choice_position = 405
+                    $ ekin = 1
+                    $ timer -= 30
+                    $ yskalka = 0
+                    $ samobojstwo = 0
+                    show screen clock
+                    stop music
+                    jump wolbromska
+
+                "{b}Wróć do menu{/b}":
+                    $ choice_position = 405
+                    $ ekin = 1
+                    show screen clock
+                    return
 
     label skalka2:
         scene bg start with fade
