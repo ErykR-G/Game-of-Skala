@@ -4661,16 +4661,16 @@ label bal:
                 luszcz "(Ehhh, wezmę udział w tym całym turnieju dla Cida)"
                 jump btask5
             
+            "{b}Spotkaj się z Żydem{/b}" if timer >= 9915 and timer <= 9930 and zyd_sojusznik == 1 and grzegorz > 0:
+                luszcz "(Dobra, pójdę pomóc Żydowi z tym interesem)"
+                jump btask6
+
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
                 ""
                 jump btask2
             
             "{b}Spotkaj się z Naofumim{/b}" if 9900 <= timer <= 9915 and tarczownik_sojusznik == 1 and gotka_social_link < 10:
                 ""
-            
-            "{b}Spotkaj się z Żydem{/b}" if timer >= 9915 and timer <= 9930 and zyd_sojusznik == 1 and grzegorz == 1:
-                ""
-                jump btask4
             
             "{b}Wróć do stolika{/b}":
                 scene bg black with fade
@@ -5273,7 +5273,7 @@ label bal:
 
                             luszcz "Aghhhh, wiedziałem, że powinienem bardziej uważać na niemieckim..."
 
-                if timer == 9930 and zyd_sojusznik == 1 and grzegorz == 1:
+                if timer == 9930 and zyd_sojusznik == 1 and grzegorz > 0:
                     zyd "Łuszczu! Łuszczu!"
 
                     show zyd neutral at slightleft
@@ -5572,7 +5572,7 @@ label bal:
 
                             luszcz "Aghhhh, wiedziałem, że powinienem bardziej uważać na niemieckim..."
 
-                if timer >= 9915 and timer <= 9930 and zyd_sojusznik == 1 and grzegorz == 1:
+                if timer >= 9915 and timer <= 9930 and zyd_sojusznik == 1 and grzegorz > 0:
                     zyd "Łuszczu! Łuszczu!"
 
                     show zyd neutral right at slightright
