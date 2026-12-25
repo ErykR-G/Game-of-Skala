@@ -8,6 +8,10 @@ default tarczownik_gadka = 0
 default gadka = 0
 default l1 = 0
 
+default negocjacje_cena = 140000
+default negocjacje_grzes = 3
+default negocjacje_limit = 0
+
 default tanya_znana = 0
 
 default bomba = 1
@@ -5369,6 +5373,7 @@ label bal:
 
                 luszcz "Dowidzenia, Panie Ambasadorze"
 
+                scene bg black with fade
                 scene bg bal7 with fade
                 play music "audio/music/bal.mp3"
                 $ renpy.music.set_volume(0.75, delay=0.3)
@@ -6190,6 +6195,7 @@ label bal:
                         luszcz "..."
                         luszcz "zostałem oscamowany..."
 
+        scene bg black with fade
         scene bg bal7 with fade
         play music "audio/music/bal.mp3"
         $ renpy.music.set_volume(0.75, delay=0.3)
@@ -9429,7 +9435,8 @@ label bal:
             
             luszcz "…"
             luszcz "pójdę lepiej już stąd…"
-
+            
+            scene bg black with fade
             scene bg bal7 with fade
             play music "audio/music/bal.mp3"
             $ renpy.music.set_volume(0.75, delay=0.3)
@@ -9805,6 +9812,7 @@ label bal:
             luszcz "Ciekawę czy on wie, ze mamy w Skalę taką inflację, że ja za to co najwyżej kebaba kupię..."
             luszcz "Ehhh, pójdę lepiej już stąd…"
 
+            scene bg black with fade
             scene bg bal7 with fade
             play music "audio/music/bal.mp3"
             $ renpy.music.set_volume(0.75, delay=0.3)
@@ -10037,6 +10045,7 @@ label bal:
             luszcz "…"
             luszcz "pójdę lepiej już stąd…"
 
+            scene bg black with fade
             scene bg bal7 with fade
             play music "audio/music/bal.mp3"
             $ renpy.music.set_volume(0.75, delay=0.3)
@@ -10045,6 +10054,7 @@ label bal:
             luszcz "emmm co, by tu teraz..."
         
         label jeden_odpadasz:
+            scene bg black with fade
             scene bg bal7 with fade
             play music "audio/music/bal.mp3"
             $ renpy.music.set_volume(0.75, delay=0.3)
@@ -10111,7 +10121,7 @@ label bal:
         zyd "Liczę na ciebie Łuszczu!"
 
         hide zyd 
-        show luszcz neutral at center
+        show luszcz bal at center
 
         luszcz "..."
         luszcz "I co teraz, co teraz, co teraz!?"
@@ -10119,20 +10129,1303 @@ label bal:
         luszcz "chyba że..."
         luszcz "mam przy sobie 20.000 portfeli..."
 
-        menu:
-            "{b}Ucieknij z pieniędzmi{/b}":
-                luszcz "Pierdolę to wszystko!"
-                luszcz "Jebać Skałe, jebać żyda i jebać wszystkich!"
-                luszcz "jebać, jebać, jebać!"
-                luszcz "Wyjeżdżam do Nowej Zelandii i elo"
+        label zelchoice:
+            menu:
+                "{b}Ucieknij z pieniędzmi{/b}":
+                    luszcz "Pierdolę to wszystko!"
+                    luszcz "Jebać Skałe, jebać żyda i jebać wszystkich!"
+                    luszcz "jebać, jebać, jebać!"
+                    luszcz "Wyjeżdżam do Nowej Zelandii i elo"
+                    $ ekin = 0
+                    hide screen clock
+                    stop music
+                    scene bg black with fade
+                    "{i}*9 miesięcy później*{/i}"
+                    scene bg nowa_zelandia with fade
+                    show luszcz siedzi at left
+                    play music "audio/music/wiatr.mp3"
 
-            "{b}Spotkaj się z handlarzem bronią{/b}":
-                luszcz "spokejnie łuszczu, spokojnie"
-                luszcz "dasz rade!"
-                luszcz "wyjdziesz teraz na zewnątrz i spotkasz się z handlarzem bronią, który napewno ciebie nie zabije jak cokolwiek mu si tobie nie spodoba"
-                luszcz "do boju!"
+                    luszcz "Ahhh… ówielbiam siedzieć z rana w mojej rezydencji i obserwować piękny widok za oknem, popijając herbatkę."
+                    luszcz "Ohhh… jak ja kocham Nową Zelandię."
+                    luszcz "Jest taka zielona…"
+                    luszcz "I jej ukształtowanie geograficzne jest takie urocze…"
+                    luszcz "Nigdy już jej nie zostawie dla mieszkania w Skale."
+                    luszcz "A zwierzątka…"
+                    luszcz "Zwierzątka są takie kochane…"
+                    luszcz "Karzde jest takie inne, jak gdyby w gdzieś w okolicy znajdował się portal wpószczający istoty z innyh uniwersów."
+                    luszcz "Wszystkie mają też dziwne łacińskie nazwy kturych nie potrafię się naóczyć"
+                    luszcz "Ale to jest jakby okej."
+                    luszcz "Dzięki temu czuję się jakbym karzdego dnia poznawał je na nowo."
+                    luszcz "Co pozwala mi terz uczyć się od nich kolejnych mondrości które sprawiają, że mogę nazywać się Mędrcem znad jeziora."
+                    luszcz "Jest jednak jedno zwierzę którego szczerze nienawidzę."
+                    luszcz "Meszki…"
+                    luszcz "Sama myśl o nich sprawia, że zaczynam się drapać. A niechciałbym się zranić."
+                    luszcz "Całe szczęście że kupiłem sprej przeciwowadowy."
+                    luszcz "…"   
+
+                    play sound "audio/sfx/doorbell.mp3"
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "O kurde, ktoś do mnie przyszedł."
+
+                    play sound "audio/sfx/doorbell.mp3"
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Każdy zawsze dzwoni trzy razy, żeby się upewnić, że usłyszałem."
+
+                    play sound "audio/sfx/doorbell.mp3"
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Fajnie by było jakby wymyślili takie dzwonki, który nie rozwalają moich ószu."
+
+                    play sound "audio/sfx/doorbell.mp3"
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Ojej… jak bije więcej razy to znaczy, że komuś bardzo zależy…"
+
+                    play sound "audio/sfx/doorbell.mp3" 
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Pięć uderzeń to kurier…"
+
+                    play sound "audio/sfx/doorbell.mp3" 
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Sześć to dostawca pizzy…"
+
+                    play sound "audio/sfx/doorbell.mp3" 
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Siedem ogłasza przyjazd policji…"
+
+                    play sound "audio/sfx/doorbell.mp3" 
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Osiem to sąsiad…"
+
+                    play sound "audio/sfx/doorbell.mp3" 
+                    "{i}Bim Bom{/i}"
+
+                    luszcz "Dziewięć to małpa…"
+
+                    "{i}...{/i}"
+
+                    luszcz "A dziesięć to…?"
+
+                    "{i}...{/i}"
+
+                    play sound "audio/sfx/doorbell.mp3" 
+
+                    $ renpy.pause(0.3)
+
+                    play music "audio/music/israel.mp3"
+
+                    show mosad3 at right
+                    show mosad4 at slightright
+                    show mosad5 at center
+
+                    mosad "Dziesięć to najazd Mosadu, durniu!"
+
+                    show luszcz neutral at left
+
+                    luszcz "Aaaaghhh, jak mnie tu znaleźliście?"
+
+                    mosad "Myślałeś, że po okradnięciu państwa Izrael i całego narodu żydowskiego nie będziemy ciebie szukać, aż do śmierci?"
+
+                    luszcz "Ale, ale, ale..."
+
+                    mosad "To twój koniec, Panie Łuszczu!"
+
+                    hide mosad5
+                    show mosad6 at center
+                    show luszcz strzal
+                    stop music
+                    play sound "audio/sfx/gun.mp3"
+                    with vpunch
+                    scene bg black
+                    $ renpy.pause(1.5)
+                    scene deadend2 with fade
+                    play music "audio/music/deadend.mp3"
+                    $ renpy.pause(2.0)
+                    $ choice_position = 550
+                    menu:
+                        "{b}Wczytaj punkt kontrolny{/b}":
+                            stop music
+                            scene bg black with fade
+                            $ choice_position = 405
+                            $ ekin = 1
+                            show screen clock
+                            scene bg bal2 with fade
+                            play music "audio/music/bal.mp3"
+                            $ renpy.music.set_volume(0.5, delay=0.3)
+                            show luszcz bal at center
+                            jump zelchoice
+
+                        "{b}Wróć do menu{/b}":
+                            $ choice_position = 405
+                            $ ekin = 1
+                            show screen clock
+                            return
 
 
+                "{b}Spotkaj się z handlarzem bronią{/b}":
+                    luszcz "spokojnie łuszczu, spokojnie"
+                    luszcz "dasz rade!"
+                    luszcz "wyjdziesz teraz na zewnątrz i spotkasz się z handlarzem bronią, który napewno ciebie nie zabije jak cokolwiek mu si tobie nie spodoba"
+                    luszcz "do boju!"
 
+                    scene bg bal1 with fade
+                    play music "audio/music/bal.mp3"
+                    $ renpy.music.set_volume(0.25, delay=0.3)
+                    show luszcz bal at slightleft
+
+                    luszcz "Gdzie on jest? Mówiłeś że tu będzie!"
+
+                    zyd "~poszukaj dokładnie, nie jest zbyt duży~"
+
+                    luszcz "~no, ale chyba bym fo zobaczył cnie?~"
+
+                    nikt "Przepraszam, ale szuka Pan kogoś?"
+
+                    luszcz "Tak, handlarza bronią, widział go pan?"
+
+                    show grzesiu neutral right at slightright
+
+                    grzes "Ohhh, to świetnie się składa, gdyż to ja nim jestem."
+
+                    if grzegorz == 2 and kazuma_social_link == 100:
+                        luszcz "Ty gnoju, ty zabiłeś Kazumę!"
+
+                        grzes "Sory Łuszczu, ale biznes to biznes"
+
+                        zyd "~Uspokój się Łuszczu, co się stało to się nie odstanie~"
+
+                        luszcz "~On zabił Kazumę!~"
+
+                        zyd "~Nie mam pojęcia kim jest Kazuma, ale wiem, że my MUSIMY dopiąć ten deal~"
+                        zyd "~Jesteś ze mną czy nie?~"
+
+                        luszcz "~ehhh jestem, jestem~"
+
+                        zyd "~No to teraz się skup i zapytaj go gdzie towar~"
+
+                        luszcz "Ehhh, nie myśl, że ci wybaczyłem, ale muszę pilnie dopiąć ten deal"
+                        luszcz "Gdzie jest towar?"
+
+                    else:
+                        if grzegorz == 2 and kazuma_social_link > 100:
+                            luszcz "Ty gnoju, ty postrzeliłeś Kazumę!"
+
+                            grzes "Sory Łuszczu, ale biznes to biznes"
+
+                            zyd "~Uspokój się Łuszczu, co się stało to się nie odstanie~"
+
+                            luszcz "~On postrzelił kazumę!~"
+
+                            zyd "~Łuszczu, my MUSIMY dopiąć ten deal~"
+                            zyd "~Jesteś ze mną czy nie?~"
+
+                            luszcz "~ehhh jestem, jestem~"
+
+                            zyd "~No to teraz się skup i zapytaj go gdzie towar~"
+
+                            luszcz "Ehhh, nie myśl, że ci wybaczyłem, ale muszę pilnie dopiąć ten deal"
+                            luszcz "Gdzie jest towar?"
+
+                        else:
+                            if grzegorz == 3:
+                                luszcz "Mogłem się spodziewać, ze to ty jesteś handlarzem bronią..."
+
+                                grzes "biznes to biznes"
+
+                                luszcz "Ehhhh, mam nadzieję tylko, że mnie nie oszukasz"
+                                luszcz "Gdzie jest towar?"
+                            
+                            else:
+                                luszcz "Grzegoż co ty tu robisz?!"
+
+                                grzes "Pracuję, nie widać?"
+
+                                luszcz "Dopiero co Cię wyłowiłem z jeziora, a ty już masz pracę!?"
+                                luszcz "Ohhhh, jestem z Ciebie taki dumny!"
+
+                                grzes "..."
+                                
+                                luszcz "To gdzie jest towar?"
+                    
+                    grzes "Ciiii!"
+                    grzes "Nie tutaj, nie tutaj!"
+                    grzes "Udajmy się w bardziej ustronne miejsce"
+
+                    $ timer += 15
+                    stop music
+                    scene bg black with fade
+                    scene bg bal18 with fade
+                    play music "audio/music/nocek.mp3"
+
+                    show luszcz bal at left
+                    show grzesiu krzeslo at right
+
+                    grzes "Tu będzie dobrze"
+
+                    luszcz "..."
+
+                    $ negocjacje_cena = 140000
+                    $ negocjacje_grzes = 3
+
+                    grzes "Zacząłem ostatnio węszyć i dokopałem się do pewnych interesujących informacji"
+                    grzes "Wielu ludzią zależy na tym, abyś nie otrzymał tego towaru"
+                    grzes "I są to ludzie u samych szczytów krakowskiej władzy, którzy są w stanie wyłożyć grubą forsę, by ta broń do ciebie nie dotarła"
+                    grzes "Lecz jestem dobroduszny i jestem ci wstanie sprzedać te 50 tysięcy karabinów, lecz nie za taką cenę"
+                    grzes "140 tysięcy portfeli, tyle chcę"
+
+                    zyd "~140 tysięcy!? To 2 razy więcej niż się umawialiśmy!~"
+                    zyd "~Łuszczu, musisz wynegocjować niższą cenę! Więcej niż 100 tysięcy nie ma szans, byśmy byli wstanie zapłacić!~"
+
+                    luszcz "Eeeee..."
+
+                    play music "audio/music/negocjacje.mp3"
+
+                    menu:
+                        "{b}Powiedz, że umawialiście się na inną kwotę.(-7.000💰) - 85%%{/b}":
+                            luszcz "Grzegorz! Nie na to się umawialiśmy!!!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 85:
+                                grzes "Ehhh, wiem, że to nie eleganckie tak zmieniać cenę na ostatniej prostej..."
+
+                                $ negocjacje_cena -= 7000
+
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, do tylu mogę spóścić"
+
+                            else:
+                                grzes "Biznes to biznes, co poradzę"
+
+                                luszcz "..."
+
+                                show grzesiu zly1
+                                $ negocjacje_grzes -= 1
+
+                                "{i}*Grześ lekko się poddenerwował*{/i}"
+
+                        "{b}Udawaj, że źle usłyszałeś cenę.(-15.000💰) - 50%%{/b}":
+                            luszcz "POWIEDZIAŁEŚ 125.000💰?"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 50:
+                                $ negocjacje_cena -= 15000
+
+                                grzes "Nie to powiedziałem, ale niech ci już będzie te [format(negocjacje_cena, ',').replace(',', '.')]💰"
+                            
+                            else:
+                                grzes "POWIEDZIAŁEM [format(negocjacje_cena, ',').replace(',', '.')]💰!"
+
+                                show grzesiu zly1
+                                $ negocjacje_grzes -= 1
+
+                                "{i}*Grześ lekko się poddenerwował*{/i}"
+
+                        "{b}Zapytaj, czy przypadkiem nie pomylił się o jedno zero.(-126.000💰) - 0.1%%{/b}":
+                            luszcz "Nie pomyliłeś się przypadkiem o jedno zero?"
+
+                            grzes "nie"
+
+                            luszcz "..."
+
+                            show grzesiu zly1
+                            $ negocjacje_grzes -= 1
+
+                            "{i}*Grześ lekko się poddenerwował*{/i}"
+
+                        "{b}Powołaj się na papieża.(-22.000💰) - 30%%{/b}" if ziemia > 0:
+                            luszcz "Grzegorz! Po tej ziemi stąpał kiedyś Jan Paweł II !!!"
+                            luszcz "Rozumiesz to!?"
+                            luszcz "I ty chcesz w tym miejscu zrobić mi takie świnstwo!?"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 30:
+                                $ negocjacje_cena -= 22000
+
+                                grzes "..."
+                                grzes "zszokowałeś mnie tym trochę"
+                                grzes "..."
+
+                                grzes "Dobra, na cześć papieża obniżę cenę do [format(negocjacje_cena, ',').replace(',', '.')]💰"
+                            
+                            else:
+                                grzes "A ile dywizji ma papież?"
+                                
+                                luszcz "..."
+
+                                show grzesiu zly1
+                                $ negocjacje_grzes -= 1
+                                
+                                "{i}*Grześ lekko się poddenerwował*{/i}"
+                    
+                    menu:
+                        "{b}Przypomnij mu o kto go wyłowił z jeziora.(-5.000💰) - 90%%{/b}":
+                            luszcz "Nie pamietasz już kto cię wyłowił z jeziora?"
+                            luszcz "Gdyby nie ja to mógłbyś tam nawet umrzeć!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 90:
+                                $ negocjacje_cena -= 5000
+
+                                grzes "..."
+                                grzes "Jest w tych słowach trochę prawdy"
+                                grzes "Za stare dobre czasy dam ci obniżkę do [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                grzes "Nie obchodzi mnie to"
+                                grzes "Biznes to biznes i ja ceny nie obniżę!"
+
+                                luszcz "..."
+
+                                if negocjacje_grzes == 3:
+                                    show grzesiu zly1
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ lekko się poddenerwował*{/i}"
+                                
+                                else:
+                                    show grzesiu zly2
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Udawaj, że wcale ci nie zależy.(-10.000💰) - 60%%{/b}":
+                            luszcz "Wiesz co? Tak w sumie jak teraz myślę to ja nie potrzebuję tej broni"
+                            luszcz "Mamy w skale fabryki to sami sobie wyprodukujemy"
+                            luszcz "A jak nie to kupimy z Jordanowa, z którym mamy świetne relacje!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 60:
+                                $ negocjacje_cena -= 10000
+
+                                grzes "dobra, dobra widzę, że masz alternatywy"
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, za tyle ci sprzedam!"
+
+                            else:
+                                grzes "Taaa? No to dajesz!"
+
+                                luszcz "..."
+
+                                if negocjacje_grzes == 3:
+                                    show grzesiu zly1
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ lekko się poddenerwował*{/i}"
+                                
+                                else:
+                                    show grzesiu zly2
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Spróbuj wzbudzić w nim litość.(-20.000💰) - 25%%{/b}":
+                            luszcz "Grzegorz proszę, ja potrzebuję tej broni!"
+                            luszcz "Plis, plis, plis obniż tą cenę trochę!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 25:
+                                $ negocjacje_cena -= 20000
+
+                                grzes "..."
+                                grzes "WIesz co? Mam dziś dobry dzień, więc obniżę ci do [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                grzes "komiczne"
+                                grzes "jeszcze, może ci za darmo oddasm, bo ładnie prosisz!?"
+                                grzes "Nie ma huja!"
+
+                                luszcz "..."
+
+                                if negocjacje_grzes == 3:
+                                    show grzesiu zly1
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ lekko się poddenerwował*{/i}"
+                                
+                                else:
+                                    show grzesiu zly2
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Powołaj się na bilbie.(-30.000💰) - 20%%{/b}" if biblia == 1:
+                            luszcz "„Miłość pieniędzy jest korzeniem wszelkiego zła”. (1 Tm 6,10)"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 20:
+                                $ negocjacje_cena -= 30000
+
+                                grzes "Hmmmm, może coś jest w tych słowach..."
+                                grzes "Nie jestem pewien więc narazie dam ci jedynie zniżkę do [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                grzes "Powiedział kiedyś jeden biedak do drugiego."
+
+                                luszcz "..."
+
+                                if negocjacje_grzes == 3:
+                                    show grzesiu zly1
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ lekko się poddenerwował*{/i}"
+                                
+                                else:
+                                    show grzesiu zly2
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ mocno się zdenerwował*{/i}"
+                        
+                        "{b}Zaakceptuj ofertę.([format(negocjacje_cena, ',').replace(',', '.')]💰){/b}":
+                            grzes "Nooo, to ustalona kwota to [format(negocjacje_cena, ',').replace(',', '.')]💰"
+                            jump ponegocjacjach
+
+                    if negocjacje_cena <= 100000 and negocjacje_limit == 0:
+                        $ negocjacje_limit = 1
+                        zyd "~Łuszczu, udało ci się!~"
+                        zyd "~Zszedłeś poniżej 100 tysięcy!~"
+                        zyd "~Wiesz co!? Jak uda ci się jeszcze trochę obniżyć cenę to za każde 5 tysięcy poniżej 100 tysięcy dam Ci portfel!~"
+                        zyd "~Dobry deal co nie!?~"
+
+                    menu:
+                        "{b}Zacznij opowiadać o złotych czasach handlu.(-7.000💰) - 80%%{/b}":
+                            luszcz "Pamiętasz, Grzegorz, jak kiedyś wyglądał handel?"
+                            luszcz "Człowiek człowiekowi ufał, a interesy robiło się na uścisk dłoni!"
+                            luszcz "Gdzie się podziały tamte czasy?"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 80:
+                                $ negocjacje_cena -= 7000
+
+                                grzes "Ehhh, może faktycznie kiedyś było inaczej..."
+                                grzes "Dobra, niech będzie [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Huj mnie obchodzą “tamte czasy”"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Tak, tak, a kiedyś to nawet dinozaury chodziły po ulicach."
+                                    grzes "Wracajmy do interesów."
+
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Wytknij mu błędy w wycenie.(-20.000💰) - 35%%{/b}":
+                            luszcz "Emmmm akszuli mój dziadek jest sprzedawcą broni"
+                            luszcz "I on mi mówił, że ta broń wcale nie kosztuje, aż tak dużo!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 35:
+                                $ negocjacje_cena -= 20000
+
+                                grzes "Ehhh, może faktycznie za bardzo ją podniosłem..."
+                                grzes "Dobra, niech będzie [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie dziadek jest ekspertem!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Jeden rabin powie tak, drugi rabin powie nie"
+                                    grzes "Wracajmy do interesów."
+
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Powołaj się na prawa konsumenta.(-30.000💰) - 18%%{/b}":
+                            luszcz "Chwileczkę! A co z prawami konsumenta!?"
+                            luszcz "Mam prawo do uczciwej ceny!"
+                            luszcz "Nie możesz sobie tak po prostu zmieniać warunków umowy!"
+
+                            grzes "I co niby z tym zrobisz?"
+
+                            luszcz "Pójdę do UOKiKU!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 18:
+                                $ negocjacje_cena -= 30000
+
+                                grzes "..."
+                                grzes "Wiem, że raczej tego nie zrobisz, ale zabezpieczyć zawsze się warto..."
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, co na to powiesz?"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie UOKiKU!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Yhy, yhy, że sprzedawca broni cię oszukał?"
+                                    grzes "Nie rozśmiejszaj mnie"
+
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Zaoferuj jabola za zniżkę.(-10.000💰) - 100%%{/b}" if jabole > 0:
+                            luszsz "Ohhh Grzesiu, Grzesiu, a może tak dorzucę ci jakiegoś jabolka i obniżymy lekko cenę?"
+
+                            grzes "Jak mógłbym odmówić za jabolka!"
+
+                            $ jabole -= 1
+
+                            if jabole == 0:
+                                $ ile_item += 1
+
+                            grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, na zdrowię!"
+
+                        "{b}Zaakceptuj ofertę.([format(negocjacje_cena, ',').replace(',', '.')]💰){/b}":
+                            grzes "Nooo, to ustalona kwota to [format(negocjacje_cena, ',').replace(',', '.')]💰"
+                            jump ponegocjacjach
+
+                    if negocjacje_cena <= 100000 and negocjacje_limit == 0:
+                        $ negocjacje_limit = 1
+                        zyd "~Łuszczu, udało ci się!~"
+                        zyd "~Zszedłeś poniżej 100 tysięcy!~"
+                        zyd "~Wiesz co!? Jak uda ci się jeszcze trochę obniżyć cenę to za każde 5 tysięcy poniżej 100 tysięcy dam Ci portfel!~"
+                        zyd "~Dobry deal co nie!?~"
+                
+                    menu:        
+                        "{b}Powiedz, że to inwestycja w przyszłość.(-7.000💰) - 90%%{/b}":
+                            luszcz "Grzegorz, pomyśl o tym dealu jak o inwestycji w przyszłość, w markę!"
+                            luszcz "Zamierzam dokonać wielkich rzeczy za pomocą tej broni!"
+                            luszcz "Więc pomyśl sobie jaką renomę zyska twój towar jak to się wydarzy!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 90:
+                                $ negocjacje_cena -= 7000
+
+                                grzes "..."
+                                grzes "W sumie jak o tym myślę to masz dużo racji..."
+                                grzes "Dobra, wiesz co?"
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, za przyszłość!"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie renomę!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Jak ci się uda"
+                                    grzes "a w to powątpiewam"
+
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+                        
+                        "{b}Powołaj się na trudną sytuację gospodarczą.(-14.000💰) - 75%%{/b}":
+                            luszcz "Grzegorz, czy ty w ogóle obserwujesz sytuację gospodarczą?"
+                            luszcz "Inflacja, kryzys, rosnące ceny..."
+                            luszcz "Ty wiesz ile ostatnio zapłaciłem za 2 Jabole!?"
+                            luszcz "Cały 1 Portfel!!! Ty to rozumiesz!?"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 50:
+                                $ negocjacje_cena -= 14000
+
+                                grzes "no wiem, że są trudne czasy"
+                                grzes "..."
+                                grzes "Dobra, niech będzie, zlituję się lekko nad tobą"
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie inflacja!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Taaa? No i fajnie"
+
+                                    luszcz "..."
+
+                                    grzes "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+                        
+                        "{b}Zapytaj o zniżkę studencką.(-22.000💰) - 50%%{/b}":
+                            luszcz "A czy przysługuje mi jakaś zniżka studencka?"
+                            luszcz "No wiesz, trudne życie studenta i tego typu shit"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 50:
+                                $ negocjacje_cena -= 22000
+
+                                grzes "ehhh, też niby byłem kiedyś studentem"
+                                grzes "..."
+                                grzes "Dobra, niech będzie, dostaniesz tą zniżkę"
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, dla studenciaka"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie zniżka!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Po co biednemu studentowi 50 tysięcy sztuk karabinów w takim razie?"
+
+                                    luszcz "Eeee, y eeee"
+
+                                    grzes "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+                        
+                        "{b}Powołaj się na ailbib.(-???💰) - ??%%{/b}" if ailbib == 1:
+                            luszcz "„Chuj wam wszystkim w dupe”"
+                            luszcz "Upsss, em przepraszam, nie chciałem tego powiedzieć"
+
+                            if negocjacje_grzes == 1:
+                                $ negocjacje_grzes -= 1
+                                show grzesiu zly3
+
+                                grzes "To jest chańba!"
+
+                                jump wkurwionygrzes
+
+                            else:
+                                grzes "..."
+
+                                luszcz "..."
+
+                                grzes "..!"
+                                
+                                if negocjacje_grzes == 3:
+                                    show grzesiu zly1
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ lekko się poddenerwował*{/i}"
+                                
+                                else:
+                                    show grzesiu zly2
+                                    $ negocjacje_grzes -= 1
+
+                                    "{i}*Grześ mocno się zdenerwował*{/i}"
+                        
+                        "{b}Zaakceptuj ofertę.([format(negocjacje_cena, ',').replace(',', '.')]💰){/b}":
+                            grzes "Nooo, to ustalona kwota to [format(negocjacje_cena, ',').replace(',', '.')]💰"
+                            jump ponegocjacjach
+
+                    if negocjacje_cena <= 100000 and negocjacje_limit == 0:
+                        $ negocjacje_limit = 1
+                        zyd "~Łuszczu, udało ci się!~"
+                        zyd "~Zszedłeś poniżej 100 tysięcy!~"
+                        zyd "~Wiesz co!? Jak uda ci się jeszcze trochę obniżyć cenę to za każde 5 tysięcy poniżej 100 tysięcy dam Ci portfel!~"
+                        zyd "~Dobry deal co nie!?~"
+                    
+                    if negocjacje_cena <= 60000:
+                        grzes "Dobra, koniec tego targowania. Albo bierzesz, albo szukaj sobie kogoś innego!"
+                        grzes "Ustalona kwota to [format(negocjacje_cena, ',').replace(',', '.')]💰!"
+                        jump ponegocjacjach
+
+                    menu:        
+                        "{b}Odwróć jego uwagę rozmową.(-10.000💰) - 75%%{/b}":
+                            luszcz "A tak w ogóle, Grzegorz, co tam u ciebie?"
+                            luszcz "Dawno się nie widzieliśmy. Jak rodzina? Jak interesy?"
+                            luszcz "Widziałem ostatnio, że w Krakowie otworzyli nową restaurację..."
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 75:
+                                $ negocjacje_cena -= 10000
+
+                                grzes "..."
+                                grzes "Dobra, dobra, miło się gada, ale wracając do tematu..."
+                                grzes "Niech będzie [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie resteurację!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Możesz przestać gadać?"
+                                    grzes "Przyszliśmy tu robić interesy, a nie słuchać twojej paplaniny!"
+
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Powiedz, że jesteś stundentem ekonomii.(-18.000💰) - 50%%{/b}":
+                            luszcz "Grzegorz, jako student ekonomii z 20 letnim doświadczeniem, muszę ci coś powiedzieć."
+                            luszcz "Twoja obecna wycena jest kompletnie oderwana od zasad wolnego rynku!"
+                            luszcz "Przy takiej marży popyt na twój towar drastycznie spadnie!"
+                            luszcz "A chyba nie chcesz stracić potencjalnego klienta?"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 50:
+                                $ negocjacje_cena -= 18000
+
+                                grzes "No proszę, mamy tu prawdziwego ekonomistę."
+                                grzes "Dobra, niech ci będzie. [format(negocjacje_cena, ',').replace(',', '.')]💰"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie student ekonomii!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Hmm, widzisz, sprawa jest nieco bardziej skomplikowana."
+                                    grzes "Musisz wziąć pod uwagę elastyczność popytu, koszty alternatywne i obecną sytuację makroekonomiczną."
+                                    grzes "Do tego dochodzi jeszcze kwestia optymalizacji marży i równowagi rynkowej."
+
+                                    luszcz "..."
+                                    luszcz "(O czym on w ogóle mówi?)"
+
+                                    grzes "Dlatego obawiam się, że obniżenie ceny produktu jest dla mnie całkowicie nieopłacalne."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+                        
+                        "{b}Zachowaj minutę ciszy na cześć tej absurdalnej ceny.(-40.000💰) - 10%%{/b}":
+                            luszcz "..."
+                            luszcz "..."
+                            luszcz "..."
+                            luszcz "..."
+                            luszcz "..."
+
+                            grzes "..?"
+                            grzes "co ty robisz?"
+
+                            luszcz "..."
+                            luszcz "..."
+                            luszcz "..."
+                            luszcz "..."
+                            luszcz "..."
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 10:
+                                $ negocjacje_cena -= 40000
+
+                                grzes "Dobra, dobra już!"
+                                grzes "[format(negocjacje_cena, ',').replace(',', '.')]💰, za tyle ci sprzedam dobrze!?"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "A huj ci w dupę!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "debil"
+
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+
+                        "{b}Zaoferuj kiść bananów na zgodę.(-20.000💰) - 60%%{/b}" if banany > 0:
+                            luszcz "Grzegorz, może zamiast się kłócić, po prostu zjemy razem bananka?"
+                            luszcz "Mam tutaj naprawdę dorodną okazję!"
+
+                            $ kostka = renpy.random.randint(1, 100)
+
+                            if kostka <= 60:
+                                $ negocjacje_cena -= 20000
+
+                                grzes "..."
+                                grzes "Wiesz co? Zawsze chciałem z kimś zjeść banana na spółkę."
+
+                                $ banany -= 1
+
+                                if banany == 0:
+                                    $ ile_item += 1
+
+                                grzes "Masz tę broń za [format(negocjacje_cena, ',').replace(',', '.')]💰 i opierdolmy razem tą bestię!"
+
+                                $ banany -= 1
+
+                                if banany == 0:
+                                    $ ile_item += 1
+
+                                luszcz "Itadakimasu!"
+
+                            else:
+                                if negocjacje_grzes == 1:
+                                    $ negocjacje_grzes -= 1
+                                    show grzesiu zly3
+
+                                    grzes "Gówno, a nie bananek!"
+
+                                    jump wkurwionygrzes
+
+                                else:
+                                    grzes "Ty naprawdę chcesz mnie przekupić bananem?"
+                                    grzes "Palnij ty się w łeb człowieku!"
+
+                                    luszcz "..."
+                                    
+                                    if negocjacje_grzes == 3:
+                                        show grzesiu zly1
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ lekko się poddenerwował*{/i}"
+                                    
+                                    else:
+                                        show grzesiu zly2
+                                        $ negocjacje_grzes -= 1
+
+                                        "{i}*Grześ mocno się zdenerwował*{/i}"
+                    
+                        "{b}Zaakceptuj ofertę.([format(negocjacje_cena, ',').replace(',', '.')]💰){/b}":
+                            grzes "Nooo, to ustalona kwota to [format(negocjacje_cena, ',').replace(',', '.')]💰"
+                            jump ponegocjacjach 
+                    
+                    grzes "Dobra, koniec tego targowania. Albo bierzesz, albo szukaj sobie kogoś innego!"
+                    grzes "Ustalona kwota to [format(negocjacje_cena, ',').replace(',', '.')]💰!"
+
+                    label ponegocjacjach:
+                        $ timer += 15
+                        grzes "Bierzesz czy nie?"
+                        luszcz "Biorę, biorę, czemó miał bym nie brać!?"
+
+                        if negocjacje_cena > 100000:
+                            zyd "~Sssss, Łuszczu coś ty zrobił!?~"
+                            zyd "~Tylę pieniędzy, tylę pieniędzy!~"
+
+                            luszcz "~...~"
+
+                        grzes "No to teraz tylko ustalić szczegóły!"
+                        grzes "Dwadzieścia tysięcy zaliczki, płatne od ręki."
+                        grzes "Resztę uregulujesz później, przelewem."
+
+                        luszcz "Dwadzieścia tysięcy? W gotówce?"
+
+                        grzes "A jak sobie wyobrażasz zaliczkę?"
+
+                        luszcz "No dobra, dobra. Mam przy sobie."
+
+                        zyd "~Spokój Łuszczu, wszystko zgodnie z planem!~"
+
+                        show luszcz bal zorder 5 at slightright
+
+                        luszcz "Proszę, dwadzieścia tysięcy. Policz sobie."
+
+                        $ money -= 20000
+
+                        show luszcz bal at left
+
+                        grzes "..."
+                        grzes "Zgadza się. No, to jesteśmy umówieni."
+
+                        grzes "A teraz podam ci numer konta, na który przelejesz pozostałą kwotę."
+                        grzes "Zapamiętaj!"
+
+                        grzes "5"
+                        grzes "3"
+
+                        grzes "1"
+                        grzes "0"
+                        grzes "9"
+                        grzes "0"
+
+                        grzes "2"
+                        grzes "4"
+                        grzes "0"
+                        grzes "2"
+
+                        grzes "0"
+                        grzes "0"
+                        grzes "0"
+                        grzes "0"
+
+                        grzes "0"
+                        grzes "0"
+                        grzes "0"
+                        grzes "1"
+
+                        grzes "2"
+                        grzes "3"
+                        grzes "4"
+                        grzes "5"
+
+                        grzes "6"
+                        grzes "7"
+                        grzes "8"
+                        grzes "9"
+
+                        zyd "~Dobra zapisałem!~"
+
+                        grzes "Dobrze. Jak tylko przelew dojdzie, dostaniesz namiary na lokalizację, gdzie znajduje się towar."
+                        grzes "Interesy z tobą to czysta przyjemność!"
+
+                        show grzesiu krzeslo2
+                        play music "audio/music/nocek.mp3"
+
+                        luszcz "..."
+
+                        if negocjacje_cena > 100000:
+                            show zyd neutral right at slightright
+
+                            zyd "Zjebałeś trochę Łuszczu, wiesz o tym!?"
+
+                            luszcz "Eeeee yyy eee"
+
+                            zyd "Ehhh, dlatego nie powinno się pracować z żółtodziobami!"
+
+                            luszcz "..."
+
+                            zyd "No nic, dzięki za pomoc czy coś..."
+
+                            hide zyd 
+
+                            luszcz "..."
+                            luszcz "To nie moja wina!"
+                            luszcz "..."
+                            luszcz "anyway, lepiej już stąd pójdę"
+
+                            jump koniec_btask6
+                        
+                        else:
+                            show zyd neutral right at slightright
+
+                            zyd "Brawo Łuszczu! Byłeś świetny!"
+
+                            if 95000 >= negocjacje_cena > 90000:
+                                zyd "Masz tu Portfel premii w nagrodę!"
+
+                                $ money += 1
+                                "{i}*1 Portfel został dodany do ekwipunku*{/i}"
+                            else:
+                                if 90000 >= negocjacje_cena > 85000:
+                                    zyd "Masz tu 2 Portfele premii w nagrodę!"
+
+                                    $ money += 2
+                                    "{i}*2 Portfele zostały dodane do ekwipunku*{/i}"
+                                else:
+                                    if 85000 >= negocjacje_cena > 80000:
+                                        zyd "Masz tu 3 Portfele premii w nagrodę!"
+
+                                        $ money += 3
+                                        "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
+                                    else:
+                                        if 80000 >= negocjacje_cena > 75000:
+                                            zyd "Masz tu 4 Portfele premii w nagrodę!"
+
+                                            $ money += 4
+                                            "{i}*4 Portfele zostały dodane do ekwipunku*{/i}"
+                                        else:
+                                            if 75000 >= negocjacje_cena > 70000:
+                                                zyd "Masz tu 5 Portfeli premii w nagrodę!"
+
+                                                $ money += 5
+                                                "{i}*5 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                            else:
+                                                if 70000 >= negocjacje_cena > 65000:
+                                                    zyd "Masz tu 6 Portfeli premii w nagrodę!"
+
+                                                    $ money += 6
+                                                    "{i}*6 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                else:
+                                                    if 65000 >= negocjacje_cena > 60000:
+                                                        zyd "Masz tu 7 Portfeli premii w nagrodę!"
+
+                                                        $ money += 7
+                                                        "{i}*7 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                    else:
+                                                        if 60000 >= negocjacje_cena > 55000:
+                                                            zyd "Masz tu 8 Portfeli premii w nagrodę!"
+
+                                                            $ money += 8
+                                                            "{i}*8 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                        else:
+                                                            if 55000 >= negocjacje_cena > 50000:
+                                                                zyd "Masz tu 9 Portfeli premii w nagrodę!"
+
+                                                                $ money += 9
+                                                                "{i}*9 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                            else:
+                                                                if 50000 >= negocjacje_cena > 45000:
+                                                                    zyd "Masz tu 10 Portfeli premii w nagrodę!"
+
+                                                                    $ money += 10
+                                                                    "{i}*10 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                                else:
+                                                                    if 45000 >= negocjacje_cena > 40000:
+                                                                        zyd "Masz tu 11 Portfeli premii w nagrodę!"
+
+                                                                        $ money += 11
+                                                                        "{i}*11 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                                    else:
+                                                                        if 40000 >= negocjacje_cena > 35000:
+                                                                            zyd "Masz tu 12 Portfeli premii w nagrodę!"
+
+                                                                            $ money += 12
+                                                                            "{i}*12 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                                        else:
+                                                                            if 35000 >= negocjacje_cena > 30000:
+                                                                                zyd "Masz tu 13 Portfeli premii w nagrodę!"
+
+                                                                                $ money += 13
+                                                                                "{i}*13 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                                            else:
+                                                                                if 30000 >= negocjacje_cena > 25000:
+                                                                                    zyd "Masz tu 14 Portfeli premii w nagrodę!"
+
+                                                                                    $ money += 14
+                                                                                    "{i}*14 Portfeli zostało dodanych do ekwipunku*{/i}"
+                                                                                else:
+                                                                                    if 25000 >= negocjacje_cena > 20000:
+                                                                                        zyd "Masz tu 15 Portfeli premii w nagrodę!"
+
+                                                                                        $ money += 15
+                                                                                        "{i}*15 Portfeli zostało dodanych do ekwipunku*{/i}"
+
+                            zyd "Ohhh, jestem z ciebie taki dumny!"
+                            zyd "Mały agent Mosadu nam rośnie..."
+                            zyd "No nic, ja muszę iść przekazać do centrali co się wydarzyło"
+                            zyd "A ty jesteś już wolny, więc baw się!"
+
+                            hide zyd 
+
+                            luszcz "..."
+                            luszcz "Żyd jest ze mnie dumny..."
+                            luszcz "anyway, lepiej już stąd pójdę"
+
+                            jump koniec_btask6
+
+                    label wkurwionygrzes:
+                        $ timer += 15
+                        stop music
+                        grzes "Kończymy te negocjcje w tej chwili!"
+                        grzes "Przy interesach potrzebny jest szacunek, a ty go mi nie okazujesz!"
+                        grzes "Żegnam Pana, powodzenia w szukani taniej broni gdzie indziej!!!"
+
+                        show grzesiu krzeslo2
+                        play music "audio/music/nocek.mp3"
+
+                        luszcz "..."
+
+                        show zyd neutral right at slightright
+
+                        zyd "Coś ty odjebał Łuszczu!?"
+
+                        luszcz "Eeeee yyy eee"
+
+                        zyd "To była misja wagi państwowej! I ty ją zjebałeś!"
+
+                        luszcz "..."
+
+                        zyd "Oddawaj zaliczkę w tej chwili!"
+
+                        show zyd neutral right at slightleft
+
+                        $ money -= 20000
+
+                        "{i}*Żyd zabiera Łuszczowi 20.000💰 zaliczki*{/i}"
+
+                        show zyd neutral right at slightright
+
+                        zyd "Zawiodłem się na tobie Łuszczu!"
+
+                        hide zyd 
+
+                        luszcz "..."
+                        luszcz "upsi dupsi"
+                        luszcz "anyway, lepiej już stąd pójdę"
+
+                        jump koniec_btask6
+
+                    label koniec_btask6:
+                        scene bg black with fade
+                        scene bg bal7 with fade
+                        play music "audio/music/bal.mp3"
+                        $ renpy.music.set_volume(0.75, delay=0.3)
+                        show luszcz bal at center
+
+                        luszcz "emmm co, by tu teraz..."
 
 

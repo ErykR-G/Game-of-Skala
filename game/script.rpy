@@ -190,6 +190,7 @@ label postacie:
     define nemeczek = Character("Nemeczek", color="#49290b")
 
     define grzes = Character("Grześ", color="#49290b")
+    image grzesiu neutral right = Transform("grzesiu neutral", xzoom=-1) 
 
     define gotka = Character("Takemi", color="#090457")
     image gotka neutral right = Transform("gotka neutral", xzoom=-1) 

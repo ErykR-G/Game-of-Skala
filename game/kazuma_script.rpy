@@ -1209,7 +1209,7 @@ label kazuma3:
 
             menu:
                 "{b}Zabij karalucha{/b}":
-                    $ grzegorz = 0
+                    $ grzegorz = 2
                     $ kazuma_social_link = 10
                     luszcz "Uwaga!"
 
@@ -1304,6 +1304,7 @@ label kazuma3:
                     jump gotka7
                 
                 "{b}Okradziono nas!{/b}":
+                    $ grzegorz = 3
                     $ social_links["gotka"]["max_rank"] -= 1
                     if social_links["gotka"]["rank"] == social_links["gotka"]["max_rank"]:
                         $ social_links["gotka"]["show_meeting"] = False
