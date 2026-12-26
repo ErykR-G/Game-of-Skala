@@ -2536,6 +2536,8 @@ label lilith:
                             n "{i}Od teraz służyło Ci jako seks zabawka po wsze czasy{/i}"
 
                             $ lilith_social_link = 10
+                            if pills == 0:
+                                $ ile_item += 1
                             $ pills = 20
                             "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                             jump spanko_bed
@@ -2554,6 +2556,8 @@ label lilith:
                             "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                             $ lilith_social_link = 10
+                            if pills == 0:
+                                $ ile_item += 1
                             $ pills = 20
                             "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                             jump spanko_bed
@@ -2604,6 +2608,8 @@ label lilith:
                             window show
 
                             $ lilith_social_link = 10
+                            if pills == 0:
+                                $ ile_item += 1
                             $ pills = 20
                             "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                             jump spanko_bed
@@ -2630,6 +2636,8 @@ label lilith:
                             "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                             $ lilith_social_link = 10
+                            if pills == 0:
+                                $ ile_item += 1
                             $ pills = 20
                             "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                             jump spanko_bed
@@ -3059,6 +3067,8 @@ label lilith:
                                                 window show
 
                                                 $ lilith_social_link = 10
+                                                if pills == 0:
+                                                    $ ile_item += 1
                                                 $ pills = 20
                                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                                 jump spanko_bed
@@ -3085,6 +3095,8 @@ label lilith:
                                                 "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                                 $ lilith_social_link = 10
+                                                if pills == 0:
+                                                    $ ile_item += 1
                                                 $ pills = 20
                                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                                 jump spanko_bed
@@ -3310,6 +3322,8 @@ label lilith:
                                                 window show
 
                                                 $ lilith_social_link = 10
+                                                if pills == 0:
+                                                    $ ile_item += 1
                                                 $ pills = 20
                                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                                 jump spanko_bed
@@ -3336,6 +3350,8 @@ label lilith:
                                                 "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                                 $ lilith_social_link = 10
+                                                if pills == 0:
+                                                    $ ile_item += 1
                                                 $ pills = 20
                                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                                 jump spanko_bed
@@ -3488,6 +3504,8 @@ label lilith:
                                         window show
 
                                         $ lilith_social_link = 10
+                                        if pills == 0:
+                                            $ ile_item += 1
                                         $ pills = 20
                                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                         jump spanko_bed
@@ -3513,6 +3531,8 @@ label lilith:
 
                                         $ money += 3
                                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
+                                        if pills == 0:
+                                            $ ile_item += 1
                                         $ pills = 20
                                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
 
@@ -3930,6 +3950,8 @@ label lilith:
                         window show
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -3956,6 +3978,8 @@ label lilith:
                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -4125,6 +4149,8 @@ label lilith:
                                         window show
 
                                         $ lilith_social_link = 10
+                                        if pills == 0:
+                                            $ ile_item += 1
                                         $ pills = 20
                                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                         jump spanko_bed
@@ -4151,6 +4177,8 @@ label lilith:
                                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                         $ lilith_social_link = 10
+                                        if pills == 0:
+                                            $ ile_item += 1
                                         $ pills = 20
                                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                         jump spanko_bed
@@ -4411,6 +4439,8 @@ label lilith:
                                         window show
 
                                         $ lilith_social_link = 10
+                                        if pills == 0:
+                                            $ ile_item += 1
                                         $ pills = 20
                                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                         jump spanko_bed
@@ -4437,6 +4467,8 @@ label lilith:
                                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                         $ lilith_social_link = 10
+                                        if pills == 0:
+                                            $ ile_item += 1
                                         $ pills = 20
                                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                         jump spanko_bed
@@ -4600,6 +4632,8 @@ label lilith:
                                 window show
 
                                 $ lilith_social_link = 10
+                                if pills == 0:
+                                    $ ile_item += 1
                                 $ pills = 20
                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                 jump spanko_bed
@@ -4627,6 +4661,8 @@ label lilith:
                                 "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                 $ lilith_social_link = 10
+                                if pills == 0:
+                                    $ ile_item += 1
                                 $ pills = 20
                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                 jump spanko_bed
@@ -5047,6 +5083,8 @@ label lilith:
                         window show
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -5073,6 +5111,8 @@ label lilith:
                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -5267,6 +5307,8 @@ label lilith:
                                 window show
 
                                 $ lilith_social_link = 10
+                                if pills == 0:
+                                    $ ile_item += 1
                                 $ pills = 20
                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                 jump spanko_bed
@@ -5293,6 +5335,8 @@ label lilith:
                                 "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                 $ lilith_social_link = 10
+                                if pills == 0:
+                                    $ ile_item += 1
                                 $ pills = 20
                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                 jump spanko_bed
@@ -5475,6 +5519,8 @@ label lilith:
                                 window show
 
                                 $ lilith_social_link = 10
+                                if pills == 0:
+                                    $ ile_item += 1
                                 $ pills = 20
                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                 jump spanko_bed
@@ -5501,6 +5547,8 @@ label lilith:
                                 "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                                 $ lilith_social_link = 10
+                                if pills == 0:
+                                    $ ile_item += 1
                                 $ pills = 20
                                 "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                                 jump spanko_bed
@@ -5653,6 +5701,8 @@ label lilith:
                         window show
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -5680,6 +5730,8 @@ label lilith:
                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -6081,6 +6133,8 @@ label lilith:
                         window show
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed
@@ -6107,6 +6161,8 @@ label lilith:
                         "{i}*3 Portfele zostały dodane do ekwipunku*{/i}"
 
                         $ lilith_social_link = 10
+                        if pills == 0:
+                            $ ile_item += 1
                         $ pills = 20
                         "{i}*Słoik z Pigułkami został dodany do ekwipunku*{/i}"
                         jump spanko_bed

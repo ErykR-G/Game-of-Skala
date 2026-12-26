@@ -259,7 +259,7 @@ label mleczarz:
             luszcz "(Poczułem ogrom wdzięczności jakim obdarzył mnie mleczarz...)"
 
             play music "audio/music/mope.mp3"
-            scene bg interrogation_room with wipeup
+            scene bg interrogation_room with pushup
             show luszcz prison at slightright
             show bartuch neutral at slightleft
             bartuch "Mniam, mniam, mniam"

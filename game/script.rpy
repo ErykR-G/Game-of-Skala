@@ -1798,14 +1798,14 @@ label start:
             luszcz "(Poczułem poteżną falę pewności siebie płynącej od Cida...)"
 
             play music "audio/music/mope.mp3"
-            scene bg interrogation_room with wipeup
+            scene bg interrogation_room with pushup
             show luszcz prison at slightright
             show bartuch neutral at slightleft
             bartuch "Byłem zdumiony waszą sprawnością w walce."
             bartuch "Lecz ty nie wyglądasz na specjalnie silnego..."
             bartuch "Powiedz! Kto ci pomaga!?"
 
-            scene bg rynek with Fade(1.0, 0.5, 1.0, color="#fff")
+            scene bg rynek with Fade(1.0, 0.5, 1.0, color="#fff")with flash
             show luszcz neutral at slightleft
             show eminem neutral at slightright
 

@@ -247,7 +247,6 @@ label speedfight61:
                         
                         $ luszcz_tarcza = 3
                         $ luszcz_mana -= 4
-                        play sound "audio/sfx/shield.mp3"
                         show l_skala
                         hide screen luszcz_karty_screen
                         "{i}Łuszcz użył umięjetności ”Twardy jak Skała”{/i}"
@@ -314,7 +313,6 @@ label speedfight61:
                         else:
                             $ luszcz_hp_now += 4
                         $ luszcz_mana -= 8
-                        play sound "audio/sfx/heal.mp3"
                         show l_rece
                         hide screen luszcz_karty_screen
                         "{i}Łuszcz użył umięjetności ”Ręce, które leczą”{/i}"
@@ -383,7 +381,6 @@ label speedfight61:
                         
                         $ ola_mana = ola_mana // 2
                         $ luszcz_mana -= 3
-                        play sound "audio/sfx/steal.mp3"
                         show l_steeeeal
                         hide screen luszcz_karty_screen
                         "{i}Łuszcz użył umięjetności ”Steeeeal”{/i}"
@@ -447,7 +444,6 @@ label speedfight61:
 
                         $ luszcz_zrodelko += 1
                         $ luszcz_mana -= 10
-                        play sound "audio/sfx/drill.mp3"
                         show l_drill
                         hide screen luszcz_karty_screen
                         "{i}Łuszcz użył umięjetności ”Drill, baby, drill”{/i}"
@@ -510,7 +506,6 @@ label speedfight61:
                                                                 jump los_luszcz5_speedfight61
 
                         if ola_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             hide screen luszcz_karty_screen
                             show l_stopy
                             $ luszcz_mana -= 1
@@ -521,7 +516,6 @@ label speedfight61:
                         if ola_kolano == 1 and ola_mana >= 3:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/stopy.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_stopy
                                 $ luszcz_mana -= 1
@@ -577,7 +571,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola10_speedfight61
 
-                                play sound "audio/sfx/kolano.mp3"
                                 show p_kolano
                                 $ ola_mana -= 3
                                 "{i}*Ola kontruje go atakiem wymierzonym w kolano*{/i}"
@@ -588,7 +581,6 @@ label speedfight61:
                         if ola_stopy == 1 and ola_mana >= 1:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/stopy.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_stopy
                                 $ luszcz_mana -= 1
@@ -642,7 +634,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola11_speedfight61
 
-                                play sound "audio/sfx/stopy.mp3"
                                 show p_stopy
                                 $ ola_mana -= 1
                                 "{i}*Ola kontruje go atakiem wymierzonym w stopy*{/i}"
@@ -653,7 +644,6 @@ label speedfight61:
                         if ola_brzuch == 1 and ola_mana >= 5:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/stopy.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_stopy
                                 $ luszcz_mana -= 1
@@ -708,7 +698,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola12_speedfight61
 
-                                play sound "audio/sfx/brzuch.mp3"
                                 show p_brzuch
                                 $ ola_mana -= 5
                                 "{i}*Ola kontruje go atakiem wymierzonym w brzuch*{/i}"
@@ -719,7 +708,6 @@ label speedfight61:
                         if ola_potylice == 1 and ola_mana >= 7:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/stopy.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_stopy
                                 $ luszcz_mana -= 1
@@ -774,7 +762,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola13_speedfight61
 
-                                play sound "audio/sfx/potylice.mp3"
                                 show p_potylice
                                 $ ola_mana -= 7
                                 "{i}*Ola kontruje go atakiem wymierzonym w potylicę*{/i}"
@@ -782,7 +769,6 @@ label speedfight61:
                                 hide p_potylice
                                 jump end_speedfight61
                         
-                        play sound "audio/sfx/stopy.mp3"
                         hide screen luszcz_karty_screen
                         show l_stopy
                         $ luszcz_mana -= 1
@@ -847,7 +833,6 @@ label speedfight61:
                                                                 jump los_luszcz6_speedfight61
 
                         if ola_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             hide screen luszcz_karty_screen
                             show l_kolano
                             $ luszcz_mana -= 3
@@ -858,7 +843,6 @@ label speedfight61:
                         if ola_brzuch == 1 and ola_mana >= 5:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/kolano.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_kolano
                                 $ luszcz_mana -= 3
@@ -913,7 +897,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola14_speedfight61
 
-                                play sound "audio/sfx/brzuch.mp3"
                                 show p_brzuch
                                 $ ola_mana -= 5
                                 "{i}*Ola kontruje go atakiem wymierzonym w brzuch*{/i}"
@@ -924,7 +907,6 @@ label speedfight61:
                         if ola_kolano == 1 and ola_mana >= 3:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/kolano.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_kolano
                                 $ luszcz_mana -= 3
@@ -978,7 +960,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola15_speedfight61
 
-                                play sound "audio/sfx/kolano.mp3"
                                 show p_kolano
                                 $ ola_mana -= 3
                                 "{i}*Ola kontruje go atakiem wymierzonym w kolano*{/i}"
@@ -989,7 +970,6 @@ label speedfight61:
                         if ola_potylice == 1 and ola_mana >= 7:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/kolano.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_kolano
                                 $ luszcz_mana -= 3
@@ -1044,7 +1024,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola16_speedfight61
 
-                                play sound "audio/sfx/potylice.mp3"
                                 show p_potylice
                                 $ ola_mana -= 7
                                 "{i}*Ola kontruje go atakiem wymierzonym w potylicę*{/i}"
@@ -1055,7 +1034,6 @@ label speedfight61:
                         if ola_stopy == 1 and ola_mana >= 1:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/kolano.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_kolano
                                 $ luszcz_mana -= 3
@@ -1110,7 +1088,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola17_speedfight61
 
-                                play sound "audio/sfx/stopy.mp3"
                                 show p_stopy
                                 $ ola_mana -= 1
                                 "{i}*Ola kontruje go atakiem wymierzonym w stopy*{/i}"
@@ -1118,7 +1095,6 @@ label speedfight61:
                                 hide p_stopy
                                 jump end_speedfight61
                         
-                        play sound "audio/sfx/kolano.mp3"
                         hide screen luszcz_karty_screen
                         show l_kolano
                         $ luszcz_mana -= 3
@@ -1183,7 +1159,6 @@ label speedfight61:
                                                                 jump los_luszcz7_speedfight61
 
                         if ola_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             hide screen luszcz_karty_screen
                             show l_brzuch
                             $ luszcz_mana -= 5
@@ -1194,7 +1169,6 @@ label speedfight61:
                         if ola_potylice == 1 and ola_mana >= 7:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/brzuch.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_brzuch
                                 $ luszcz_mana -= 5
@@ -1249,7 +1223,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola18_speedfight61
 
-                                play sound "audio/sfx/potylice.mp3"
                                 show p_potylice
                                 $ ola_mana -= 7
                                 "{i}*Ola kontruje go atakiem wymierzonym w potylicę*{/i}"
@@ -1260,7 +1233,6 @@ label speedfight61:
                         if ola_brzuch == 1 and ola_mana >= 5:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/brzuch.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_brzuch
                                 $ luszcz_mana -= 5
@@ -1314,7 +1286,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola19_speedfight61
 
-                                play sound "audio/sfx/brzuch.mp3"
                                 show p_brzuch
                                 $ ola_mana -= 5
                                 "{i}*Ola kontruje go atakiem wymierzonym w brzuch*{/i}"
@@ -1325,7 +1296,6 @@ label speedfight61:
                         if ola_stopy == 1 and ola_mana >= 1:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/brzuch.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_brzuch
                                 $ luszcz_mana -= 5
@@ -1380,7 +1350,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola20_speedfight61
 
-                                play sound "audio/sfx/stopy.mp3"
                                 show p_stopy
                                 $ ola_mana -= 1
                                 "{i}*Ola kontruje go atakiem wymierzonym w stopy*{/i}"
@@ -1391,7 +1360,6 @@ label speedfight61:
                         if ola_kolano == 1 and ola_mana >= 3:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/brzuch.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_brzuch
                                 $ luszcz_mana -= 5
@@ -1446,7 +1414,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola21_speedfight61
 
-                                play sound "audio/sfx/kolano.mp3"
                                 show p_kolano
                                 $ ola_mana -= 3
                                 "{i}*Ola kontruje go atakiem wymierzonym w kolano*{/i}"
@@ -1454,7 +1421,6 @@ label speedfight61:
                                 hide p_kolano
                                 jump end_speedfight61
                         
-                        play sound "audio/sfx/brzuch.mp3"
                         hide screen luszcz_karty_screen
                         show l_brzuch
                         $ luszcz_mana -= 5
@@ -1519,7 +1485,6 @@ label speedfight61:
                                                                 jump los_luszcz8_speedfight61
                         
                         if ola_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             hide screen luszcz_karty_screen
                             show l_potylice
                             $ luszcz_mana -= 7
@@ -1530,7 +1495,6 @@ label speedfight61:
                         if ola_stopy == 1 and ola_mana >= 1:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/potylice.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_potylice
                                 $ luszcz_mana -= 7
@@ -1585,7 +1549,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola22_speedfight61
 
-                                play sound "audio/sfx/stopy.mp3"
                                 show p_stopy
                                 $ ola_mana -= 1
                                 "{i}*Ola kontruje go atakiem wymierzonym w stopy*{/i}"
@@ -1596,7 +1559,6 @@ label speedfight61:
                         if ola_potylice == 1 and ola_mana >= 7:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/potylice.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_potylice
                                 $ luszcz_mana -= 7
@@ -1650,7 +1612,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola23_speedfight61
 
-                                play sound "audio/sfx/potylice.mp3"
                                 show p_potylice
                                 $ ola_mana -= 1
                                 "{i}*Ola kontruje go atakiem wymierzonym w potylicę*{/i}"
@@ -1661,7 +1622,6 @@ label speedfight61:
                         if ola_kolano == 1 and ola_mana >= 3:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/potylice.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_potylice
                                 $ luszcz_mana -= 7
@@ -1716,7 +1676,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola24_speedfight61
 
-                                play sound "audio/sfx/kolano.mp3"
                                 show p_kolano
                                 $ ola_mana -= 3
                                 "{i}*Ola kontruje go atakiem wymierzonym w kolano*{/i}"
@@ -1727,7 +1686,6 @@ label speedfight61:
                         if ola_brzuch == 1 and ola_mana >= 5:
                             $ kostka = renpy.random.randint(1, 2)
                             if kostka == 1:
-                                play sound "audio/sfx/potylice.mp3"
                                 hide screen luszcz_karty_screen
                                 show l_potylice
                                 $ luszcz_mana -= 7
@@ -1782,7 +1740,6 @@ label speedfight61:
                                                                     else:
                                                                         jump los_ola25_speedfight61
 
-                                play sound "audio/sfx/brzuch.mp3"
                                 show p_brzuch
                                 $ ola_mana -= 5
                                 "{i}*Ola kontruje go atakiem wymierzonym w brzuch*{/i}"
@@ -1790,7 +1747,6 @@ label speedfight61:
                                 hide p_brzuch
                                 jump end_speedfight61
                         
-                        play sound "audio/sfx/potylice.mp3"
                         hide screen luszcz_karty_screen
                         show l_potylice
                         $ luszcz_mana -= 7
@@ -1870,7 +1826,6 @@ label speedfight61:
                                                         jump los_ola1_speedfight61
                 $ ola_zrodelko += 1
                 $ ola_mana -= 10
-                play sound "audio/sfx/drill.mp3"
                 show p_drill
                 "{i}*Ola użyła umięjetności ”Drill, baby, drill”*{/i}"
                 hide p_drill
@@ -1927,7 +1882,6 @@ label speedfight61:
                                                             jump los_ola67_speedfight61
 
                     if luszcz_tarcza > 0:
-                        play sound "audio/sfx/shield.mp3"
                         show p_potylice
                         $ ola_mana -= 7
                         "{i}*Ola próbowała wykonać atak wymierzony w potylicę*{/i}"
@@ -1935,7 +1889,6 @@ label speedfight61:
                         jump start_speedfight61
 
                     if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                        play sound "audio/sfx/potylice.mp3"
                         show p_potylice
                         $ ola_mana -= 7
                         $ luszcz_hp_now -= 10
@@ -1944,7 +1897,6 @@ label speedfight61:
 
                         jump start_speedfight61
                     else:
-                        play sound "audio/sfx/potylice.mp3"
                         show p_potylice
                         $ ola_mana -= 7
                         "{i}*Ola wykonuje atak wymierzony w potylicę*{/i}"
@@ -2008,7 +1960,6 @@ label speedfight61:
 
                                         $ ola_shp_now -= 1
 
-                                        play sound "audio/sfx/stopy.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_stopy
                                         $ luszcz_mana -= 1
@@ -2074,7 +2025,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 10
 
-                                        play sound "audio/sfx/kolano.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_kolano
                                         $ luszcz_mana -= 3
@@ -2140,7 +2090,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 17
                                         
-                                        play sound "audio/sfx/brzuch.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_brzuch
                                         $ luszcz_mana -= 5
@@ -2204,7 +2153,6 @@ label speedfight61:
                                                                             else:
                                                                                 jump los_luszcz88_speedfight61
                                         
-                                        play sound "audio/sfx/potylice.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_potylice
                                         $ luszcz_mana -= 7
@@ -2214,7 +2162,6 @@ label speedfight61:
                                         jump start_speedfight61
 
                                 "{b}Nic nie rób.{/b}":
-                                    play sound "audio/sfx/potylice.mp3"
                                     $ luszcz_hp_now -= 10
                                     hide screen luszcz_karty_screen
                                     "{i}*Nie kontrujesz ataku*{/i}"
@@ -2280,7 +2227,6 @@ label speedfight61:
                                                                 jump los_ola68_speedfight61
 
                         if luszcz_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             show p_potylice
                             $ ola_mana -= 7
                             "{i}*Ola próbowała wykonać atak wymierzony w potylicę*{/i}"
@@ -2288,7 +2234,6 @@ label speedfight61:
                             jump start_speedfight61
 
                         if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                            play sound "audio/sfx/potylice.mp3"
                             show p_potylice
                             $ ola_mana -= 7
                             $ luszcz_hp_now -= 10
@@ -2297,7 +2242,6 @@ label speedfight61:
 
                             jump start_speedfight61
                         else:
-                            play sound "audio/sfx/potylice.mp3"
                             show p_potylice
                             $ ola_mana -= 7
                             "{i}*Ola wykonuje atak wymierzony w potylicę*{/i}"
@@ -2361,7 +2305,6 @@ label speedfight61:
 
                                             $ ola_shp_now -= 1
 
-                                            play sound "audio/sfx/stopy.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_stopy
                                             $ luszcz_mana -= 1
@@ -2427,7 +2370,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 10
 
-                                            play sound "audio/sfx/kolano.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_kolano
                                             $ luszcz_mana -= 3
@@ -2493,7 +2435,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 17
                                             
-                                            play sound "audio/sfx/brzuch.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_brzuch
                                             $ luszcz_mana -= 5
@@ -2557,7 +2498,6 @@ label speedfight61:
                                                                                 else:
                                                                                     jump los_luszcz98_speedfight61
                                             
-                                            play sound "audio/sfx/potylice.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_potylice
                                             $ luszcz_mana -= 7
@@ -2567,7 +2507,6 @@ label speedfight61:
                                             jump start_speedfight61
 
                                     "{b}Nic nie rób.{/b}":
-                                        play sound "audio/sfx/potylice.mp3"
                                         $ luszcz_hp_now -= 10
                                         hide screen luszcz_karty_screen
                                         "{i}*Nie kontrujesz ataku*{/i}"
@@ -2626,7 +2565,6 @@ label speedfight61:
                                                             jump los_ola31_speedfight61
 
                     if luszcz_tarcza > 0:
-                        play sound "audio/sfx/shield.mp3"
                         show p_brzuch
                         $ ola_mana -= 5
                         "{i}*Ola próbowała wykonać atak wymierzony w brzuch*{/i}"
@@ -2634,7 +2572,6 @@ label speedfight61:
                         jump start_speedfight61
 
                     if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                        play sound "audio/sfx/brzuch.mp3"
                         show p_brzuch
                         $ ola_mana -= 5
                         $ luszcz_hp_now -= 7
@@ -2643,7 +2580,6 @@ label speedfight61:
 
                         jump start_speedfight61
                     else:
-                        play sound "audio/sfx/brzuch.mp3"
                         show p_brzuch
                         $ ola_mana -= 5
                         "{i}*Ola wykonuje atak wymierzony w brzuch*{/i}"
@@ -2707,7 +2643,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 7
 
-                                        play sound "audio/sfx/stopy.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_stopy
                                         $ luszcz_mana -= 1
@@ -2773,7 +2708,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 11
 
-                                        play sound "audio/sfx/kolano.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_kolano
                                         $ luszcz_mana -= 3
@@ -2837,7 +2771,6 @@ label speedfight61:
                                                                             else:
                                                                                 jump los_luszcz43_speedfight61
                                         
-                                        play sound "audio/sfx/brzuch.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_brzuch
                                         $ luszcz_mana -= 5
@@ -2903,7 +2836,6 @@ label speedfight61:
 
                                         $ ola_shp_now -= 10
                                         
-                                        play sound "audio/sfx/potylice.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_potylice
                                         $ luszcz_mana -= 7
@@ -2913,7 +2845,6 @@ label speedfight61:
                                         jump start_speedfight61
 
                                 "{b}Nic nie rób.{/b}":
-                                    play sound "audio/sfx/brzuch.mp3"
                                     $ luszcz_hp_now -= 7
                                     hide screen luszcz_karty_screen
                                     "{i}*Nie kontrujesz ataku*{/i}"
@@ -2979,7 +2910,6 @@ label speedfight61:
                                                                 jump los_ola32_speedfight61
 
                         if luszcz_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             show p_brzuch
                             $ ola_mana -= 5
                             "{i}*Ola próbowała wykonać atak wymierzony w brzuch*{/i}"
@@ -2987,7 +2917,6 @@ label speedfight61:
                             jump start_speedfight61
 
                         if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                            play sound "audio/sfx/brzuch.mp3"
                             show p_brzuch
                             $ ola_mana -= 5
                             $ luszcz_hp_now -= 7
@@ -2996,7 +2925,6 @@ label speedfight61:
 
                             jump start_speedfight61
                         else:
-                            play sound "audio/sfx/brzuch.mp3"
                             show p_brzuch
                             $ ola_mana -= 5
                             "{i}*Ola wykonuje atak wymierzony w brzuch*{/i}"
@@ -3060,7 +2988,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 7
 
-                                            play sound "audio/sfx/stopy.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_stopy
                                             $ luszcz_mana -= 1
@@ -3126,7 +3053,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 11
 
-                                            play sound "audio/sfx/kolano.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_kolano
                                             $ luszcz_mana -= 3
@@ -3190,7 +3116,6 @@ label speedfight61:
                                                                                 else:
                                                                                     jump los_luszcz53_speedfight61
                                             
-                                            play sound "audio/sfx/brzuch.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_brzuch
                                             $ luszcz_mana -= 5
@@ -3256,7 +3181,6 @@ label speedfight61:
 
                                             $ ola_shp_now -= 10
                                             
-                                            play sound "audio/sfx/potylice.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_potylice
                                             $ luszcz_mana -= 7
@@ -3266,7 +3190,6 @@ label speedfight61:
                                             jump start_speedfight61
 
                                     "{b}Nic nie rób.{/b}":
-                                        play sound "audio/sfx/brzuch.mp3"
                                         $ luszcz_hp_now -= 7
                                         hide screen luszcz_karty_screen
                                         "{i}*Nie kontrujesz ataku*{/i}"
@@ -3329,7 +3252,6 @@ label speedfight61:
                     else:
                         $ ola_shp_now += 4
                     $ ola_mana -= 8
-                    play sound "audio/sfx/heal.mp3"
                     show p_rece
                     "{i}*Ola użyła umięjetności ”Ręce, które leczą”*{/i}"
                     hide p_rece
@@ -3396,7 +3318,6 @@ label speedfight61:
                         else:
                             $ ola_shp_now += 4
                         $ ola_mana -= 8
-                        play sound "audio/sfx/heal.mp3"
                         show p_rece
                         "{i}*Ola użyła umięjetności ”Ręce, które leczą”*{/i}"
                         hide p_rece
@@ -3453,7 +3374,6 @@ label speedfight61:
                                                             jump los_ola26_speedfight61
 
                     if luszcz_tarcza > 0:
-                        play sound "audio/sfx/shield.mp3"
                         show p_kolano
                         $ ola_mana -= 3
                         "{i}*Ola próbowała wykonać atak wymierzony w kolano*{/i}"
@@ -3461,7 +3381,6 @@ label speedfight61:
                         jump start_speedfight61
 
                     if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                        play sound "audio/sfx/kolano.mp3"
                         show p_kolano
                         $ ola_mana -= 3
                         $ luszcz_hp_now -= 4
@@ -3470,7 +3389,6 @@ label speedfight61:
 
                         jump start_speedfight61
                     else:
-                        play sound "audio/sfx/kolano.mp3"
                         show p_kolano
                         $ ola_mana -= 3
                         "{i}*Ola wykonuje atak wymierzony w kolano*{/i}"
@@ -3534,7 +3452,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 5
 
-                                        play sound "audio/sfx/stopy.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_stopy
                                         $ luszcz_mana -= 1
@@ -3598,7 +3515,6 @@ label speedfight61:
                                                                             else:
                                                                                 jump los_luszcz104_speedfight61
 
-                                        play sound "audio/sfx/kolano.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_kolano
                                         $ luszcz_mana -= 3
@@ -3664,7 +3580,6 @@ label speedfight61:
 
                                         $ ola_shp_now -= 7
                                         
-                                        play sound "audio/sfx/brzuch.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_brzuch
                                         $ luszcz_mana -= 5
@@ -3730,7 +3645,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 4
                                         
-                                        play sound "audio/sfx/potylice.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_potylice
                                         $ luszcz_mana -= 7
@@ -3740,7 +3654,6 @@ label speedfight61:
                                         jump start_speedfight61
 
                                 "{b}Nic nie rób.{/b}":
-                                    play sound "audio/sfx/kolano.mp3"
                                     $ luszcz_hp_now -= 4
                                     hide screen luszcz_karty_screen
                                     "{i}*Nie kontrujesz ataku*{/i}"
@@ -3806,7 +3719,6 @@ label speedfight61:
                                                                 jump los_ola27_speedfight61
 
                         if luszcz_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             show p_kolano
                             $ ola_mana -= 3
                             "{i}*Ola próbowała wykonać atak wymierzony w kolano*{/i}"
@@ -3814,7 +3726,6 @@ label speedfight61:
                             jump start_speedfight61
 
                         if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                            play sound "audio/sfx/kolano.mp3"
                             show p_kolano
                             $ ola_mana -= 3
                             $ luszcz_hp_now -= 4
@@ -3823,7 +3734,6 @@ label speedfight61:
 
                             jump start_speedfight61
                         else:
-                            play sound "audio/sfx/kolano.mp3"
                             show p_kolano
                             $ ola_mana -= 3
                             "{i}*Ola wykonuje atak wymierzony w kolano*{/i}"
@@ -3887,7 +3797,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 5
 
-                                            play sound "audio/sfx/stopy.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_stopy
                                             $ luszcz_mana -= 1
@@ -3951,7 +3860,6 @@ label speedfight61:
                                                                                 else:
                                                                                     jump los_luszcz31_speedfight61
 
-                                            play sound "audio/sfx/kolano.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_kolano
                                             $ luszcz_mana -= 3
@@ -4017,7 +3925,6 @@ label speedfight61:
 
                                             $ ola_shp_now -= 7
                                             
-                                            play sound "audio/sfx/brzuch.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_brzuch
                                             $ luszcz_mana -= 5
@@ -4083,7 +3990,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 4
                                             
-                                            play sound "audio/sfx/potylice.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_potylice
                                             $ luszcz_mana -= 7
@@ -4093,7 +3999,6 @@ label speedfight61:
                                             jump start_speedfight61
 
                                     "{b}Nic nie rób.{/b}":
-                                        play sound "audio/sfx/kolano.mp3"
                                         $ luszcz_hp_now -= 4
                                         hide screen luszcz_karty_screen
                                         "{i}*Nie kontrujesz ataku*{/i}"
@@ -4158,7 +4063,6 @@ label speedfight61:
                     
                     $ luszcz_mana = luszcz_mana // 2
                     $ ola_mana -= 3
-                    play sound "audio/sfx/steal.mp3"
                     show p_steeeeal
                     "{i}*Ola użyła umięjetności ”Steeeeal”*{/i}"
                     hide p_steeeeal
@@ -4227,7 +4131,6 @@ label speedfight61:
                         
                         $ luszcz_mana = luszcz_mana // 2
                         $ ola_mana -= 3
-                        play sound "audio/sfx/steal.mp3"
                         show p_steeeeal
                         "{i}*Ola użyła umięjetności ”Steeeeal”*{/i}"
                         hide p_steeeeal
@@ -4284,7 +4187,6 @@ label speedfight61:
                                                             jump los_ola8_speedfight61
 
                     if luszcz_tarcza > 0:
-                        play sound "audio/sfx/shield.mp3"
                         show p_stopy
                         $ ola_mana -= 1
                         "{i}*Ola próbowała wykonać atak wymierzony w stopy*{/i}"
@@ -4292,7 +4194,6 @@ label speedfight61:
                         jump start_speedfight61
 
                     if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                        play sound "audio/sfx/stopy.mp3"
                         show p_stopy
                         $ ola_mana -= 1
                         $ luszcz_hp_now -= 1
@@ -4301,7 +4202,6 @@ label speedfight61:
 
                         jump start_speedfight61
                     else:
-                        play sound "audio/sfx/stopy.mp3"
                         show p_stopy
                         $ ola_mana -= 1
                         "{i}*Ola wykonuje atak wymierzony w stopy*{/i}"
@@ -4363,7 +4263,6 @@ label speedfight61:
                                                                             else:
                                                                                 jump los_luszcz9_speedfight61
 
-                                        play sound "audio/sfx/stopy.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_stopy
                                         $ luszcz_mana -= 1
@@ -4429,7 +4328,6 @@ label speedfight61:
 
                                         $ ola_shp_now -= 4
 
-                                        play sound "audio/sfx/kolano.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_kolano
                                         $ luszcz_mana -= 3
@@ -4495,7 +4393,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 1
                                         
-                                        play sound "audio/sfx/brzuch.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_brzuch
                                         $ luszcz_mana -= 5
@@ -4561,7 +4458,6 @@ label speedfight61:
 
                                         $ luszcz_hp_now -= 11
                                         
-                                        play sound "audio/sfx/potylice.mp3"
                                         hide screen luszcz_karty_screen
                                         show l_potylice
                                         $ luszcz_mana -= 7
@@ -4571,7 +4467,6 @@ label speedfight61:
                                         jump start_speedfight61
 
                                 "{b}Nic nie rób.{/b}":
-                                    play sound "audio/sfx/stopy.mp3"
                                     $ luszcz_hp_now -= 1
                                     hide screen luszcz_karty_screen
                                     "{i}*Nie kontrujesz ataku*{/i}"
@@ -4637,7 +4532,6 @@ label speedfight61:
                                                                 jump los_ola9_speedfight61
 
                         if luszcz_tarcza > 0:
-                            play sound "audio/sfx/shield.mp3"
                             show p_stopy
                             $ ola_mana -= 1
                             "{i}*Ola próbowała wykonać atak wymierzony w stopy*{/i}"
@@ -4645,7 +4539,6 @@ label speedfight61:
                             jump start_speedfight61
 
                         if luszcz_stopy == 0 and luszcz_kolano == 0 and luszcz_brzuch == 0 and luszcz_potylice == 0:
-                            play sound "audio/sfx/stopy.mp3"
                             show p_stopy
                             $ ola_mana -= 1
                             $ luszcz_hp_now -= 1
@@ -4654,7 +4547,6 @@ label speedfight61:
 
                             jump start_speedfight61
                         else:
-                            play sound "audio/sfx/stopy.mp3"
                             show p_stopy
                             $ ola_mana -= 1
                             "{i}*Ola wykonuje atak wymierzony w stopy*{/i}"
@@ -4716,7 +4608,6 @@ label speedfight61:
                                                                                 else:
                                                                                     jump los_luszcz13_speedfight61
 
-                                            play sound "audio/sfx/stopy.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_stopy
                                             $ luszcz_mana -= 1
@@ -4782,7 +4673,6 @@ label speedfight61:
 
                                             $ ola_shp_now -= 4
 
-                                            play sound "audio/sfx/kolano.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_kolano
                                             $ luszcz_mana -= 3
@@ -4848,7 +4738,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 1
                                             
-                                            play sound "audio/sfx/brzuch.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_brzuch
                                             $ luszcz_mana -= 5
@@ -4914,7 +4803,6 @@ label speedfight61:
 
                                             $ luszcz_hp_now -= 11
                                             
-                                            play sound "audio/sfx/potylice.mp3"
                                             hide screen luszcz_karty_screen
                                             show l_potylice
                                             $ luszcz_mana -= 7
@@ -4924,7 +4812,6 @@ label speedfight61:
                                             jump start_speedfight61
 
                                     "{b}Nic nie rób.{/b}":
-                                        play sound "audio/sfx/stopy.mp3"
                                         $ luszcz_hp_now -= 1
                                         hide screen luszcz_karty_screen
                                         "{i}*Nie kontrujesz ataku*{/i}"
@@ -4983,7 +4870,6 @@ label speedfight61:
                                                             jump los_ola2_speedfight61
                     $ ola_tarcza = 3
                     $ ola_mana -= 4
-                    play sound "audio/sfx/shield.mp3"
                     show p_skala
                     "{i}*Ola użyła umięjetności ”Twardy jak Skała”*{/i}"
                     hide p_skala
@@ -5047,7 +4933,6 @@ label speedfight61:
                                                                 jump los_ola3_speedfight61
                         $ ola_tarcza = 3
                         $ ola_mana -= 4
-                        play sound "audio/sfx/shield.mp3"
                         show p_skala
                         "{i}*Ola użyła umięjetności ”Twardy jak Skała”*{/i}"
                         hide p_skala

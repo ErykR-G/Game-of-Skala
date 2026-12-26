@@ -61,6 +61,11 @@ default luszcz_kolano = 0
 default luszcz_brzuch = 0
 default luszcz_potylice = 0
 
+default trump_lego = 0
+default trump_papież = 0
+default trump_jezus = 0
+default trump_minecraft = 0
+
 default koscik1 = 0
 default koscik2 = 0
 default koscik3 = 0
@@ -9723,7 +9728,7 @@ label bal:
 
             luszcz "(Ehhhh)"
 
-            luszcz "Jestem Maciej Łuszcz i jestem zwykłym Skalaninem"
+            luszcz "Jestem Maciej Łuszcz i jestem zwykłym Skałaninem"
             luszcz "Jak dasz mi chwilę prywatności to zdejmę ten głupi kostium!"
 
             ola "Ahhh, tak już"
@@ -9961,7 +9966,7 @@ label bal:
 
             luszcz "(Ehhhh)"
 
-            luszcz "Jestem Maciej Łuszcz i jestem zwykłym Skalaninem"
+            luszcz "Jestem Maciej Łuszcz i jestem zwykłym Skałaninem"
             luszcz "Jak dasz mi chwilę prywatności to zdejmę ten głupi kostium!"
 
             ola "Ahhh, tak już"
@@ -11429,3 +11434,459 @@ label bal:
                         luszcz "emmm co, by tu teraz..."
 
 
+    play sound "audio/sfx/powiadomienie.mp3"
+    queue sound "audio/sfx/powiadomienie.mp3"
+    queue sound "audio/sfx/powiadomienie.mp3"
+
+    $ renpy.pause(4.0)
+
+    show im yusuke zorder 15 with moveinbottom
+
+    $ renpy.pause(0.4)
+
+    luszcz "(Yusuke do mnie napisał, czy nie chcę z nim pooglądać ludzi na korytarzu)"
+    luszcz "(W sumie jeśli nie będzie nic ciekawszego do roboty to mogę pójść...)"
+
+    hide im yusuke
+
+    $ renpy.pause(0.4)
+
+    label btask7:
+        $ btask7 = 1
+        stop music
+        scene bg black with fade
+        scene bg bal7 with fade
+        $ timer += 15
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.75, delay=0.3)
+        show luszcz bal at slightleft
+        show yusuke neutral right at right
+
+        luszcz "(O widzę go w końcu!)"
+
+        show luszcz bal at center
+
+        luszcz "Hej Yusuke, przyszedłem!"
+
+        yusuke "Ciii, ciszej, bo mi ludzi spłoszysz!"
+        yusuke "Stań obok mnie i obserwuj!"
+
+        luszcz "..."
+
+        show luszcz bal right at slightright
+        show yusuke neutral right zorder 5 at right
+
+        ""
+        ""
+        ""
+        ""
+        ""
+
+        luszcz "Yusuke, bo troche nic się nie dzieje"
+
+        yusuke "Spokojnie mistrzu, zaraz coś się wydarzy"
+        yusuke "A narazie, waiting for something to happen."
+
+        ""
+        ""
+        ""
+        ""
+        ""
+
+        luszcz "Yusuke, bo..."
+
+        show trump neutral2 at left
+
+        yusuke "Patrz! Donald Trump się pojawił!"
+        yusuke "Aaaaaaa, patrzy się na nas!"
+
+        show trump neutral2 at slightleft
+
+        trump "O! A panowie co tutaj robią?"
+
+        yusuke "A, ekhhemmm..."
+        yusuke "Obserwujemy gości. To niezwykle interesujące źródło inspiracji."
+
+        trump "Inspiracji? Jest pan jakimś twórcą?"
+
+        yusuke "Można tak powiedzieć. Zajmuję się malarstwem."
+
+        trump "Malarstwem! Wspaniale! Uwielbiam sztukę. Szczególnie tę tworzoną przez super inteligencję!"
+
+        yusuke "Super inteligencję? Cóż, osobiście uważam, że prawdziwa sztuka wymaga ludzkiej duszy."
+
+        trump "Ludzkiej duszy! Tak, tak! Ale SI potrafi robić niesamowite rzeczy. Niesamowite! Najlepsze obrazy, jakie kiedykolwiek widziałem!"
+
+        yusuke "Nie jestem przekonany, czy algorytm jest w stanie zastąpić artystyczną wrażliwość."
+
+        trump "Może powinien pan spróbować! Mam pewien pomysł. Namalujesz portret!"
+
+        yusuke "Portret? Czyj?"
+
+        trump "Mój oczywiście! Kogo innego? Chcę czegoś wielkiego! Czegoś, co przejdzie do historii!"
+        trump "Jeśli twój portret dorówna obrazką, które robi mi SI to może przemyślę moją opinię na ich temat."
+        trump "Co ty na to?"
+
+        yusuke "Eeee, jasne tak! Namaluję Pana Prezydenta najwspanialej jak potrafię!"
+
+        trump "Świetnie! Doprawdy wspaniale!"
+        trump "W takim razie udajmy się w bardziej ustronne miejsce, by tego dokonać!"
+
+        $ timer += 15
+        stop music
+        scene bg black with fade
+        scene bg bal18 with fade
+        play music "audio/music/nocek.mp3"
+
+        show trump neutral2 at left
+        show yusuke neutral right zorder 7 at slightright
+        show luszcz bal right at right
+
+        trump "Tu powinno być dobrze, możesz zaczynać"
+
+        show sztaluga at center
+
+        yusuke "Ekheemm, to jaki dokładnie portret chce Pan Prezydent?"
+
+        trump "Chcę emanować władzą na tym obrazie!"
+
+        yusuke "Emmm, emmm tak tak, tak będzie"
+        yusuke "Mistrzu pomocy! Co ja mam dokładnie rysować!?"
+
+        menu:
+            "{b}Narysuj Trumpa na tronie{/b}":
+                $ trump_papież += 1
+                luszcz "Narysuj Trumpa na tronie!"
+
+            "{b}Narysuj jak Trump pewnie idzie przed siebie{/b}":
+                $ trump_minecraft += 1
+                luszcz "Narysuj jak Trump pewnie idzie przed siebie!"
+
+            "{b}Narysuj Trumpa za biurkię w białym domu{/b}":
+                $ trump_lego += 1
+                luszcz "Narysuj Trumpa za biurkię w białym domu!"
+
+            "{b}Narysuj Trumpa od, którego bije światłość{/b}":
+                $ trump_jezus += 1
+                luszcz "Narysuj Trumpa od, którego bije światłość!"
+
+        yusuke "Dobrze mistrzu, tak zrobię!"
+
+        scene bg black with fade
+        scene bg bal18 with fade
+        
+        show trump neutral2 at left
+        show yusuke neutral right zorder 7 at slightright
+        show luszcz bal right at right
+        show sztaluga2 at center
+
+        yusuke "Ekhheem, panie Trump czy coś jeszcze powinno być zawarte na obrazie?"
+
+        trump "Moja popularność! Musisz pokazać, że ludzie mnie uwielbiają!"
+        trump "Wszyscy mnie uwielbiają!"
+
+        yusuke "Mistrzu..."
+
+        menu:
+            "{b}Narysuj Trumpa otoczonego wyznawcami{/b}":
+                $ trump_jezus += 1
+                luszcz "Narysuj Trumpa otoczonego wyznawcami!"
+
+            "{b}Nie rysuj plebsu{/b}":
+                $ trump_minecraft += 1
+                $ trump_papież += 1
+                $ trump_lego += 1
+                luszcz "Nie rysuj plebsu!"
+                luszcz "On tylko odwróci uwagę od Trumpa!"
+
+        yusuke "Dobrze mistrzu, tak zrobię!"
+
+        scene bg black with fade
+        scene bg bal18 with fade
+        
+        show trump neutral2 at left
+        show yusuke neutral right zorder 7 at slightright
+        show luszcz bal right at right
+        show sztaluga3 at center
+
+        yusuke "Ekhheem, a czy coś jeszcze powinnienem uwiecznić na płótnie?"
+
+        trump "Mój wygląd oczywiście!"
+        trump "Spraw, aby był niepowtarzalny!"
+
+        yusuke "Mistrzu..."
+
+        menu:
+            "{b}Narysuj Trumpa w nieregularnych kształtach{/b}":
+                $ trump_jezus += 1
+                $ trump_papież += 1
+                luszcz "Narysuj Trumpa w nieregularnych kształtach!"
+            
+            "{b}Narysuj Trumpa w regularnych kształtach{/b}":
+                $ trump_minecraft += 1
+                $ trump_lego += 1
+                luszcz "Narysuj Trumpa w regularnych kształtach!"
+
+        yusuke "Dobrze mistrzu, tak zrobię!"
+
+        scene bg black with fade
+        scene bg bal18 with fade
+        
+        show trump neutral2 at left
+        show yusuke neutral right zorder 7 at slightright
+        show luszcz bal right at right
+        show sztaluga4 at center
+
+        yusuke "Ekhheem, ma pan, Panie Trump jeszcze jakieś życzenie?"
+
+        trump "Oczywiściem, że tak!"
+        trump "Chcę, abym na obrazie miał ze sobą coś specjalnego!"
+
+        yusuke "Mistrzu..."
+
+        menu:       
+            "{b}Narysuj Trumpa z zawieszeniem broni{/b}":
+                $ trump_lego += 1
+                luszcz "Narysuj Trumpa z zawieszeniem broni!"
+            
+            "{b}Narysuj Trumpa z naszyjnikiem{/b}":
+                $ trump_papież += 1
+                luszcz "Narysuj Trumpa z naszyjnikiem!"
+
+            "{b}Narysuj Trumpa z teczką{/b}":
+                $ trump_minecraft += 1
+                luszcz "Narysuj Trumpa z teczką!"
+            
+            "{b}Narysuj Trumpa z narzuconym płaszczem{/b}":
+                $ trump_jezus += 1
+                luszcz "Narysuj Trumpa z narzuconym płaszczem!"
+
+        yusuke "Dobrze mistrzu, tak zrobię!"
+
+        scene bg black with fade
+        scene bg bal18 with fade
+
+        show trump neutral2 at left
+        show yusuke neutral right zorder 7 at slightright
+        show luszcz bal right at right
+
+        if trump_lego >= trump_papież and trump_lego >= trump_minecraft and trump_lego >= trump_jezus:
+            show sztaluga5 at center
+        else:
+            if trump_papież >= trump_lego and trump_papież >= trump_minecraft and trump_papież >= trump_jezus:
+                show sztaluga7 at center
+            else:
+                if trump_jezus >= trump_papież and trump_jezus >= trump_minecraft and trump_jezus >= trump_lego:
+                    show sztaluga9 at center
+                else:
+                    show sztaluga11 at center
+
+        yusuke "Skończyłem! Oto pański portret!"
+
+        trump "Wspaniale! Nie mogę się doczekać!"
+        trump "Mam nadzieję, że będzie równie dobry jak obrazy tworzone przez SI!"
+
+        yusuke "Proszę bardzo, Panie Prezydencie!"
+
+        hide sztaluga5
+        hide sztaluga7
+        hide sztaluga9
+        hide sztaluga11
+        if trump_lego >= trump_papież and trump_lego >= trump_minecraft and trump_lego >= trump_jezus:
+            show sztaluga6 at center
+            trump "CO TO MA BYĆ?!"
+            trump "DLACZEGO JESTEM Z LEGO I WYGLĄDAM JAK ŚWINIA?!"
+            trump "I czemu trzymam zawieszenie broni z Iranem!?"
+
+            yusuke "Ależ, Panie Prezydencie! To bardzo głęboka alegoria!"
+
+            trump "ALE JA NIE CHCIAŁEM ŻADNEJ ALEGORII!"
+            trump "CHCIAŁEM PORTRETU! PORTRETU, KTÓRY POKAŻE MOJĄ WIELKOŚĆ!"
+
+            yusuke "Sztuka nie zawsze musi być wiernym odzwierciedleniem rzeczywistości..."
+
+            trump "NIE INTERESUJE MNIE PAŃSKA SZTUKA!"
+            trump "SI zrobiłaby to znacznie lepiej!"
+            trump "Żegnam panów ozięble!!!"
+
+            hide trump 
+            luszcz "..."
+
+            show yusuke neutral
+
+            yusuke "Mistrzu, bo chyba mój obraz nie spodobał się Panu Trumpowi..."
+
+            luszcz "Nie przejmuj się Yusuke, nie każdy jest wstanie docenić prawdziwe arcydzieła"
+            luszcz "Jestem pewien, że wiele ludzi nawet na tym balu jest w stanie wydać fortunę za to dzieło!"
+
+            yusuke "..."
+            yusuke "Wiesz co? Chyba masz rację!"
+            yusuke "Idę poszukać kogoś kto doceni i kupi ten obraz!"
+            yusuke "Dziękuję za wszystko mistrzu!"
+
+            hide yusuke 
+
+            luszcz "..."
+            luszcz "chyba ja też powinienem już stąd pójść..."
+
+        else:
+            if trump_papież >= trump_lego and trump_papież >= trump_minecraft and trump_papież >= trump_jezus:
+                show sztaluga8 at center
+                trump "Ohhh, jak wspaniały, jak majestatyczny!"
+                trump "Wyglądam jak prawdziwy papież!"
+                trump "Bardzo mi się podoba, to naprawdę, naprawdę ładny obraz!"
+
+                yusuke "Cieszę się, że się Panu spodobał, Panie Trump!"
+
+                trump "Wiecie co chłopaki?"
+                trump "Z racji, że jestem papieżem dam wam po wodzie święconej!"
+                trump "Znajcie moją litość!"
+
+                if woda == 0:
+                    $ ile_item += 1
+                $ woda += 1
+                "{i}*Tutorialowa Woda Święcona x 1 została dodana do ekwipunku*{/i}"
+
+                trump "Tak trzymaj niebieski to może kiedyś, cię zatrudnię za miskę ryżu!"
+
+                yusuke "Tak jest, panie prezydencie!"
+
+                trump "Żegnam państwa! Niech Bóg błogosławi Amerykę!"
+
+                hide trump 
+                hide sztaluga8 
+                show yusuke neutral right at center
+
+                luszcz "..."
+
+                show yusuke neutral at center
+                
+                yusuke "Zrobiłem to mistrzu! Zrobiłem to!!!"
+                yusuke "Namalowałem portret dla samego Trumpa!"
+
+                luszcz "Brawo Yusuke, brawo"
+                luszcz "Lecz pamiętaj, że przed tobą nadal długa droga!"
+                luszcz "Musisz się jeszcze wiele nauczyć!"
+
+                yusuke "Tak wiem mistrzu"
+                yusuke "Dziękuję za wszystko!"
+
+                hide yusuke 
+
+                luszcz "..."
+                luszcz "chyba ja też powinienem już stąd pójść..."
+
+            else:
+                if trump_jezus >= trump_papież and trump_jezus >= trump_minecraft and trump_jezus >= trump_lego:
+                    show sztaluga10 at center
+
+                    trump "OHOHO! CZY TO JA?!"
+                    trump "WYGLĄDAM JAK PRAWDZIWY DOKTOR!"
+                    trump "DOKTOR WHO? DOKTOR DONALD TRUMP!"
+                    trump "NAJLEPSZY DOKTOR NA ŚWIECIE!"
+
+                    luszcz "Emmmm, to chyba nie jest dokto..."
+
+                    trump "Wiecie co? Skoro jestem doktorem to muszę się jak taki zachowywać!"
+                    trump "Proszę, trzymajcie piguły na przeczyszczenie!"
+
+                    if pills == 0:
+                        $ ile_item += 1
+                    $ pills = 10
+                    "{i}*10 Pigułek zostało dodanych do ekwipunku*{/i}"
+
+                    trump "Tak trzymaj niebieski to może kiedyś, cię zatrudnię za miskę ryżu!"
+
+                    yusuke "Tak jest, panie prezydencie!"
+
+                    trump "Nooo, to w takim razie żegnam państwa! Niech Bóg błogosławi Amerykę!"
+
+                    hide trump 
+                    hide sztaluga10
+                    show yusuke neutral right at center
+
+                    luszcz "..."
+
+                    show yusuke neutral at center
+                    
+                    yusuke "Zrobiłem to mistrzu! Zrobiłem to!!!"
+                    yusuke "Namalowałem portret dla samego Trumpa!"
+
+                    luszcz "Brawo Yusuke, brawo"
+                    luszcz "Lecz pamiętaj, że przed tobą nadal długa droga!"
+                    luszcz "Musisz się jeszcze wiele nauczyć!"
+
+                    yusuke "Tak wiem mistrzu"
+                    yusuke "Dziękuję za wszystko!"
+
+                    hide yusuke 
+
+                    luszcz "..."
+                    luszcz "chyba ja też powinienem już stąd pójść..."
+
+                else:
+                    show sztaluga12 at center
+                    trump "Emmm, czemu jestem taki kwadratowy na tym obrazie?"
+
+                    yusuke "Bo jest pan wzorowany na postać z takiej znanej młodzieżowej gierki o nazwie Minecraft"
+
+                    trump "Aaaa, tak tak wiedziałem, wiedziałem"
+                    trump "Bardzo ładny, bardzo mi się podoba!"
+                    trump "Emmm, a przypomnicie mi co się robi w tej grze?"
+
+                    luszcz "Nooo idzie się do kopalni i kopie się surowce i potem kopie się lepsze surowce jak np diamenty i potem można z nich zrobić różne rzeczy np. diamentowe zbrojki i no..."
+
+                    trump "Diamentowe zbrojki! No przecież kocham diamentowe zbrojki!"
+                    trump "Każdy kocha diamentowe zbrojki, co nie chłopaki?"
+
+                    luszcz "Eeee tak panie prezydencie"
+
+                    trump "Hmmm, to wiecie co? Dam wam po jednej skoro wy równiesz je kochacie!"
+
+                    $ klata_liczba += 1
+                    if luszcz_klata == 0 and urban_klata == 0 and zyd_klata == 0 and kazuma_klata == 0 and tarczownik_klata == 0 and eminem_klata == 0:
+                        $ luszcz_klata = 1
+                        $ urban_klata = 1
+                        $ zyd_klata = 1
+                        $ kazuma_klata = 1
+                        $ tarczownik_klata = 1
+                        $ eminem_klata = 1
+                    $ itemlvl += 3
+                    "{i}*Diamentowa Klata x 1 została dodana do ekwipunku*{/i}"
+
+                    trump "Tak trzymaj niebieski i rysuj więcej rysunków tego typu to może kiedyś, cię zatrudnię za miskę ryżu!"
+
+                    yusuke "Tak jest, panie prezydencie!"
+
+                    trump "To ja już was pożegnam w takim razie. Niech Bóg błogosławi Amerykę!"
+
+                    hide trump 
+                    hide sztaluga12
+                    show yusuke neutral right at center
+
+                    luszcz "..."
+
+                    show yusuke neutral at center
+                    
+                    yusuke "Zrobiłem to mistrzu! Zrobiłem to!!!"
+                    yusuke "Namalowałem portret dla samego Trumpa!"
+
+                    luszcz "Brawo Yusuke, brawo"
+                    luszcz "Lecz pamiętaj, że przed tobą nadal długa droga!"
+                    luszcz "Musisz się jeszcze wiele nauczyć!"
+
+                    yusuke "Tak wiem mistrzu"
+                    yusuke "Dziękuję za wszystko!"
+
+                    hide yusuke 
+
+                    luszcz "..."
+                    luszcz "chyba ja też powinienem już stąd pójść..."
+        
+        scene bg black with fade
+        scene bg bal7 with fade
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.75, delay=0.3)
+        show luszcz bal at center
+
+        luszcz "emmm co, by tu teraz..."

@@ -101,7 +101,7 @@ label kibole:
                     luszcz "(Poczułem wdzięczność wylewająca się od Krystiana...)"
 
                     play music "audio/music/mope.mp3"
-                    scene bg interrogation_room with wipeup
+                    scene bg interrogation_room with pushup
                     show luszcz prison at slightright
                     show bartuch neutral at slightleft
                     bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
@@ -163,7 +163,7 @@ label kibole:
                     luszcz "(Poczułem dumę wylewająca się od Piotrka...)"
 
                     play music "audio/music/mope.mp3"
-                    scene bg interrogation_room with wipeup
+                    scene bg interrogation_room with pushup
                     show luszcz prison at slightright
                     show bartuch neutral at slightleft
                     bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
@@ -527,7 +527,7 @@ label kibole:
                             luszcz "(Poczułem nić porozumienia kiełkującą między mną a Krystianem i Piotrkiem...)"
 
                             play music "audio/music/mope.mp3"
-                            scene bg interrogation_room with wipeup
+                            scene bg interrogation_room with pushup
                             show luszcz prison at slightright
                             show bartuch neutral at slightleft
                             bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."
@@ -606,7 +606,7 @@ label kibole:
                             luszcz "(Poczułem nić porozumienia kiełkującą między mną a Krystianem i Piotrkiem...)"
 
                             play music "audio/music/mope.mp3"
-                            scene bg interrogation_room with wipeup
+                            scene bg interrogation_room with pushup
                             show luszcz prison at slightright
                             show bartuch neutral at slightleft
                             bartuch "Byłem zdumiony, siatką wpłwów wśród honorowych miłośników walk huligańskich..."

@@ -96,7 +96,7 @@ label zyd:
                 luszcz "(Poczułem silną NIENAWIŚCI do żydów od Brauna...)"
 
                 play music "audio/music/mope.mp3"
-                scene bg interrogation_room with wipeup
+                scene bg interrogation_room with pushup
                 show luszcz prison at slightright
                 show bartuch neutral at slightleft
                 bartuch "Byłem zdumiony, twoją siatką powiązań z Rosją."
@@ -447,7 +447,7 @@ label zyd:
             luszcz "(Poczułem silną woń alkoholu od Żyda...)"
 
             play music "audio/music/mope.mp3"
-            scene bg interrogation_room with wipeup
+            scene bg interrogation_room with pushup
             show luszcz prison at slightright
             show bartuch neutral at slightleft
             bartuch "Byłem zdumiony, twoją siatką powiązań z diasporą żydowską."

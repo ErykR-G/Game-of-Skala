@@ -1781,7 +1781,7 @@ label bilbo:
                 luszcz "(Poczułem wdzięczność za wszystko co dla niego zrobiłem od Bilbo...)"
 
                 play music "audio/music/mope.mp3"
-                scene bg interrogation_room with wipeup
+                scene bg interrogation_room with pushup
                 show luszcz prison at slightright
                 show bartuch neutral at slightleft
                 bartuch "Byłem zdumiony, twoim wpływami wśród ludów środziemia."

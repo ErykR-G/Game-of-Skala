@@ -420,7 +420,7 @@ label urban:
             luszcz "(Poczułem silną nienawiść do katoli od Jerzego Urbana...)"
 
             play music "audio/music/mope.mp3"
-            scene bg interrogation_room with wipeup
+            scene bg interrogation_room with pushup
             show luszcz prison at slightright
             show bartuch neutral at slightleft
             bartuch "Byłem zdumiony twoimi wpływami w Deep State"

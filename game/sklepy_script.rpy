@@ -269,7 +269,7 @@ label sklepy:
                     luszcz "(Poczułem jedność podniebień z Toxic Pea...)"
 
                     play music "audio/music/mope.mp3"
-                    scene bg interrogation_room with wipeup
+                    scene bg interrogation_room with pushup
                     show luszcz prison at slightright
                     show bartuch neutral at slightleft
                     bartuch "Nie jesz warzyw!?"

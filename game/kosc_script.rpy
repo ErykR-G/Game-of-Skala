@@ -77,7 +77,7 @@ label kosc:
         luszcz "(Poczułem bijacą chęć nawracania od Kościelnego...)"
 
         play music "audio/music/mope.mp3"
-        scene bg interrogation_room with wipeup
+        scene bg interrogation_room with pushup
         show luszcz prison at slightright
         show bartuch neutral at slightleft
         bartuch "Byłem zdumiony twoją wiedzą o Bogu, młody."

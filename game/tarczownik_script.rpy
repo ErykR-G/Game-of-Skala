@@ -834,7 +834,7 @@ label tarczownik:
                     luszcz "(Udało mi się wypracować kompromis z tym nieporadnym lecz potężnym tarczownikiem...)"
 
                     play music "audio/music/mope.mp3"
-                    scene bg interrogation_room with wipeup
+                    scene bg interrogation_room with pushup
                     show luszcz prison at slightright
                     show bartuch neutral at slightleft
                     bartuch "Byłem zdumiony, siłą obrony waszej druzyny"
