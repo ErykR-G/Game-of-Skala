@@ -1805,7 +1805,7 @@ label start:
             bartuch "Lecz ty nie wyglądasz na specjalnie silnego..."
             bartuch "Powiedz! Kto ci pomaga!?"
 
-            scene bg rynek with Fade(1.0, 0.5, 1.0, color="#fff")with flash
+            scene bg rynek with Fade(1.0, 0.5, 1.0, color="#fff")
             show luszcz neutral at slightleft
             show eminem neutral at slightright
 
