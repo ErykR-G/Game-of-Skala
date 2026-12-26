@@ -4669,6 +4669,10 @@ label bal:
             "{b}Spotkaj się z Żydem{/b}" if timer >= 9915 and timer <= 9930 and zyd_sojusznik == 1 and grzegorz > 0:
                 luszcz "(Dobra, pójdę pomóc Żydowi z tym interesem)"
                 jump btask6
+            
+            "{b}Spotkaj się z Yusuke{/b}" if timer >= 9990 and timer <= 10005 and yusuke_social_link >= 1 and yusuke_social_link < 6:
+                luszcz "(Pójdę pooglądac ludzi na korytarzu razem z Yusuke)"
+                jump btask7
 
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
                 ""
