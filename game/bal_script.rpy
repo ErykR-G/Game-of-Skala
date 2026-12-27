@@ -24,8 +24,14 @@ default btask2 = 0
 default btask3 = 0
 default btask4 = 0
 default btask5 = 0
+default btask6 = 0
+default btask7 = 0
+default btask8 = 0
+
 
 default zapro = 0
+
+default yusuke_dong = 0
 
 default traktat = 0
 default nein = 0
@@ -4673,6 +4679,13 @@ label bal:
             "{b}Spotkaj się z Yusuke{/b}" if timer >= 9990 and timer <= 10005 and yusuke_social_link >= 1 and yusuke_social_link < 6:
                 luszcz "(Pójdę pooglądac ludzi na korytarzu razem z Yusuke)"
                 jump btask7
+            
+            "{b}Spotkaj się z Yusuke{/b}" if timer >= 10110 and timer <= 10125 and yusuke_social_link >= 1 and yusuke_social_link < 6:
+                if btask7 == 1:
+                    luszcz "(Pójdę znowu pooglądac ludzi na korytarzu razem z Yusuke)"
+                else:
+                    luszcz "(Pójdę pooglądac ludzi na korytarzu razem z Yusuke)"
+                jump btask8
 
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
                 ""
@@ -5628,7 +5641,6 @@ label bal:
     label btask2:
         # Handel Dragami
         $ btask2 = 1
-        $ btask3 = 1
         stop music
         scene bg black with fade
         scene bg bal8 with fade
@@ -11444,6 +11456,8 @@ label bal:
 
     $ renpy.pause(4.0)
 
+    $ yusuke_dong = 1
+
     show im yusuke zorder 15 with moveinbottom
 
     $ renpy.pause(0.4)
@@ -11674,6 +11688,8 @@ label bal:
         show yusuke neutral right zorder 7 at slightright
         show luszcz bal right at right
 
+        $ timer += 15
+
         if trump_lego >= trump_papież and trump_lego >= trump_minecraft and trump_lego >= trump_jezus:
             show sztaluga5 at center
         else:
@@ -11894,3 +11910,441 @@ label bal:
         show luszcz bal at center
 
         luszcz "emmm co, by tu teraz..."
+    
+
+
+
+    play sound "audio/sfx/powiadomienie.mp3"
+    queue sound "audio/sfx/powiadomienie.mp3"
+    queue sound "audio/sfx/powiadomienie.mp3"
+
+    $ renpy.pause(4.0)
+
+    show im yusuke zorder 15 with moveinbottom
+
+    $ renpy.pause(0.4)
+
+    if yusuke_dong == 1:
+        luszcz "(Yusuke znowu do mnie napisał, czy nie chcę z nim pooglądać ludzi na korytarzu)"
+        luszcz "(W sumie jeśli nie będzie nic ciekawszego do roboty to mogę pójść...)"
+    else:
+        luszcz "(Yusuke do mnie napisał, czy nie chcę z nim pooglądać ludzi na korytarzu)"
+        luszcz "(W sumie jeśli nie będzie nic ciekawszego do roboty to mogę pójść...)"
+
+    hide im yusuke
+
+    $ renpy.pause(0.4)
+
+    label btask8:
+        $ btask8 = 1
+        stop music
+        scene bg black with fade
+        scene bg bal7 with fade
+        $ timer += 15
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.75, delay=0.3)
+        show luszcz bal at slightleft
+        show yusuke neutral right at right
+
+        if btask7 == 1:
+            luszcz "(Jest w tym samym miejscu co ostatnio...)"
+
+            show luszcz bal right at slightright
+            show yusuke neutral right zorder 5 at right
+
+            ""
+            ""
+            ""
+            ""
+            ""
+            ""
+            ""
+            ""
+            ""
+            ""
+            ""
+
+        else:
+            luszcz "(O widzę go w końcu!)"
+
+            show luszcz bal at center
+
+            luszcz "Hej Yusuke, przyszedłem!"
+
+            yusuke "Ciii, ciszej, bo mi ludzi spłoszysz!"
+            yusuke "Stań obok mnie i obserwuj!"
+
+            luszcz "..."
+
+            show luszcz bal right at slightright
+            show yusuke neutral right zorder 5 at right
+
+            ""
+            ""
+            ""
+            ""
+            ""
+
+            luszcz "Yusuke, bo troche nic się nie dzieje"
+
+            yusuke "Spokojnie mistrzu, zaraz coś się wydarzy"
+            yusuke "A narazie, waiting for something to happen."
+
+            ""
+            ""
+            ""
+            ""
+            ""
+
+            luszcz "Yusuke, bo..."
+
+        show akane neutral at left
+
+        yusuke "Patrz! Kobieta się pojawił!"
+        yusuke "Aaaaaaa, patrzy się na mnie!"
+
+        show akane neutral at slightleft
+
+        akane "Dobry wieczór, panowie. Czy bal spełnia jak dotąd wasze oczekiwania?"
+
+        yusuke "Eeeee, tak tak jest super, stoimy tu sobie i oglądamy ludzi i jest fajowo"
+
+        akane "Oglądacie ludzi? Czy mogę zapytać czemu to robicie?"
+
+        yusuke "Cóż, proszę pani, szukam inspiracji do moich dzieł!"
+
+        akane "Rozumiem. Czyli jest pan artystą?"
+
+        yusuke "Otóź to, droga pani! Jestem malarzem!"
+
+        akane "To niesamowite! Podczas pracy w teatrze spotkałam wielu malarzy i wszyscy byli wspaniałymi i utalentowanymi ludźmi!"
+
+        yusuke "Naprawdę?! To cudownie spotkać kogoś, kto docenia prawdziwą sztukę!"
+
+        akane "Oczywiście! Uważam, że malarstwo i aktorstwo mają ze sobą wiele wspólnego."
+        akane "Obie dziedziny pozwalają uchwycić i przekazać ludzkie emocje."
+
+        yusuke "Nie mógłbym się bardziej zgodzić!"
+        yusuke "..."
+        yusuke "Właściwie... skoro już o tym mowa..."
+
+        yusuke "Pani osobowość i sposób bycia są niezwykle interesujące!"
+
+        akane "Doprawdy? Bardzo mi miło."
+
+        yusuke "Mam pewien pomysł! Czy pozwoliłaby mi pani namalować swój portret?"
+
+        akane "Mój portret? Och, to bardzo miła propozycja!"
+
+        yusuke "Chciałbym uchwycić pani elegancję i ekspresję! Jestem przekonany, że powstałoby z tego coś wyjątkowego!"
+
+        akane "Cóż... skoro tak bardzo panu na tym zależy, mogę chyba znaleźć chwilę. Proszę tylko nie oczekiwać zbyt wiele!"
+
+        yusuke "Wspaniale! To będzie prawdziwe arcydzieło!"
+        yusuke "W takim razie proszę za mną! Znajdziemy jakieś spokojniejsze miejsce, gdzie będę mógł rozpocząć pracę"
+
+        stop music
+        scene bg black with fade
+        scene bg bal18 with fade
+        play music "audio/music/nocek.mp3"
+
+        show akane neutral at left
+        show yusuke neutral right zorder 7 at slightright
+        show luszcz bal right at right
+
+        yusuke "Tu powinno być dobre miejsce!"
+
+        show sztaluga at center
+
+        yusuke "Idealnie! Proszę teraz tylko pozostać możliwie nieruchomo, gdyż każdy ruch może wpłynąć na końcowy efekt"
+
+        akane "Rozumiem. A czy w takim razie mogę chociaż od czasu do czasu coś powiedzieć?"
+
+        yusuke "Ależ oczywiście! Rozmowa w żaden sposób mi nie przeszkadza. Proszę tylko unikać gwałtownych ruchów!"
+
+        akane "W takim razie postaram się nie przeszkadzać."
+
+        yusuke "Doskonale! Zaczynajmy!"
+
+        "..."
+        "..."
+        "..."
+
+        yusuke "Ohhh, doprawdy wspaniała, wybitna!"
+
+        akane "Muszę przyznać, że z dużą pasją podchodzi pan do swojej pracy."
+
+        yusuke "Dziękuję! Chciałbym kiedyś stworzyć coś, co zostanie zapamiętane na pokolenia."
+
+        akane "Czy od zawsze interesował się pan malarstwem?"
+
+        yusuke "Można tak powiedzieć. Mój były mistrz często malował moją mamę. Kiedy zobaczyłem jej portrety, pomyślałem, że sam chciałbym kiedyś tworzyć takie obrazy."
+        yusuke "Choć niestety moja mama umarła jak byłem mały, więc nigdy nie namalowałem jej portretu osobiście..."
+
+        akane "Ojjj, przykro mi to słyszeć..."
+        akane "A czy w takim razie ojciec wspierał pana w pracy?"
+
+        yusuke "nie"
+        yusuke "nie znam go"
+        yusuke "zostawił moją mamę zanim się urodziłem..."
+
+        akane "Ojjj, przykro mi to słyszeć..."
+        akane "A czy wie pan cokolwiek o swoim ojcu?"
+
+        yusuke "Niewiele. Z tego, co słyszałem, był dość szanowanym człowiekiem."
+
+        akane "Szanowanym? Rozumiem... A czym się zajmował?"
+
+        yusuke "Tego niestety nie wiem. Podobno wyjechał z kraju w poszukiwaniu pracy."
+
+        akane "Wyjechał z kraju...?"
+
+        yusuke "Tak. Przynajmniej tak mi kiedyś powiedziano."
+
+        akane "A czy wie pan, jak wyglądał?"
+
+        yusuke "Cóż, nie mam żadnego zdjęcia, ale mama wspominała, że zawsze ubierał się bardzo elegancko."
+
+        akane "Elegancko, powiada pan..."
+
+        yusuke "Podobno miał też dość orientalną urodę. Nigdy nie dowiedziałem się, co dokładnie miała na myśli."
+
+        akane "Orientalną urodę..."
+        akane "..."
+        
+        luszcz "Yusuke, z tego co mówisz to ja chyba wiem, kto jest twoim ojcem..."
+
+        show yusuke neutral zorder 7 at slightright
+        with vpunch
+
+        yusuke "Naprawdę mistrzu!?"
+
+        luszcz "Eeee, z tego co mi się wydaje jest nim..."
+
+        menu:
+            "{b}Jan Paweł II{/b}":
+                luszcz "...Jan Paweł II"
+
+                with vpunch
+                yusuke "Mój tata to... Jan Paweł II?"
+                
+                hide yusuke 
+                akane "..."
+
+                akane "To nie jest prawda"
+                akane "Jego ojcem jest Turek"
+
+                luszcz "Ojć upsi, myślałem, że zgadłem dobrze..."
+                luszcz "Pójdę to chyba spróbować odkręcić czy coś"
+
+                stop music
+                scene bg black with fade
+                scene bg bal2 with fade
+                $ timer += 15
+                play music "audio/music/barka.mp3"
+                $ renpy.music.set_volume(0.5, delay=0.3)
+
+                show yusuke neutral right at center
+                show luszcz bal right at right
+                show papaj right at left
+
+                luszcz "Yusuke! Bo Jan Paweł II nie jest tak naprawdę twoim..."
+
+                yusuke "Ojcze! Tak bardzo tęskniłem..!"
+                yusuke "Tyle lat byłem sam po śmierci mamy..."
+                yusuke "ja... ja...!"
+
+                papaj "Już nie płacz synu, już jest dobrze!"
+
+                yusuke "Ohhh, ojczę!!!"
+
+                show yusuke neutral right zorder 6 at slightleft
+
+                luszcz "..."
+                luszcz "(Emmm, chyba nie chcę mi się jednak tego odkręcać...)"
+                luszcz "(Skoro dwie strony są zadowolone to gdzie problem?)"
+                luszcz "(...)"
+
+                show luszcz bal at right
+
+                luszcz "(zostawię ich samych)"
+
+            "{b}Donald Trump{/b}":
+                luszcz "...Donald Trump"
+                
+                with vpunch
+                yusuke "Mój tata to... Donald Trump?"
+
+                hide yusuke 
+                akane "..."
+
+                akane "To nie jest prawda"
+                akane "Jego ojcem jest Turek"
+
+                luszcz "Ojć upsi, myślałem, że zgadłem dobrze..."
+                luszcz "Pójdę to chyba spróbować odkręcić czy coś"
+
+                stop music
+                scene bg black with fade
+                scene bg bal6 with fade
+                $ timer += 15
+                play music "audio/music/sonata11.mp3"
+                $ renpy.music.set_volume(1.0, delay=0.3)
+
+                show yusuke neutral right at center
+                show luszcz bal right at right
+                show trump neutral2 at left
+
+                luszcz "Yusuke! Bo Donald Trump nie jest tak naprawdę twoim..."
+
+                yusuke "Ojcze! Tak bardzo tęskniłem..!"
+                yusuke "Tyle lat byłem sam po śmierci mamy..."
+                yusuke "ja... ja...!"
+                
+                trump "WHAT THE SIGMA!?"
+                trump "Kim jest ten plebejusz!?"
+                trump "Wyprowadźcie go stąd, ale migiem!"
+
+                yusuke "Ojcze, nie poznajesz mnie!?"
+                yusuke "To ja, twój syn, Yusuke!"
+
+                if btask7 == 1:
+                    yusuke "Namalowałem twój portret wcześniej!"
+
+                trump "Nie mam pojęcia kim jesteś człowieku!"
+                trump "Wynoś się stąd, albo ochrona cię wyrzuci!"
+
+                luszcz "Yusuke, bo Trump nie jest tak naprawdę twoim..."
+
+                yusuke "UUUUUUUAAAAAAAGHHHH!!!"
+
+                hide yusuke
+
+                luszcz "...ojcem"
+                luszcz "..."
+                luszcz "(Ehhh, nie mam już siły za nim ganiać)"
+                luszcz "(W domu mu wszystko wyjaśnię)"
+
+                show luszcz bal at right
+
+                luszcz "(A teraz lepiej ulotnię się stąd zanim mnie ochrona wyrzuci)"
+
+            "{b}Turek{/b}":
+                luszcz "...Turek"
+                
+                with vpunch
+                yusuke "Mój tata to... Turek?"
+
+                hide yusuke 
+                akane "..."
+
+                akane "Jesteś pewien, że powinien znać prawdę?"
+                akane "Co jeśli załamie się po spotkaniu z ojcem?"
+
+                luszcz "Yusuke jest moim najsilniejszym uczniem, poradzi sobie"
+
+                akane "jesteś tego pewien?"
+
+                luszcz "..."
+                luszcz "Pójdę, pójdę sprawdzić jak przebiegło spotkanie!"
+
+                stop music
+                scene bg black with fade
+                scene bg bal9 with fade
+                $ timer += 15
+                play music "audio/music/bal.mp3"
+                $ renpy.music.set_volume(0.25, delay=0.3)
+
+                show yusuke neutral right at center
+                show luszcz bal right at right
+                show turek neutral right at left
+
+                ""
+            
+                yusuke "Ojcze! Tak bardzo tęskniłem..!"
+                yusuke "Tyle lat byłem sam po śmierci mamy..."
+                yusuke "ja... ja...!"
+
+                turek "Ohhh synu, to naprawdę ty?"
+                turek "Tyle lat cię szukałem!"
+                turek "Gdy dowiedziałem się o śmierci mamy od razu wróciłem do Turcji, by cię zabrać ze mną do Polski!"
+                turek "Lecz przybyłem za późno i ktoś cię zabrał przede mną"
+                turek "Latami sobie wyrzucał, że może gdybym dopłacił do biznes klasy to bym był wcześniej..."
+                turek "Płaciłem nawet przeróżnym prywatnym detektywom, by cię odnaleźli, lecz żadnemu się nie udało!"
+                turek "..."
+                turek "Przepraszam synu, że nie byłem w stanie cię znaleźć wcześniej..."
+
+                yusuke "Ohhh, ojczę!!!"
+                
+                show yusuke neutral right zorder 6 at slightleft
+
+                luszcz "..."
+                luszcz "(Skończyło się lepiej niż myślałem...)"
+
+                show luszcz bal at right
+
+                luszcz "(W takim razie zostawię ich samych, by nadrobili stracony czas)"
+
+            "{b}Maciej Musiał{/b}":
+                luszcz "...Maciej Musiał"
+
+                with vpunch
+                yusuke "Mój tata to... Maciej Musiał?"
+
+                hide yusuke 
+                akane "..."
+
+                akane "To nie jest prawda"
+                akane "Jego ojcem jest Turek"
+
+                luszcz "Ojć upsi, myślałem, że zgadłem dobrze..."
+                luszcz "Pójdę to chyba spróbować odkręcić czy coś"
+
+                stop music
+                scene bg black with fade
+                scene bg bal8 with fade
+                $ timer += 15
+                play music "audio/music/chopin.mp3"
+                $ renpy.music.set_volume(1.0, delay=0.3)
+
+                show yusuke neutral right at center
+                show luszcz bal right at right
+                show musial neutral at left
+
+                luszcz "Yusuke! Bo Maciej Musiał nie jest tak naprawdę twoim..."
+
+                yusuke "Ojcze! Tak bardzo tęskniłem..!"
+                yusuke "Tyle lat byłem sam po śmierci mamy..."
+                yusuke "ja... ja...!"
+
+                musial "Ekheeem, Synu?"
+                musial "Tyle czasu cię szukałem, że ty nawet nie uwierzysz!"
+
+                yusuke "Ojcze..!?"
+
+                musial "Choć tu do mnie synu, się przytulić!"
+
+                yusuke "Ojcze!"
+
+                show yusuke neutral right zorder 6 at slightleft
+
+                luszcz "..."
+                luszcz "(Emmm, chyba nie chcę mi się jednak tego odkręcać...)"
+                luszcz "(Skoro dwie strony są zadowolone to gdzie problem?)"
+                luszcz "(...)"
+
+                show luszcz bal at right
+
+                luszcz "(zostawię ich samych)"
+        
+        scene bg black with fade
+        scene bg bal7 with fade
+        play music "audio/music/bal.mp3"
+        $ renpy.music.set_volume(0.75, delay=0.3)
+        show luszcz bal at center
+
+        luszcz "emmm co, by tu teraz..."
+
+
+
+

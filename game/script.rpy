@@ -156,6 +156,7 @@ label postacie:
     image burmistrz neutral right = Transform("burmistrz neutral", xzoom=-1) 
 
     define papaj = Character("Jan Paweł II", color="#575719")
+    image papaj right = Transform("papaj", xzoom=-1) 
 
     define gargantuar2 = Character("Gargantuar 2", color="#08993f")
     define gargantuar1 = Character("Gargantuar 1", color="#08993f")
@@ -221,6 +222,7 @@ label postacie:
     define lilith = Character("Lilith", color="#AA5769")
 
     define turek = Character("Turek", color="#910909")
+    image turek neutral right = Transform("turek neutral", xzoom=-1) 
 
     define ares = Character("Ares", color="#910909")
 
