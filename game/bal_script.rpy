@@ -2019,35 +2019,6 @@ label bal:
                         show luszcz bal at center
 
                         luszcz "ciekawe o co może chodzić"
-
-                    if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                        tarczownik "O hej Łuszczu mam sprawę!"
-
-                        show luszcz bal at slightleft
-                        show tarczownik neutral at slightright
-
-                        luszcz "O co chodzi?"
-
-                        tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                        tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                        luszcz "Jakiego towaru!?!?"
-
-                        tarczownik "A czy to ważne?"
-
-                        luszcz "TAK!"
-
-                        tarczownik "zobaczysz na miejscu"
-                        tarczownik "To pójdziesz ze mną?"
-
-                        luszcz "eeee zobaczę"
-
-                        tarczownik "To jak coś czekam przy toaletach."
-
-                        hide tarczownik
-                        show luszcz bal at center
-
-                        luszcz "WTF? mega crazy"
                     
                     luszcz "..."
 
@@ -2203,35 +2174,6 @@ label bal:
                         show luszcz bal at center
 
                         luszcz "ehhh, ciekawe o co może chodzić"
-
-                    if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                        tarczownik "O hej Łuszczu mam sprawę!"
-
-                        show luszcz bal at slightleft
-                        show tarczownik neutral at slightright
-
-                        luszcz "O co chodzi?"
-
-                        tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                        tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                        luszcz "Jakiego towaru!?!?"
-
-                        tarczownik "A czy to ważne?"
-
-                        luszcz "TAK!"
-
-                        tarczownik "zobaczysz na miejscu"
-                        tarczownik "To pójdziesz ze mną?"
-
-                        luszcz "eeee zobaczę"
-
-                        tarczownik "To jak coś czekam przy toaletach."
-
-                        hide tarczownik
-                        show luszcz bal at center
-
-                        luszcz "WTF? mega crazy"
                     
                     luszcz "..."
 
@@ -2378,35 +2320,6 @@ label bal:
 
                         luszcz "ehhh, ciekawe o co może chodzić"
 
-                    if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                        tarczownik "O hej Łuszczu mam sprawę!"
-
-                        show luszcz bal at slightleft
-                        show tarczownik neutral at slightright
-
-                        luszcz "O co chodzi?"
-
-                        tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                        tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                        luszcz "Jakiego towaru!?!?"
-
-                        tarczownik "A czy to ważne?"
-
-                        luszcz "TAK!"
-
-                        tarczownik "zobaczysz na miejscu"
-                        tarczownik "To pójdziesz ze mną?"
-
-                        luszcz "eeee zobaczę"
-
-                        tarczownik "To jak coś czekam przy toaletach."
-
-                        hide tarczownik
-                        show luszcz bal at center
-
-                        luszcz "WTF? mega crazy"
-                    
                     luszcz "..."
 
                     jump bal3
@@ -2538,35 +2451,6 @@ label bal:
                         show luszcz bal at center
 
                         luszcz "ehhh, ciekawe o co może chodzić"
-
-                    if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                        tarczownik "O hej Łuszczu mam sprawę!"
-
-                        show luszcz bal at slightleft
-                        show tarczownik neutral at slightright
-
-                        luszcz "O co chodzi?"
-
-                        tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                        tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                        luszcz "Jakiego towaru!?!?"
-
-                        tarczownik "A czy to ważne?"
-
-                        luszcz "TAK!"
-
-                        tarczownik "zobaczysz na miejscu"
-                        tarczownik "To pójdziesz ze mną?"
-
-                        luszcz "eeee zobaczę"
-
-                        tarczownik "To jak coś czekam przy toaletach."
-
-                        hide tarczownik
-                        show luszcz bal at center
-
-                        luszcz "WTF? mega crazy"
                     
                     luszcz "..."
 
@@ -2758,35 +2642,6 @@ label bal:
                             show luszcz bal at center
 
                             luszcz "crazy timing!"
-
-                        if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                            tarczownik "O hej Łuszczu mam sprawę!"
-
-                            show luszcz bal at slightleft
-                            show tarczownik neutral at slightright
-
-                            luszcz "O co chodzi?"
-
-                            tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                            tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                            luszcz "Jakiego towaru!?!?"
-
-                            tarczownik "A czy to ważne?"
-
-                            luszcz "TAK!"
-
-                            tarczownik "zobaczysz na miejscu"
-                            tarczownik "To pójdziesz ze mną?"
-
-                            luszcz "eeee zobaczę"
-
-                            tarczownik "To jak coś czekam przy toaletach."
-
-                            hide tarczownik
-                            show luszcz bal at center
-
-                            luszcz "WTF? mega crazy"
                         
                         luszcz "..."
 
@@ -2939,35 +2794,6 @@ label bal:
                             show luszcz bal at center
 
                             luszcz "crazy!"
-
-                        if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                            tarczownik "O hej Łuszczu mam sprawę!"
-
-                            show luszcz bal at slightleft
-                            show tarczownik neutral at slightright
-
-                            luszcz "O co chodzi?"
-
-                            tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                            tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                            luszcz "Jakiego towaru!?!?"
-
-                            tarczownik "A czy to ważne?"
-
-                            luszcz "TAK!"
-
-                            tarczownik "zobaczysz na miejscu"
-                            tarczownik "To pójdziesz ze mną?"
-
-                            luszcz "eeee zobaczę"
-
-                            tarczownik "To jak coś czekam przy toaletach."
-
-                            hide tarczownik
-                            show luszcz bal at center
-
-                            luszcz "WTF? mega crazy"
                         
                         luszcz "..."
 
@@ -3103,35 +2929,6 @@ label bal:
                             show luszcz bal at center
 
                             luszcz "crazy!"
-
-                        if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                            tarczownik "O hej Łuszczu mam sprawę!"
-
-                            show luszcz bal at slightleft
-                            show tarczownik neutral at slightright
-
-                            luszcz "O co chodzi?"
-
-                            tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                            tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                            luszcz "Jakiego towaru!?!?"
-
-                            tarczownik "A czy to ważne?"
-
-                            luszcz "TAK!"
-
-                            tarczownik "zobaczysz na miejscu"
-                            tarczownik "To pójdziesz ze mną?"
-
-                            luszcz "eeee zobaczę"
-
-                            tarczownik "To jak coś czekam przy toaletach."
-
-                            hide tarczownik
-                            show luszcz bal at center
-
-                            luszcz "WTF? mega crazy"
                         
                         luszcz "..."
 
@@ -3282,35 +3079,6 @@ label bal:
                                 show luszcz bal at center
 
                                 luszcz "ciekawe o co może chodzić"
-
-                            if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                tarczownik "O hej Łuszczu mam sprawę!"
-
-                                show luszcz bal at slightleft
-                                show tarczownik neutral at slightright
-
-                                luszcz "O co chodzi?"
-
-                                tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                luszcz "Jakiego towaru!?!?"
-
-                                tarczownik "A czy to ważne?"
-
-                                luszcz "TAK!"
-
-                                tarczownik "zobaczysz na miejscu"
-                                tarczownik "To pójdziesz ze mną?"
-
-                                luszcz "eeee zobaczę"
-
-                                tarczownik "To jak coś czekam przy toaletach."
-
-                                hide tarczownik
-                                show luszcz bal at center
-
-                                luszcz "WTF? mega crazy"
                             
                             luszcz "..."
 
@@ -3440,35 +3208,6 @@ label bal:
                                 show luszcz bal at center
 
                                 luszcz "ehhh, ciekawe o co może chodzić"
-
-                            if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                tarczownik "O hej Łuszczu mam sprawę!"
-
-                                show luszcz bal at slightleft
-                                show tarczownik neutral at slightright
-
-                                luszcz "O co chodzi?"
-
-                                tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                luszcz "Jakiego towaru!?!?"
-
-                                tarczownik "A czy to ważne?"
-
-                                luszcz "TAK!"
-
-                                tarczownik "zobaczysz na miejscu"
-                                tarczownik "To pójdziesz ze mną?"
-
-                                luszcz "eeee zobaczę"
-
-                                tarczownik "To jak coś czekam przy toaletach."
-
-                                hide tarczownik
-                                show luszcz bal at center
-
-                                luszcz "WTF? mega crazy"
                             
                             luszcz "..."
 
@@ -3582,35 +3321,6 @@ label bal:
                                 show luszcz bal at center
 
                                 luszcz "ehhh, ciekawe o co może chodzić"
-
-                            if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                tarczownik "O hej Łuszczu mam sprawę!"
-
-                                show luszcz bal at slightleft
-                                show tarczownik neutral at slightright
-
-                                luszcz "O co chodzi?"
-
-                                tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                luszcz "Jakiego towaru!?!?"
-
-                                tarczownik "A czy to ważne?"
-
-                                luszcz "TAK!"
-
-                                tarczownik "zobaczysz na miejscu"
-                                tarczownik "To pójdziesz ze mną?"
-
-                                luszcz "eeee zobaczę"
-
-                                tarczownik "To jak coś czekam przy toaletach."
-
-                                hide tarczownik
-                                show luszcz bal at center
-
-                                luszcz "WTF? mega crazy"
                             
                             luszcz "..."
 
@@ -3780,35 +3490,6 @@ label bal:
 
                                     luszcz "ciekawe o co może chodzić"
 
-                                if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                    tarczownik "O hej Łuszczu mam sprawę!"
-
-                                    show luszcz bal at slightleft
-                                    show tarczownik neutral at slightright
-
-                                    luszcz "O co chodzi?"
-
-                                    tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                    tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                    luszcz "Jakiego towaru!?!?"
-
-                                    tarczownik "A czy to ważne?"
-
-                                    luszcz "TAK!"
-
-                                    tarczownik "zobaczysz na miejscu"
-                                    tarczownik "To pójdziesz ze mną?"
-
-                                    luszcz "eeee zobaczę"
-
-                                    tarczownik "To jak coś czekam przy toaletach."
-
-                                    hide tarczownik
-                                    show luszcz bal at center
-
-                                    luszcz "WTF? mega crazy"
-                                
                                 luszcz "..."
 
                                 jump bal3
@@ -3955,35 +3636,6 @@ label bal:
                                     show luszcz bal at center
 
                                     luszcz "ehhh, ciekawe o co może chodzić"
-
-                                if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                    tarczownik "O hej Łuszczu mam sprawę!"
-
-                                    show luszcz bal at slightleft
-                                    show tarczownik neutral at slightright
-
-                                    luszcz "O co chodzi?"
-
-                                    tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                    tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                    luszcz "Jakiego towaru!?!?"
-
-                                    tarczownik "A czy to ważne?"
-
-                                    luszcz "TAK!"
-
-                                    tarczownik "zobaczysz na miejscu"
-                                    tarczownik "To pójdziesz ze mną?"
-
-                                    luszcz "eeee zobaczę"
-
-                                    tarczownik "To jak coś czekam przy toaletach."
-
-                                    hide tarczownik
-                                    show luszcz bal at center
-
-                                    luszcz "WTF? mega crazy"
                                 
                                 luszcz "..."
 
@@ -4098,35 +3750,6 @@ label bal:
                                     show luszcz bal at center
 
                                     luszcz "ehhh, ciekawe o co może chodzić"
-
-                                if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                    tarczownik "O hej Łuszczu mam sprawę!"
-
-                                    show luszcz bal at slightleft
-                                    show tarczownik neutral at slightright
-
-                                    luszcz "O co chodzi?"
-
-                                    tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                    tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                    luszcz "Jakiego towaru!?!?"
-
-                                    tarczownik "A czy to ważne?"
-
-                                    luszcz "TAK!"
-
-                                    tarczownik "zobaczysz na miejscu"
-                                    tarczownik "To pójdziesz ze mną?"
-
-                                    luszcz "eeee zobaczę"
-
-                                    tarczownik "To jak coś czekam przy toaletach."
-
-                                    hide tarczownik
-                                    show luszcz bal at center
-
-                                    luszcz "WTF? mega crazy"
                                 
                                 luszcz "..."
 
@@ -4238,35 +3861,6 @@ label bal:
                                 show luszcz bal at center
 
                                 luszcz "crazy!"
-
-                            if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                tarczownik "O hej Łuszczu mam sprawę!"
-
-                                show luszcz bal at slightleft
-                                show tarczownik neutral at slightright
-
-                                luszcz "O co chodzi?"
-
-                                tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                luszcz "Jakiego towaru!?!?"
-
-                                tarczownik "A czy to ważne?"
-
-                                luszcz "TAK!"
-
-                                tarczownik "zobaczysz na miejscu"
-                                tarczownik "To pójdziesz ze mną?"
-
-                                luszcz "eeee zobaczę"
-
-                                tarczownik "To jak coś czekam przy toaletach."
-
-                                hide tarczownik
-                                show luszcz bal at center
-
-                                luszcz "WTF? mega crazy"
                             
                             luszcz "..."
 
@@ -4384,35 +3978,6 @@ label bal:
                                     show luszcz bal at center
 
                                     luszcz "crazy!"
-
-                                if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                    tarczownik "O hej Łuszczu mam sprawę!"
-
-                                    show luszcz bal at slightleft
-                                    show tarczownik neutral at slightright
-
-                                    luszcz "O co chodzi?"
-
-                                    tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                    tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                    luszcz "Jakiego towaru!?!?"
-
-                                    tarczownik "A czy to ważne?"
-
-                                    luszcz "TAK!"
-
-                                    tarczownik "zobaczysz na miejscu"
-                                    tarczownik "To pójdziesz ze mną?"
-
-                                    luszcz "eeee zobaczę"
-
-                                    tarczownik "To jak coś czekam przy toaletach."
-
-                                    hide tarczownik
-                                    show luszcz bal at center
-
-                                    luszcz "WTF? mega crazy"
                                 
                                 luszcz "..."
 
@@ -4521,35 +4086,6 @@ label bal:
                                         show luszcz bal at center
 
                                         luszcz "ehhh, ciekawe o co może chodzić"
-
-                                    if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                        tarczownik "O hej Łuszczu mam sprawę!"
-
-                                        show luszcz bal at slightleft
-                                        show tarczownik neutral at slightright
-
-                                        luszcz "O co chodzi?"
-
-                                        tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                        tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                        luszcz "Jakiego towaru!?!?"
-
-                                        tarczownik "A czy to ważne?"
-
-                                        luszcz "TAK!"
-
-                                        tarczownik "zobaczysz na miejscu"
-                                        tarczownik "To pójdziesz ze mną?"
-
-                                        luszcz "eeee zobaczę"
-
-                                        tarczownik "To jak coś czekam przy toaletach."
-
-                                        hide tarczownik
-                                        show luszcz bal at center
-
-                                        luszcz "WTF? mega crazy"
                                     
                                     luszcz "..."
 
@@ -4619,35 +4155,6 @@ label bal:
 
                                         luszcz "crazy!"
                                     
-                                    if tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                                        tarczownik "Hej Łuszczu mam sprawę!"
-
-                                        show luszcz bal at slightleft
-                                        show tarczownik neutral at slightright
-
-                                        luszcz "O co chodzi?"
-
-                                        tarczownik "Eeeeem załatwiłem sobię troszkę towaru..."
-                                        tarczownik "ale trochę boję się od kogo go dostanę i eee byłbym wdzięczny jeśli poszedłbyś ze mną..."
-
-                                        luszcz "Jakiego towaru!?!?"
-
-                                        tarczownik "A czy to ważne?"
-
-                                        luszcz "TAK!"
-
-                                        tarczownik "zobaczysz na miejscu"
-                                        tarczownik "To pójdziesz ze mną?"
-
-                                        luszcz "eeee zobaczę"
-
-                                        tarczownik "To jak coś czekam przy toaletach."
-
-                                        hide tarczownik
-                                        show luszcz bal at center
-
-                                        luszcz "WTF? mega crazy"
-                                    
                                     luszcz "..."
 
                                     jump bal3
@@ -4688,11 +4195,8 @@ label bal:
                 jump btask8
 
             "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
-                ""
+                luszcz "(Pójdę sprawdzić w jakiej sprawie mam pomóc Gotce)"
                 jump btask2
-            
-            "{b}Spotkaj się z Naofumim{/b}" if 9900 <= timer <= 9915 and tarczownik_sojusznik == 1 and gotka_social_link < 10:
-                ""
             
             "{b}Wróć do stolika{/b}":
                 scene bg black with fade
