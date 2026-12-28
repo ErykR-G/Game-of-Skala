@@ -82,12 +82,12 @@ label spanko:
                 yusuke "Ale mistrzu-"
 
                 luszcz "Polecam zacząć rysować furry porno."
-                luszcz "Dowidzenia."
+                luszcz "Do widzenia."
                 luszcz "Panu."
 
                 yusuke "Ah, więc to tak…"
                 yusuke "W takim razie się stąd usuwam."
-                yusuke "Dowidzenia."
+                yusuke "Do widzenia."
                 yusuke "Panu."
 
                 $ social_links["yusuke"]["known"] = True
@@ -765,12 +765,12 @@ label drukarka3d1:
                 yusuke "Ale mistrzu-"
 
                 luszcz "Polecam zacząć rysować furry porno."
-                luszcz "Dowidzenia."
+                luszcz "Do widzenia."
                 luszcz "Panu."
 
                 yusuke "Ah, więc to tak…"
                 yusuke "W takim razie się stąd usuwam."
-                yusuke "Dowidzenia."
+                yusuke "Do widzenia."
                 yusuke "Panu."
 
                 $ social_links["yusuke"]["known"] = True

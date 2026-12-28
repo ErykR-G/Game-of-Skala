@@ -1243,6 +1243,3 @@ label tarczownik:
                     else:
                         play music "audio/music/pole_noc.mp3"
                     jump wolbromska
-
-            
-

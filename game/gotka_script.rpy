@@ -125,7 +125,7 @@ label gotka:
 
                 "{i}*Jabol i Dr Pepper zostały dodane do ekwipunku*{/i}" 
 
-                luszcz "Dziękuję bardzo… to dowidzenia."
+                luszcz "Dziękuję bardzo… to do widzenia."
 
                 if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
                     play music "audio/music/pole.mp3"
@@ -133,7 +133,7 @@ label gotka:
                     play music "audio/music/pole_noc.mp3"
                 jump parking
             
-            "{b}Dowidzenia{/b}" if gotka_szpan == 4:
+            "{b}Do widzenia{/b}" if gotka_szpan == 4:
                 luszcz "Proszę pani, cierpię na swf…"
 
                 gotka "hm?"
@@ -143,7 +143,7 @@ label gotka:
                 gotka "Na co?"
 
                 luszcz "Ufo!!! Essa"
-                luszcz "Dowidzenia"
+                luszcz "Do widzenia"
 
                 gotka "Spierdalaj"
 
@@ -199,7 +199,7 @@ label gotka:
 
             luszcz "Ty też o siebie dbaj"
 
-            eminem "dowidzenia"
+            eminem "do widzenia"
 
             luszcz "(dzięki shadow)"
 
@@ -560,9 +560,9 @@ label gotka:
 
                 gotka "to ja widzę że z tym sobie radzicie beze mnie"
                 gotka "I chwała bogu"
-                gotka "Jak wszystko już okej to dowidzenia"
+                gotka "Jak wszystko już okej to do widzenia"
 
-                tarczownik "Dowidzenia proszę pani"
+                tarczownik "Do widzenia proszę pani"
 
                 luszcz "Dowiedzenia.."
             
@@ -1439,9 +1439,9 @@ label gotka:
 
                 show luszcz neutral right
 
-                luszcz "Dowidzenia"
+                luszcz "Do widzenia"
 
-                kazuma "Dowidzenia"
+                kazuma "Do widzenia"
 
                 if gotka_social_link == 1:
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
@@ -1791,7 +1791,7 @@ label gotka:
 
                 gotka "Do roboty powiedziałam!!!"
 
-                luszcz "Dobra już dowidzenia"
+                luszcz "Dobra już do widzenia"
 
                 if gotka_social_link == 0:
                     if timer >= 360 and timer <= 1200 or timer >= 1800 and timer <= 2640 or timer >= 3240 and timer <= 4080 or timer >= 4680 and timer <= 5520 or timer >= 6120 and timer <= 6960 or timer >= 7560 and timer <= 8400 or timer >= 9000 and timer <= 9840 or timer >= 10440 and timer <= 11280:
@@ -1890,9 +1890,9 @@ label gotka:
                 "{i}.{/i}"
                 "{i}.{/i}"
 
-                gotka "Dowidzenia"
+                gotka "Do widzenia"
 
-                luszcz "Dowidzenia"
+                luszcz "Do widzenia"
 
                 $ social_links["gotka"]["max_rank"] -= 1
                 if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
@@ -2047,9 +2047,9 @@ label gotka:
 
                 show luszcz neutral right
 
-                luszcz "Dowidzenia"
+                luszcz "Do widzenia"
 
-                kazuma "Dowidzenia"
+                kazuma "Do widzenia"
 
                 if gotka_social_link == 3:
                     scene bg klinika with fade

@@ -4548,9 +4548,9 @@ label lilith:
 
                 stomatolog "(Tak, tak rozumiem...)"
                 stomatolog "(...)"
-                stomatolog "(dowidzenia)"
+                stomatolog "(do widzenia)"
 
-                luszcz "(dowidzenia)"
+                luszcz "(do widzenia)"
 
                 lilith "Nie! Nie! Nie! Ty musisz umrzeć!"
 

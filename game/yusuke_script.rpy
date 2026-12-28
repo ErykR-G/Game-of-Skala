@@ -1667,7 +1667,7 @@ label yusuke:
             luszcz "Kurcze żeczywiście"
             luszcz "Dziękuje za podwózkę"
 
-            blobber "przyjemnosc po mojej stronie dowidzenia"
+            blobber "przyjemnosc po mojej stronie do widzenia"
 
             hide blobber
             show luszcz neutral at center
@@ -1759,7 +1759,7 @@ label yusuke:
             luszcz "Kurcze żeczywiście"
             luszcz "Dziękuje za podwózkę"
 
-            blobber "przyjemnosc po mojej stronie dowidzenia"
+            blobber "przyjemnosc po mojej stronie do widzenia"
 
             hide blobber
             show luszcz neutral at center

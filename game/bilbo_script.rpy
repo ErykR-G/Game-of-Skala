@@ -408,7 +408,7 @@ label bilbo:
                 goblin "Moja rączka!!!!"
 
                 luszcz "Nie ma rączki łatwo z tobą"
-                luszcz "Jedziemy stąd dowidzenia"
+                luszcz "Jedziemy stąd do widzenia"
 
                 jump bilbo3
             
@@ -1203,9 +1203,9 @@ label bilbo:
             luszcz "Spoko nic się nie dzieje i tak będę walczył ze Smogiem zaraz"
 
             sw "Heh… ano tak haha lol"
-            sw "To dobra to dowidzenia"
+            sw "To dobra to do widzenia"
 
-            luszcz "Dowidzenia miło było poznać"
+            luszcz "Do widzenia miło było poznać"
 
             $ renpy.music.set_volume(1.0, delay=0.3)
             stop music
@@ -1819,7 +1819,7 @@ label bilbo:
                 $ bilbo_social_link = 2
                 
             
-            luszcz "To dobra to papatki dowidzenia widzimy się kiedyś może dobrze się robiło z wami biznes"
+            luszcz "To dobra to papatki do widzenia widzimy się kiedyś może dobrze się robiło z wami biznes"
 
             bilbo "Dziękuję pozdrawiam nazwajem ppapapapapapa"
 

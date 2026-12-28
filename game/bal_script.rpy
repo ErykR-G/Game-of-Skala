@@ -2033,7 +2033,7 @@ label bal:
 
                     lilith "ahh tak się bawimy?"
                     lilith "to! to!"
-                    lilith "to idę się zabić, dowidzenia"
+                    lilith "to idę się zabić, do widzenia"
 
                     hide lilith
                     $ lilith_social_link = 10
@@ -2098,7 +2098,7 @@ label bal:
 
                     gotka "ehhh szkoda strzępić ryja"
                     
-                    if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                    if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                         gotka "A właśnie Łuszczu, jest sprawa"
                         gotka "Potrzebuję, żebyś gdzieś ze mną poszedł"
                         gotka "Nie wystawisz przecież MNIE, swojej dziewczyny co nie?"
@@ -2621,7 +2621,7 @@ label bal:
 
                             luszcz "ciekawe o co może chodzić"
 
-                        if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                        if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                             gotka "Ej Łuszczu!"
                             
                             show luszcz bal at slightleft
@@ -2773,7 +2773,7 @@ label bal:
 
                             luszcz "ehhh, ciekawe o co może chodzić"
 
-                        if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                        if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                             gotka "Ej Łuszczu!"
                             
                             show luszcz bal at slightleft
@@ -2908,7 +2908,7 @@ label bal:
 
                             luszcz "ehhh, ciekawe o co może chodzić"
 
-                        if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                        if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                             gotka "Ej Łuszczu!"
                             
                             show luszcz bal at slightleft
@@ -3093,7 +3093,7 @@ label bal:
 
                             lilith "ahh tak się bawimy?"
                             lilith "to! to!"
-                            lilith "to idę się zabić, dowidzenia"
+                            lilith "to idę się zabić, do widzenia"
 
                             hide lilith
                             $ lilith_social_link = 10
@@ -3132,7 +3132,7 @@ label bal:
 
                             gotka "ehhh szkoda strzępić ryja"
                             
-                            if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                            if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                                 gotka "A właśnie Łuszczu, jest sprawa"
                                 gotka "Potrzebuję, żebyś gdzieś ze mną poszedł"
                                 gotka "Nie wystawisz przecież MNIE, swojej dziewczyny co nie?"
@@ -3560,7 +3560,7 @@ label bal:
 
                                 gotka "ehhh szkoda strzępić ryja"
                                 
-                                if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                                if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                                     gotka "A właśnie Łuszczu, jest sprawa"
                                     gotka "Potrzebuję, żebyś gdzieś ze mną poszedł"
                                     gotka "Nie wystawisz przecież MNIE, swojej dziewczyny co nie?"
@@ -3840,7 +3840,7 @@ label bal:
 
                                 luszcz "ehhh, ciekawe o co może chodzić"
 
-                            if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                            if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                                 gotka "Ej Łuszczu!"
                                 
                                 show luszcz bal at slightleft
@@ -3957,7 +3957,7 @@ label bal:
 
                                     luszcz "ehhh, ciekawe o co może chodzić"
 
-                                if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                                if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                                     gotka "Ej Łuszczu!"
                                     
                                     show luszcz bal at slightleft
@@ -4014,7 +4014,7 @@ label bal:
 
                                         gotka "To było wyśmienite, musisz mieć talent!"
                                     
-                                    if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                                    if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                                         gotka "A właśnie Łuszczu, jest sprawa"
                                         gotka "Potrzebuję, żebyś gdzieś ze mną poszedł"
                                         gotka "Nie wystawisz przecież swojej dziewczyny co nie?"
@@ -4133,7 +4133,7 @@ label bal:
                                         hide shinobu
                                         show luszcz bal at center
 
-                                    if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+                                    if gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                                         gotka "Ej Łuszczu!"
                                         
                                         show luszcz bal at slightleft
@@ -4194,7 +4194,7 @@ label bal:
                     luszcz "(Pójdę pooglądac ludzi na korytarzu razem z Yusuke)"
                 jump btask8
 
-            "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link >= 1 and tarczownik_social_link <= 2:
+            "{b}Spotkaj się z Gotką{/b}" if 9900 <= timer <= 9915 and gotka_social_link >= 1 and gotka_social_link < 10 and tarczownik_social_link == 2:
                 luszcz "(Pójdę sprawdzić w jakiej sprawie mam pomóc Gotce)"
                 jump btask2
             
@@ -4670,7 +4670,7 @@ label bal:
 
                                     tusk "Ahhh tak?"
                                     tusk "TO! TO!"
-                                    tusk "to dowidzenia"
+                                    tusk "to do widzenia"
 
                                     hide tusk
                                     
@@ -4897,7 +4897,7 @@ label bal:
 
                 eryk "W takim razie żegnaj Macieju"
 
-                luszcz "Dowidzenia, Panie Ambasadorze"
+                luszcz "Do widzenia, Panie Ambasadorze"
 
                 scene bg black with fade
                 scene bg bal7 with fade
@@ -4969,7 +4969,7 @@ label bal:
 
                                     tusk "Ahhh tak?"
                                     tusk "TO! TO!"
-                                    tusk "to dowidzenia"
+                                    tusk "to do widzenia"
 
                                     hide tusk
                                     
@@ -5191,35 +5191,213 @@ label bal:
 
         tarczownik "Cssssiiiii!"
 
-        if tarczownik_social_link == 1:
-            show tarczownik neutral right at slightleft
+        show tarczownik neutral right at slightleft
 
-            tarczownik "Mam, mam tu pewien interes"
+        tarczownik "Mam, mam tu pewien interes"
 
-            luszcz "emmm, a czy może ten interes zaczyna się na d a kończy na ragi?"
+        luszcz "emmm, a czy może ten interes zaczyna się na d a kończy na ragi?"
 
-            tarczownik "Skąd wiedziałeś!?"
+        tarczownik "Skąd wiedziałeś!?"
 
-            show luszcz bal 
+        show luszcz bal 
 
-            luszcz "To jest on, nasz kupiec"
-        
-        else:
-            show tarczownik neutral right at slightleft
-
-            tarczownik "Pamiętasz jak mówiłem Ci, że chcę sobie ogarnąć trochę towaru?"
-
-            luszcz "Chwila, to ty jesteś tym kupcem!?"
-
-            show luszcz bal
-
-            luszcz "To jest on, nasz kupiec"
-        
+        luszcz "To jest on, nasz kupiec"
+    
         show gotka neutral right zorder 5 at center
         show luszcz bal right at right 
 
         gotka "Hmmm spodziewałam się kogoś, jakby to powiedzieć..."
-        gotka "“Bardziej umięśnionego”"
+        gotka "“mniej żałosnego”"
+
+        tarczownik "Słucham?!"
+
+        gotka "Nic"
+
+        tarczownik "Dobra, nieważne. Przejdźmy do rzeczy"
+
+        gotka "Ależ oczywiście"
+
+        tarczownik "Bo widzisz, ja potrzebuję tego..."
+        tarczownik "No, wiesz czego!"
+
+        gotka "Domyślam się"
+
+        tarczownik "I to dzisiaj!"
+
+        gotka "To również"
+
+        gotka "Masz przy sobie pieniądze?"
+
+        tarczownik "Mam! Gdzieś..."
+        tarczownik "Czekaj, czekaj"
+        tarczownik "Nie no, miałem je jeszcze przed chwilą"
+
+        gotka "..."
+
+        tarczownik "Są! Mam!"
+        tarczownik "Ha! Wiedziałem, że mnie nie zawiodą"
+
+        gotka "..."
+        gotka "Skoro wszystko się zgadza, możemy przejść do wymiany"
+
+        tarczownik "Świetnie. Zaczynajmny!"
+
+        luszcz "(Emmm, nie wiem czy to najlepszy pomósł, by Naofumi dostał używki)"
+        luszcz "(Może powinienem się wtrącić...)"
+
+        menu:
+            "{b}Nie wtrącaj się{/b}":
+                $ timer += 15
+                luszcz "(Nie będę się mieszał. Przyszedłem tu pomóc Gotce, a nie niańczyć Naofumiego)"
+
+                gotka "Łuszczu, ty możesz sobie już pójść jakby co"
+                gotka "Potrzebowałam cię tylko na wypadek gdyby to był jakiś agresywny gość czy coś"
+
+                luszcz "aha, niemiłe"
+
+                gotka "..."
+
+                luszcz "To ja! To ja... To ja idę stąd!"
+
+                tarczownik "Pa Łuszczu!"
+
+                gotka "Do widzenia"
+
+                luszcz "..."
+
+                scene bg black with fade
+                scene bg bal7 with fade
+                play music "audio/music/bal.mp3"
+                $ renpy.music.set_volume(0.75, delay=0.3)
+                show luszcz bal at center
+
+                luszcz "nie mili..."
+                luszcz "anyway"
+            
+            "{b}Porozmawiaj z Naofumim{/b}":
+                luszcz "Emmm, zanim zaczniecie, mógłbym zamienić z Naofumim kilka słów na osobności?"
+
+                gotka "Dla mnie nie ma problemu, będę czekała przed drzwiami"
+
+                hide gotka 
+
+                luszcz "..."
+
+                show luszcz bal right at slightright
+
+                luszcz "Naofumi posłuchaj, bo eeee..."
+
+                tarczownik "No?"
+
+                luszcz "Nie chcę się mieszać w twoje sprawy, ale..."
+                luszcz "Jesteś pewien, że to dobry pomysł?"
+
+                tarczownik "A co w tym złeeeegoooooo?"
+
+                luszcz "No wiesz... chyba nie wyglądasz ostatnio najlepiej"
+
+                tarczownik "Aaa, to o to chodzi!"
+                tarczownik "Spokojnie, Łuszczu. Wszystko już mam pod kontrolą!"
+
+                luszcz "Mhm"
+
+                tarczownik "Jak nie jak tak! Spójrz w jakim perfekcyjnym stanie psychicznym jestem!"
+
+                luszcz "..."
+
+                menu:
+                    "{b}Zabroń mu{/b}":
+                        $ timer += 15
+                        luszcz "Nie i chuj!"
+                        luszcz "Nie będzie narkotyków!"
+
+                        tarczownik "Nie możesz o tym decydować!"
+                        tarczownik "Moje ciało, moja decyzja!"
+
+                        luszcz "Nie będziesz się tak do mnie odzywał!"
+                        luszcz "Marsz do stolika!"
+
+                        tarczownik "Ale, ale..."
+
+                        luszcz "Żadnych ale!"
+
+                        tarczownik "grghhhh..."
+
+                        with vpunch
+
+                        tarczownik "NIENAWIDZĘ CIĘ!"
+
+                        hide tarczownik 
+
+                        luszcz "..."
+
+                        show gotka neutral at left
+
+                        gotka "Co się stało? Usłyszałam głośne krzyki i zobaczyłam jak ten zielony wybiega..."
+
+                        luszcz "Emmmm, troszeczkę się pokłóciliśmy..."
+                        luszcz "..."
+                        luszcz "On, on nie kupi tych narkołyków, jest za młody"
+                        luszcz "Sorry za problem..."
+
+                        gotka "..."
+                        gotka "Skoro tak mówisz to niech tak bedzie"
+
+                        luszcz "sorki"
+
+                        gotka "To skoro interesu nie będzie to ja stąd idę"
+
+                        hide gotka
+
+                        luszcz "..."
+
+                        luszcz "Ja też powinnienem już stąd pójść"
+
+                        scene bg black with fade
+                        scene bg bal7 with fade
+                        play music "audio/music/bal.mp3"
+                        $ renpy.music.set_volume(0.75, delay=0.3)
+                        show luszcz bal at center
+                    
+                    "{b}Pozwól mu{/b}":
+                        $ timer += 15
+                        luszcz "Ehhh, ale z umiarem ma być!"
+
+                        tarczownik "Oczywiście, wszystko będzie pod kontrolą!"
+
+                        show gotka neutral right at right
+
+                        gotka "Skończyliście już?"
+
+                        tarczownik "Tak, wszystko ogarnięte!"
+
+                        gotka "To ty Łuszczu możesz sobie już pójść czy coś"
+                        gotka "Potrzebowałam cię tylko na wypadek gdyby to był jakiś agresywny gość czy coś"
+
+                        show luszcz bal
+
+                        luszcz "aha, niemiłe"
+                        
+                        gotka "..."
+
+                        luszcz "To ja! To ja... To ja idę stąd!"
+
+                        tarczownik "Pa Łuszczu!"
+
+                        gotka "Do widzenia"
+
+                        luszcz "..."
+
+                        scene bg black with fade
+                        scene bg bal7 with fade
+                        play music "audio/music/bal.mp3"
+                        $ renpy.music.set_volume(0.75, delay=0.3)
+                        show luszcz bal at center
+
+                        luszcz "nie mili..."
+                        luszcz "anyway"
+
+        luszcz "emmm co, by tu teraz..."
 
     label btask3:
         # Tłumaczenie traktatu
