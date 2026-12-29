@@ -34,6 +34,8 @@ default raem_wu = 0
 default gnoms_wu = 0
 default zul_wu = 0
 
+default zul_kind = 0
+
 default devroomek = 0
 default trumen1 = 0
 default trumen2 = 0
@@ -4164,6 +4166,7 @@ label menu_lokacji:
             jump granica
     
     label zul_fight:
+        $ zul_kind = 0
         $ zul_wu = 1
         scene bg zul
         play music "audio/music/zul.mp3"
@@ -4186,6 +4189,7 @@ label menu_lokacji:
                 menu:
                     "{b}Dej (1 💰){/b}" if money >= 1:
                         $ money -= 1
+                        $ zul_kind = 1
 
                         luszcz "masz"
 
@@ -4251,6 +4255,7 @@ label menu_lokacji:
                 menu:
                     "{b}Dej (1 💰){/b}" if money >= 1:
                         $ money -= 1
+                        $ zul_kind = 1
 
                         luszcz "masz"
 
