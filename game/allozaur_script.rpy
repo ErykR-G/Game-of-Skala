@@ -224,6 +224,10 @@ label allozaur:
                 luszcz "Przyszedłem ciebie nakarmic."
                 luszcz "Co by ci tu dać…?"
 
+                if sallozaur == 1:
+                    $ sallozaur = 0
+                    $ social_links["allozaur"]["known"] = True
+
                 menu:
                     "{b}Stypa{/b}":
                         luszcz "Ale siara nie mam jednak nic dla ciebie."

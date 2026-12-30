@@ -84,6 +84,8 @@ label postacie:
     define salmonella = Character("Salmonella", color="#926CAA")
 
     define bezimienny = Character("Bezimienny", color="#11663e")
+    
+    define janiak = Character("Maciej Janiak", color="#ffe658")
 
     define mleczarz = Character("Mleczarz", color="#807e7c")
 
@@ -177,6 +179,11 @@ label postacie:
 
     define siostra = Character("Marysia", color="#5c2672")
 
+    define subaru = Character("Natsuki Subaru", color="#ce8d15")
+    image subaru neutral right = Transform("subaru neutral", xzoom=-1) 
+    image subaru krzyk right = Transform("subaru krzyk", xzoom=-1) 
+    image subaru krzyk2 right = Transform("subaru krzyk2", xzoom=-1) 
+
     define kult = Character("Kultysci", color="#3b3d3a")
 
     define diddy = Character("Diddy", color="#41301e")
@@ -202,6 +209,9 @@ label postacie:
 
     define czarny = Character("Czarny", color="#3a3a3b")
 
+    image patrasche neutral right = Transform("patrasche neutral", xzoom=-1) 
+    image patrasche neutral2 right = Transform("patrasche neutral2", xzoom=-1) 
+
     define rem = Character("Rem", color="#91C0F9")
     define ram = Character("Ram", color="#FFA7BA")
     image ram neutral right = Transform("ram neutral", xzoom=-1) 
@@ -222,6 +232,7 @@ label postacie:
     define lilith = Character("Lilith", color="#AA5769")
 
     define turek = Character("Turek", color="#910909")
+    define turek2 = Character("Brat Turka", color="#c70d0d")
     image turek neutral right = Transform("turek neutral", xzoom=-1) 
 
     define ares = Character("Ares", color="#910909")

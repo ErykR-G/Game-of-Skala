@@ -993,8 +993,8 @@ label gotka:
                             $ social_links["gotka"]["description"] = "Muuuuuszę znaleźć jakieś powody, by się z nią spotykać..."
                 else:
                     $ social_links["gotka"]["description"] = "Mogę do niej przyjść z moim problemem..."
-
-                jump parking
+                
+                jump subaru1
             
             if gotka_social_link == 3:
                 scene bg klinika with fade
@@ -1142,7 +1142,7 @@ label gotka:
                                 luszcz "Całe szczęście że nie żyjemy w 1984"
                                 luszcz "Mogę popełniać myślozbrodnię i łamać 10 punkt ile mi się podoba"
 
-                                jump parking
+                                jump subaru1
 
                             
                             "{b}Nie no aż tyle to nie{/b}":
@@ -1195,7 +1195,7 @@ label gotka:
                                     play music "audio/music/pole.mp3"
                                 else:
                                     play music "audio/music/pole_noc.mp3"
-                                jump parking
+                                jump subaru1
 
                                         
                     "{b}Bez szpontu{/b}":
@@ -1244,7 +1244,7 @@ label gotka:
                         luszcz "Ah… farewell gotko"
                         luszcz "farewell.."
 
-                        jump parking
+                        jump subaru1
             
             $ social_links["gotka"]["rank"] += 1
             if wypadek1 in (0, 2) and wypadek2 in (0, 2) and wypadek3 in (0, 2):
@@ -1273,7 +1273,7 @@ label gotka:
                 play music "audio/music/pole.mp3"
             else:
                 play music "audio/music/pole_noc.mp3"
-            jump parking
+            jump subaru1
 
         label gotka7:
             play sound "audio/sfx/traveling.mp3"
